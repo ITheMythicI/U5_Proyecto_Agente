@@ -1,6 +1,6 @@
 {
   "baseline_most_frequent": {
-    "model_name": "Baseline Most Frequent",
+    "model_name": "Baseline (Clase Mayoritaria)",
     "accuracy": 0.4079,
     "macro_f1": 0.1931,
     "weighted_f1": 0.2364,
@@ -43,96 +43,52 @@
       ]
     ]
   },
-  "rf_unweighted": {
-    "model_name": "Random Forest Unweighted",
-    "accuracy": 0.5184,
-    "macro_f1": 0.392,
-    "weighted_f1": 0.4443,
-    "log_loss": 1.0344,
+  "logistic_regression_standard": {
+    "model_name": "Logistic Regression Estándar",
+    "accuracy": 0.5105,
+    "macro_f1": 0.3781,
+    "weighted_f1": 0.4321,
+    "log_loss": 1.0236,
     "per_class": {
       "Empate": {
-        "precision": 0.3333,
-        "recall": 0.0108,
-        "f1_score": 0.0208,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
         "support": 93.0
       },
       "Local": {
-        "precision": 0.4981,
+        "precision": 0.5,
         "recall": 0.8452,
-        "f1_score": 0.6268,
+        "f1_score": 0.6283,
         "support": 155.0
       },
       "Visita": {
-        "precision": 0.5702,
-        "recall": 0.4924,
-        "f1_score": 0.5285,
+        "precision": 0.5385,
+        "recall": 0.4773,
+        "f1_score": 0.506,
         "support": 132.0
       }
     },
     "confusion_matrix": [
       [
-        1,
-        65,
-        27
-      ],
-      [
-        2,
-        131,
-        22
+        0,
+        63,
+        30
       ],
       [
         0,
-        67,
-        65
+        131,
+        24
+      ],
+      [
+        1,
+        68,
+        63
       ]
     ]
   },
-  "rf_weighted": {
-    "model_name": "Random Forest Weighted",
-    "accuracy": 0.4895,
-    "macro_f1": 0.4186,
-    "weighted_f1": 0.4585,
-    "log_loss": 1.0311,
-    "per_class": {
-      "Empate": {
-        "precision": 0.2195,
-        "recall": 0.0968,
-        "f1_score": 0.1343,
-        "support": 93.0
-      },
-      "Local": {
-        "precision": 0.5274,
-        "recall": 0.6839,
-        "f1_score": 0.5955,
-        "support": 155.0
-      },
-      "Visita": {
-        "precision": 0.5145,
-        "recall": 0.5379,
-        "f1_score": 0.5259,
-        "support": 132.0
-      }
-    },
-    "confusion_matrix": [
-      [
-        9,
-        49,
-        35
-      ],
-      [
-        17,
-        106,
-        32
-      ],
-      [
-        15,
-        46,
-        71
-      ]
-    ]
-  },
-  "logistic_regression": {
-    "model_name": "Logistic Regression Balanced",
+  "logistic_regression_balanced": {
+    "model_name": "Logistic Regression Balanced (Campeón)",
     "accuracy": 0.4947,
     "macro_f1": 0.4581,
     "weighted_f1": 0.4868,
@@ -175,140 +131,136 @@
       ]
     ]
   },
-  "lightgbm_weighted": {
-    "model_name": "LightGBM Weighted",
-    "accuracy": 0.4368,
-    "macro_f1": 0.3918,
-    "weighted_f1": 0.4246,
-    "log_loss": 1.1078,
+  "gaussian_nb": {
+    "model_name": "Gaussian Naive Bayes (GaussianNB)",
+    "accuracy": 0.5053,
+    "macro_f1": 0.3968,
+    "weighted_f1": 0.4452,
+    "log_loss": 1.8785,
     "per_class": {
       "Empate": {
-        "precision": 0.1884,
-        "recall": 0.1398,
-        "f1_score": 0.1605,
+        "precision": 0.25,
+        "recall": 0.0215,
+        "f1_score": 0.0396,
         "support": 93.0
       },
       "Local": {
-        "precision": 0.5028,
-        "recall": 0.5871,
-        "f1_score": 0.5417,
+        "precision": 0.525,
+        "recall": 0.6774,
+        "f1_score": 0.5915,
         "support": 155.0
       },
       "Visita": {
-        "precision": 0.4769,
-        "recall": 0.4697,
-        "f1_score": 0.4733,
+        "precision": 0.4942,
+        "recall": 0.6439,
+        "f1_score": 0.5592,
+        "support": 132.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2,
+        51,
+        40
+      ],
+      [
+        3,
+        105,
+        47
+      ],
+      [
+        3,
+        44,
+        85
+      ]
+    ]
+  },
+  "decision_tree": {
+    "model_name": "Decision Tree (Árbol de Decisión)",
+    "accuracy": 0.4711,
+    "macro_f1": 0.3889,
+    "weighted_f1": 0.4263,
+    "log_loss": 3.0466,
+    "per_class": {
+      "Empate": {
+        "precision": 0.2439,
+        "recall": 0.1075,
+        "f1_score": 0.1493,
+        "support": 93.0
+      },
+      "Local": {
+        "precision": 0.4755,
+        "recall": 0.8129,
+        "f1_score": 0.6,
+        "support": 155.0
+      },
+      "Visita": {
+        "precision": 0.5811,
+        "recall": 0.3258,
+        "f1_score": 0.4175,
+        "support": 132.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        10,
+        68,
+        15
+      ],
+      [
+        13,
+        126,
+        16
+      ],
+      [
+        18,
+        71,
+        43
+      ]
+    ]
+  },
+  "knn": {
+    "model_name": "K-Nearest Neighbors (KNN k=5)",
+    "accuracy": 0.4316,
+    "macro_f1": 0.3759,
+    "weighted_f1": 0.4082,
+    "log_loss": 5.7139,
+    "per_class": {
+      "Empate": {
+        "precision": 0.2,
+        "recall": 0.1398,
+        "f1_score": 0.1646,
+        "support": 93.0
+      },
+      "Local": {
+        "precision": 0.4573,
+        "recall": 0.6903,
+        "f1_score": 0.5501,
+        "support": 155.0
+      },
+      "Visita": {
+        "precision": 0.5432,
+        "recall": 0.3333,
+        "f1_score": 0.4131,
         "support": 132.0
       }
     },
     "confusion_matrix": [
       [
         13,
-        47,
-        33
+        61,
+        19
       ],
       [
-        29,
-        91,
-        35
+        30,
+        107,
+        18
       ],
       [
-        27,
-        43,
-        62
+        22,
+        66,
+        44
       ]
     ]
-  },
-  "xgboost": {
-    "model_name": "XGBoost",
-    "accuracy": 0.4974,
-    "macro_f1": 0.3867,
-    "weighted_f1": 0.4343,
-    "log_loss": 1.2366,
-    "per_class": {
-      "Empate": {
-        "precision": 0.2308,
-        "recall": 0.0323,
-        "f1_score": 0.0566,
-        "support": 93.0
-      },
-      "Local": {
-        "precision": 0.4885,
-        "recall": 0.8258,
-        "f1_score": 0.6139,
-        "support": 155.0
-      },
-      "Visita": {
-        "precision": 0.5524,
-        "recall": 0.4394,
-        "f1_score": 0.4895,
-        "support": 132.0
-      }
-    },
-    "confusion_matrix": [
-      [
-        3,
-        65,
-        25
-      ],
-      [
-        5,
-        128,
-        22
-      ],
-      [
-        5,
-        69,
-        58
-      ]
-    ]
-  },
-  "flaml_automl": {
-    "model_name": "FLAML AutoML Best",
-    "accuracy": 0.5053,
-    "macro_f1": 0.3735,
-    "weighted_f1": 0.4268,
-    "log_loss": 1.0271,
-    "per_class": {
-      "Empate": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1_score": 0.0,
-        "support": 93.0
-      },
-      "Local": {
-        "precision": 0.4924,
-        "recall": 0.8387,
-        "f1_score": 0.6205,
-        "support": 155.0
-      },
-      "Visita": {
-        "precision": 0.5345,
-        "recall": 0.4697,
-        "f1_score": 0.5,
-        "support": 132.0
-      }
-    },
-    "confusion_matrix": [
-      [
-        0,
-        64,
-        29
-      ],
-      [
-        0,
-        130,
-        25
-      ],
-      [
-        0,
-        70,
-        62
-      ]
-    ],
-    "best_estimator": "lrl1",
-    "best_config": {
-      "C": 1.0
-    }
   }
 }

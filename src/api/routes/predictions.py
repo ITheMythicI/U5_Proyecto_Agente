@@ -14,8 +14,7 @@ router = APIRouter(prefix="/api/v1/predictions", tags=["Predicciones ML"])
 def predict_match_endpoint(payload: MatchPredictionRequest):
     """
     Ejecuta inferencia estadística sobre el encuentro especificado utilizando las 26 características
-    pre-partido y el clasificador supervisado seleccionado ('champion' = Regresión Logística Balanceada,
-    'automl' = FLAML Best Estimator).
+    pre-partido y el clasificador supervisado oficial (Regresión Logística Balanceada Campeón).
     """
     # Validar que los equipos no sean el mismo
     can_home = resolve_team_name(payload.home_team)
@@ -29,8 +28,11 @@ def predict_match_endpoint(payload: MatchPredictionRequest):
         raise HTTPException(status_code=400, detail="El equipo local y el visitante no pueden ser el mismo.")
 
     model_type = payload.model_type or "champion"
-    if model_type not in ["champion", "automl"]:
-        raise HTTPException(status_code=400, detail="El tipo de modelo debe ser 'champion' o 'automl'.")
+    if model_type not in ["champion"]:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Tipo de modelo '{model_type}' no reconocido. El modelo operativo exclusivo es 'champion' (Regresión Logística Balanceada)."
+        )
 
     res = predict_match(home_team=can_home, away_team=can_away, model_type=model_type)
 

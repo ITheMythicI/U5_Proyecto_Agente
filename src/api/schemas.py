@@ -120,7 +120,7 @@ class TeamCompareResponse(BaseModel):
 class MatchPredictionRequest(BaseModel):
     home_team: str = Field(..., description="Nombre del equipo local")
     away_team: str = Field(..., description="Nombre del equipo visitante")
-    model_type: Optional[str] = Field("champion", description="Tipo de modelo: 'champion' o 'automl'")
+    model_type: Optional[str] = Field("champion", description="Tipo de modelo predictivo ('champion' por defecto)")
 
 
 class MatchPredictionResponse(BaseModel):

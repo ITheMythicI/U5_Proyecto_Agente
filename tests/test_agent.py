@@ -113,10 +113,10 @@ class TestAgentTools(unittest.TestCase):
         self.assertIn("advertencia_metodologica", res)
         self.assertTrue(len(res["factores_clave"]) > 0)
 
-    def test_predict_match_automl(self):
-        res = predict_match("Manchester City", "Liverpool", model_type="automl")
+    def test_predict_match_champion(self):
+        res = predict_match("Manchester City", "Liverpool", model_type="champion")
         self.assertEqual(res["status"], "success")
-        self.assertIn("LRL1", res["modelo_utilizado"])
+        self.assertIn("Regresión Logística", res["modelo_utilizado"])
 
     def test_predict_match_validation_errors(self):
         # Mismo equipo

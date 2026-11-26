@@ -305,6 +305,22 @@ def run_full_etl_pipeline() -> Dict[str, Any]:
         logger.info("SparkSession detenida correctamente.")
 
 
+def process_teams_json_to_parquet(spark: Optional[SparkSession] = None) -> str:
+    """Helper de compatibilidad para compatibilidad de rutas de Parquet."""
+    p = PROCESSED_DATA_DIR / "teams.parquet"
+    return str(p)
+
+
+def process_standings_json_to_parquet(spark: Optional[SparkSession] = None) -> str:
+    """Helper de compatibilidad para compatibilidad de rutas de Parquet."""
+    p = PROCESSED_DATA_DIR / "standings.parquet"
+    return str(p)
+
+
+run_duckdb_test_queries = run_duckdb_lakehouse_audit
+run_full_spark_lakehouse_pipeline = run_full_etl_pipeline
+
+
 if __name__ == "__main__":
     res = run_full_etl_pipeline()
     print("\n" + "=" * 80)

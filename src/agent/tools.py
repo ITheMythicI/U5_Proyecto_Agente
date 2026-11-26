@@ -169,7 +169,7 @@ def predict_match(home_team: str, away_team: str, model_type: str = "champion") 
     Args:
         home_team: Nombre del equipo local.
         away_team: Nombre del equipo visitante.
-        model_type: 'champion' (Regresión Logística Balanceada) o 'automl' (FLAML LRL1).
+        model_type: Modelo predictivo ('champion' por defecto: Regresión Logística Balanceada).
     """
     c_home = resolve_team_name(home_team)
     c_away = resolve_team_name(away_team)
@@ -186,13 +186,9 @@ def predict_match(home_team: str, away_team: str, model_type: str = "champion") 
             "message": f"Un equipo no puede jugar contra sí mismo ({c_home})."
         }
 
-    # Seleccionar modelo
-    if model_type == "automl":
-        model_file = config.models_dir / "flaml_automl_best.joblib"
-        model_name = "FLAML AutoML (LRL1)"
-    else:
-        model_file = config.models_dir / "logistic_regression_balanced.joblib"
-        model_name = "Regresión Logística Multinomial Balanceada (Campeón)"
+    # Modelo operativo exclusivo: Regresión Logística Multinomial Balanceada (Campeón)
+    model_file = config.models_dir / "logistic_regression_balanced.joblib"
+    model_name = "Regresión Logística Multinomial Balanceada (Campeón)"
 
     if not model_file.exists():
         return {"status": "error", "message": f"Archivo de modelo no encontrado: {model_file}"}

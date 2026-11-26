@@ -142,17 +142,17 @@ class TestPredictionsEndpoints:
         assert len(data["factores_clave"]) > 0
         assert "advertencia_metodologica" in data
 
-    def test_prediction_automl_model(self):
+    def test_prediction_champion_model(self):
         payload = {
             "home_team": "Manchester City",
             "away_team": "Chelsea",
-            "model_type": "automl"
+            "model_type": "champion"
         }
         response = client.post("/api/v1/predictions/match", json=payload)
         assert response.status_code == 200
         data = response.json()
         assert data["status"] == "success"
-        assert "LRL1" in data["modelo_utilizado"] or "AutoML" in data["modelo_utilizado"]
+        assert "Regresión Logística" in data["modelo_utilizado"]
 
     def test_prediction_same_teams_rejected(self):
         payload = {
