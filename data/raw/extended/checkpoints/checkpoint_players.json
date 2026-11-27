@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-11-26T21:45:00",
+  "tasks": {
+    "players_catalog_audited_sample": {
+      "task_id": "players_catalog_audited_sample",
+      "endpoint": "players",
+      "params": {
+        "per_page": 100
+      },
+      "params_signature": "7911b87d",
+      "status": "in_progress",
+      "next_cursor": 2090,
+      "pages_downloaded": 1,
+      "total_records": 100,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/players/players_catalog_audited_sample_page_1.json"
+      ],
+      "created_at": "2026-11-26T21:59:56.581241",
+      "updated_at": "2026-11-26T21:59:57.037991",
+      "error_message": null
+    }
+  },
+  "updated_at": "2026-11-26T21:59:57.038015"
+}

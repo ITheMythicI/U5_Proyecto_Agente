@@ -1,0 +1,190 @@
+{
+  "generated_at": "2026-11-26T11:08:21.698266",
+  "season": 2025,
+  "match_id": 1932,
+  "team_ids": [
+    5,
+    14
+  ],
+  "rosters": {
+    "5": {
+      "records": 37,
+      "unique_player_ids": 37,
+      "duplicate_player_ids": 0,
+      "nested_nulls": {
+        "[].player.weight": {
+          "nulls": 6,
+          "values": 37,
+          "null_pct": 16.22
+        },
+        "[].player.height": {
+          "nulls": 1,
+          "values": 37,
+          "null_pct": 2.7
+        },
+        "[].player.preferred_foot": {
+          "nulls": 4,
+          "values": 37,
+          "null_pct": 10.81
+        }
+      }
+    },
+    "14": {
+      "records": 36,
+      "unique_player_ids": 36,
+      "duplicate_player_ids": 0,
+      "nested_nulls": {
+        "[].player.weight": {
+          "nulls": 3,
+          "values": 36,
+          "null_pct": 8.33
+        },
+        "[].player.preferred_foot": {
+          "nulls": 1,
+          "values": 36,
+          "null_pct": 2.78
+        },
+        "[].player.height": {
+          "nulls": 1,
+          "values": 36,
+          "null_pct": 2.78
+        }
+      }
+    }
+  },
+  "cross_checks": {
+    "5": {
+      "roster_vs_lineups": {
+        "left_count": 37,
+        "right_count": 20,
+        "intersection_count": 20,
+        "only_left": [
+          132,
+          133,
+          137,
+          145,
+          149,
+          155,
+          160,
+          161,
+          162,
+          163,
+          538,
+          853,
+          2438,
+          3650,
+          3669,
+          3673,
+          9415
+        ],
+        "only_right": []
+      },
+      "roster_vs_player_stats": {
+        "left_count": 37,
+        "right_count": 20,
+        "intersection_count": 20,
+        "only_left": [
+          132,
+          133,
+          137,
+          145,
+          149,
+          155,
+          160,
+          161,
+          162,
+          163,
+          538,
+          853,
+          2438,
+          3650,
+          3669,
+          3673,
+          9415
+        ],
+        "only_right": []
+      },
+      "lineups_vs_player_stats": {
+        "left_count": 20,
+        "right_count": 20,
+        "intersection_count": 20,
+        "only_left": [],
+        "only_right": []
+      },
+      "lineup_records": 20,
+      "player_stat_records": 20
+    },
+    "14": {
+      "roster_vs_lineups": {
+        "left_count": 36,
+        "right_count": 20,
+        "intersection_count": 20,
+        "only_left": [
+          418,
+          430,
+          431,
+          432,
+          439,
+          441,
+          445,
+          446,
+          447,
+          449,
+          454,
+          455,
+          1000,
+          2759,
+          3958,
+          331144
+        ],
+        "only_right": []
+      },
+      "roster_vs_player_stats": {
+        "left_count": 36,
+        "right_count": 20,
+        "intersection_count": 20,
+        "only_left": [
+          418,
+          430,
+          431,
+          432,
+          439,
+          441,
+          445,
+          446,
+          447,
+          449,
+          454,
+          455,
+          1000,
+          2759,
+          3958,
+          331144
+        ],
+        "only_right": []
+      },
+      "lineups_vs_player_stats": {
+        "left_count": 20,
+        "right_count": 20,
+        "intersection_count": 20,
+        "only_left": [],
+        "only_right": []
+      },
+      "lineup_records": 20,
+      "player_stat_records": 20
+    }
+  },
+  "nested_nulls": {},
+  "missing_related_files": [],
+  "notes": [
+    "players_catalog.json contiene solo cinco registros; no es un catálogo completo.",
+    "Los rosters se comparan por team_id y player.id.",
+    "Los registros sin participación y sus valores nulos se conservan."
+  ],
+  "catalog_sample": {
+    "records": 5,
+    "sample_player_ids_found": 0,
+    "sample_player_ids_not_found": 73,
+    "interpretation": "La ausencia en esta muestra de cinco jugadores no demuestra que el jugador no exista en el catálogo completo."
+  }
+}

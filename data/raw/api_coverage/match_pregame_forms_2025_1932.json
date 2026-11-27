@@ -1,0 +1,37 @@
+{
+  "data": [
+    {
+      "match_id": 1932,
+      "team_id": 5,
+      "is_home": true,
+      "avg_rating": 6.8,
+      "position": 7,
+      "value": "53",
+      "form": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "match_id": 1932,
+      "team_id": 14,
+      "is_home": false,
+      "avg_rating": 6.9,
+      "position": 3,
+      "value": "68",
+      "form": [
+        "W",
+        "W",
+        "W",
+        "D",
+        "W"
+      ]
+    }
+  ],
+  "meta": {
+    "per_page": 100
+  }
+}

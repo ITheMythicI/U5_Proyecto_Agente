@@ -1,0 +1,106 @@
+{
+  "created_at": "2026-11-26T21:45:00",
+  "tasks": {
+    "roster_s2022_t2": {
+      "task_id": "roster_s2022_t2",
+      "endpoint": "rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2022,
+        "team_id": 2
+      },
+      "params_signature": "b236960d",
+      "status": "completed",
+      "next_cursor": null,
+      "pages_downloaded": 1,
+      "total_records": 35,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2022_t2_page_1.json"
+      ],
+      "created_at": "2026-11-26T21:59:57.040772",
+      "updated_at": "2026-11-26T22:00:13.853600",
+      "error_message": null
+    },
+    "roster_s2023_t2": {
+      "task_id": "roster_s2023_t2",
+      "endpoint": "rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2023,
+        "team_id": 2
+      },
+      "params_signature": "9af5486d",
+      "status": "completed",
+      "next_cursor": null,
+      "pages_downloaded": 1,
+      "total_records": 32,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2023_t2_page_1.json"
+      ],
+      "created_at": "2026-11-26T22:00:13.856536",
+      "updated_at": "2026-11-26T22:00:27.085030",
+      "error_message": null
+    },
+    "roster_s2024_t1": {
+      "task_id": "roster_s2024_t1",
+      "endpoint": "rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2024,
+        "team_id": 1
+      },
+      "params_signature": "8ad2529b",
+      "status": "completed",
+      "next_cursor": null,
+      "pages_downloaded": 1,
+      "total_records": 32,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2024_t1_page_1.json"
+      ],
+      "created_at": "2026-11-26T22:00:27.089478",
+      "updated_at": "2026-11-26T22:00:41.815457",
+      "error_message": null
+    },
+    "roster_s2025_t5": {
+      "task_id": "roster_s2025_t5",
+      "endpoint": "rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2025,
+        "team_id": 5
+      },
+      "params_signature": "3c7d5979",
+      "status": "completed",
+      "next_cursor": null,
+      "pages_downloaded": 1,
+      "total_records": 37,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2025_t5_page_1.json"
+      ],
+      "created_at": "2026-11-26T22:00:41.818427",
+      "updated_at": "2026-11-26T22:00:56.770980",
+      "error_message": null
+    },
+    "roster_s2025_t14": {
+      "task_id": "roster_s2025_t14",
+      "endpoint": "rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2025,
+        "team_id": 14
+      },
+      "params_signature": "4e199be0",
+      "status": "completed",
+      "next_cursor": null,
+      "pages_downloaded": 1,
+      "total_records": 36,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2025_t14_page_1.json"
+      ],
+      "created_at": "2026-11-26T22:00:56.775665",
+      "updated_at": "2026-11-26T22:01:11.885157",
+      "error_message": null
+    }
+  },
+  "updated_at": "2026-11-26T22:01:11.887038"
+}

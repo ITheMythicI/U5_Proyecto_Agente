@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-11-26T22:28:22.467339",
+  "updated_at": "2026-11-26T22:28:37.634467",
+  "tasks": {
+    "match_pregame_forms_s2025_m1932": {
+      "task_id": "match_pregame_forms_s2025_m1932",
+      "endpoint": "match_pregame_forms",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "params_signature": "70409e7f",
+      "status": "completed",
+      "next_cursor": null,
+      "pages_downloaded": 1,
+      "total_records": 2,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_pregame_forms/match_pregame_forms_s2025_m1932_page_1.json"
+      ],
+      "created_at": "2026-11-26T22:28:22.467351",
+      "updated_at": "2026-11-26T22:28:37.632395",
+      "error_message": null
+    }
+  }
+}

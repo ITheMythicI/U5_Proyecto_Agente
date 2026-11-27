@@ -183,3 +183,20 @@ class ChartResponse(BaseModel):
     chart_type: str
     format: str
     image_base64: str
+
+
+# ---------------------------------------------------------------------------
+# Catálogo de Herramientas del Agente
+# ---------------------------------------------------------------------------
+
+class ToolItem(BaseModel):
+    name: str
+    description: str
+    category: str
+    parameters: List[Dict[str, Any]]
+
+
+class ToolsListResponse(BaseModel):
+    status: str
+    total_tools: int
+    tools: List[ToolItem]

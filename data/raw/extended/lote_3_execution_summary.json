@@ -1,0 +1,230 @@
+{
+  "batch": "lote_3",
+  "method": "raw_adoption_option_a",
+  "adopted_tasks_count": 8,
+  "adopted_results": [
+    {
+      "task_id": "match_lineups_s2022_m6590",
+      "endpoint": "match_lineups",
+      "match_id": 6590,
+      "records_count": 40,
+      "pydantic_schema": "MatchLineupItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/match_lineups_2022_6590.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2022_m6590_page_1.json",
+      "status": "completed"
+    },
+    {
+      "task_id": "match_lineups_s2023_m8141",
+      "endpoint": "match_lineups",
+      "match_id": 8141,
+      "records_count": 40,
+      "pydantic_schema": "MatchLineupItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/match_lineups_2023_8141.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2023_m8141_page_1.json",
+      "status": "completed"
+    },
+    {
+      "task_id": "match_lineups_s2024_m371",
+      "endpoint": "match_lineups",
+      "match_id": 371,
+      "records_count": 40,
+      "pydantic_schema": "MatchLineupItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/match_lineups_2024_371.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2024_m371_page_1.json",
+      "status": "completed"
+    },
+    {
+      "task_id": "match_lineups_s2025_m1932",
+      "endpoint": "match_lineups",
+      "match_id": 1932,
+      "records_count": 40,
+      "pydantic_schema": "MatchLineupItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/match_lineups_2025_1932.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2025_m1932_page_1.json",
+      "status": "completed"
+    },
+    {
+      "task_id": "player_match_stats_s2022_m6590",
+      "endpoint": "player_match_stats",
+      "match_id": 6590,
+      "records_count": 40,
+      "pydantic_schema": "PlayerMatchStatsItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2022_6590.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2022_m6590_page_1.json",
+      "status": "completed"
+    },
+    {
+      "task_id": "player_match_stats_s2023_m8141",
+      "endpoint": "player_match_stats",
+      "match_id": 8141,
+      "records_count": 40,
+      "pydantic_schema": "PlayerMatchStatsItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2023_8141.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2023_m8141_page_1.json",
+      "status": "completed"
+    },
+    {
+      "task_id": "player_match_stats_s2024_m371",
+      "endpoint": "player_match_stats",
+      "match_id": 371,
+      "records_count": 40,
+      "pydantic_schema": "PlayerMatchStatsItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2024_371.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2024_m371_page_1.json",
+      "status": "completed"
+    },
+    {
+      "task_id": "player_match_stats_s2025_m1932",
+      "endpoint": "player_match_stats",
+      "match_id": 1932,
+      "records_count": 40,
+      "pydantic_schema": "PlayerMatchStatsItem",
+      "source_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2025_1932.json",
+      "dest_path": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2025_m1932_page_1.json",
+      "status": "completed"
+    }
+  ],
+  "validation": {
+    "is_valid": true,
+    "expected_tasks_count": 8,
+    "validated_tasks_count": 8,
+    "complete_tasks_count": 8,
+    "exploratory_partial_count": 0,
+    "summary": {
+      "exploratory_partial_tasks": [],
+      "complete_tasks": [
+        "match_lineups_s2022_m6590",
+        "match_lineups_s2023_m8141",
+        "match_lineups_s2024_m371",
+        "match_lineups_s2025_m1932",
+        "player_match_stats_s2022_m6590",
+        "player_match_stats_s2023_m8141",
+        "player_match_stats_s2024_m371",
+        "player_match_stats_s2025_m1932"
+      ]
+    },
+    "errors": [],
+    "details": {
+      "partial_tasks": {},
+      "complete_tasks": {
+        "match_lineups_s2022_m6590": {
+          "endpoint": "match_lineups",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2022_m6590_page_1.json",
+          "checkpoint": "checkpoint_match_lineups.json"
+        },
+        "match_lineups_s2023_m8141": {
+          "endpoint": "match_lineups",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2023_m8141_page_1.json",
+          "checkpoint": "checkpoint_match_lineups.json"
+        },
+        "match_lineups_s2024_m371": {
+          "endpoint": "match_lineups",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2024_m371_page_1.json",
+          "checkpoint": "checkpoint_match_lineups.json"
+        },
+        "match_lineups_s2025_m1932": {
+          "endpoint": "match_lineups",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_lineups/match_lineups_s2025_m1932_page_1.json",
+          "checkpoint": "checkpoint_match_lineups.json"
+        },
+        "player_match_stats_s2022_m6590": {
+          "endpoint": "player_match_stats",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2022_m6590_page_1.json",
+          "checkpoint": "checkpoint_player_match_stats.json"
+        },
+        "player_match_stats_s2023_m8141": {
+          "endpoint": "player_match_stats",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2023_m8141_page_1.json",
+          "checkpoint": "checkpoint_player_match_stats.json"
+        },
+        "player_match_stats_s2024_m371": {
+          "endpoint": "player_match_stats",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2024_m371_page_1.json",
+          "checkpoint": "checkpoint_player_match_stats.json"
+        },
+        "player_match_stats_s2025_m1932": {
+          "endpoint": "player_match_stats",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 40 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 40,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2025_m1932_page_1.json",
+          "checkpoint": "checkpoint_player_match_stats.json"
+        }
+      }
+    }
+  },
+  "lakehouse_integrity_before": {
+    "is_valid": true,
+    "table_counts": {
+      "matches": 1140,
+      "matches_features": 1140,
+      "standings": 2,
+      "teams": 24,
+      "teams_clustered": 60
+    },
+    "discrepancies": {},
+    "original_parquets_exist": {
+      "matches.parquet": true,
+      "matches_features.parquet": true,
+      "standings.parquet": true,
+      "teams.parquet": true,
+      "teams_clustered.parquet": true
+    }
+  },
+  "lakehouse_integrity_after": {
+    "is_valid": true,
+    "table_counts": {
+      "matches": 1140,
+      "matches_features": 1140,
+      "standings": 2,
+      "teams": 24,
+      "teams_clustered": 60
+    },
+    "discrepancies": {},
+    "original_parquets_exist": {
+      "matches.parquet": true,
+      "matches_features.parquet": true,
+      "standings.parquet": true,
+      "teams.parquet": true,
+      "teams_clustered.parquet": true
+    }
+  },
+  "completed_at": "2026-11-26T22:25:28.318508"
+}

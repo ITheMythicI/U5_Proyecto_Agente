@@ -1,0 +1,257 @@
+{
+  "batch": "Lote 1 Free",
+  "executed_at": "2026-11-26T22:01:11.970326",
+  "total_duration_seconds": 75.33,
+  "total_http_requests": 6,
+  "request_history": [
+    {
+      "endpoint": "/players",
+      "params": {
+        "per_page": 100
+      },
+      "status": 200,
+      "records_count": 100,
+      "next_cursor": 2090,
+      "duration_seconds": 0.44,
+      "timestamp": "2026-11-26T21:59:57.032476"
+    },
+    {
+      "endpoint": "/rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2022,
+        "team_id": 2
+      },
+      "status": 200,
+      "records_count": 35,
+      "next_cursor": null,
+      "duration_seconds": 16.8,
+      "timestamp": "2026-11-26T22:00:13.848732"
+    },
+    {
+      "endpoint": "/rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2023,
+        "team_id": 2
+      },
+      "status": 200,
+      "records_count": 32,
+      "next_cursor": null,
+      "duration_seconds": 13.21,
+      "timestamp": "2026-11-26T22:00:27.073167"
+    },
+    {
+      "endpoint": "/rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2024,
+        "team_id": 1
+      },
+      "status": 200,
+      "records_count": 32,
+      "next_cursor": null,
+      "duration_seconds": 14.72,
+      "timestamp": "2026-11-26T22:00:41.809874"
+    },
+    {
+      "endpoint": "/rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2025,
+        "team_id": 5
+      },
+      "status": 200,
+      "records_count": 37,
+      "next_cursor": null,
+      "duration_seconds": 14.94,
+      "timestamp": "2026-11-26T22:00:56.757613"
+    },
+    {
+      "endpoint": "/rosters",
+      "params": {
+        "per_page": 100,
+        "season": 2025,
+        "team_id": 14
+      },
+      "status": 200,
+      "records_count": 36,
+      "next_cursor": null,
+      "duration_seconds": 15.09,
+      "timestamp": "2026-11-26T22:01:11.872109"
+    }
+  ],
+  "tasks_executed": [
+    {
+      "task_id": "players_catalog_audited_sample",
+      "status": "in_progress",
+      "resumed": true,
+      "pages_downloaded": 1,
+      "total_records": 100,
+      "next_cursor": 2090,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/players/players_catalog_audited_sample_page_1.json"
+      ]
+    },
+    {
+      "task_id": "roster_s2022_t2",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 35,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2022_t2_page_1.json"
+      ]
+    },
+    {
+      "task_id": "roster_s2023_t2",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 32,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2023_t2_page_1.json"
+      ]
+    },
+    {
+      "task_id": "roster_s2024_t1",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 32,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2024_t1_page_1.json"
+      ]
+    },
+    {
+      "task_id": "roster_s2025_t5",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 37,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2025_t5_page_1.json"
+      ]
+    },
+    {
+      "task_id": "roster_s2025_t14",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 36,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2025_t14_page_1.json"
+      ]
+    }
+  ],
+  "validation_result": {
+    "is_valid": true,
+    "expected_tasks_count": 6,
+    "validated_tasks_count": 6,
+    "complete_tasks_count": 5,
+    "exploratory_partial_count": 1,
+    "summary": {
+      "exploratory_partial_tasks": [
+        "players_catalog_audited_sample"
+      ],
+      "complete_tasks": [
+        "roster_s2022_t2",
+        "roster_s2023_t2",
+        "roster_s2024_t1",
+        "roster_s2025_t5",
+        "roster_s2025_t14"
+      ]
+    },
+    "errors": [],
+    "details": {
+      "partial_tasks": {
+        "players_catalog_audited_sample": {
+          "endpoint": "players",
+          "status": "in_progress",
+          "classification": "exploratory_partial",
+          "description": "Consulta exploratoria parcial (1 pág, 100 reg, cursor activo 2090 preservado)",
+          "pages_downloaded": 1,
+          "total_records": 100,
+          "active_cursor": 2090,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/players/players_catalog_audited_sample_page_1.json",
+          "checkpoint": "checkpoint_players.json"
+        }
+      },
+      "complete_tasks": {
+        "roster_s2022_t2": {
+          "endpoint": "rosters",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 35 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 35,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2022_t2_page_1.json",
+          "checkpoint": "checkpoint_rosters.json"
+        },
+        "roster_s2023_t2": {
+          "endpoint": "rosters",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 32 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 32,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2023_t2_page_1.json",
+          "checkpoint": "checkpoint_rosters.json"
+        },
+        "roster_s2024_t1": {
+          "endpoint": "rosters",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 32 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 32,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2024_t1_page_1.json",
+          "checkpoint": "checkpoint_rosters.json"
+        },
+        "roster_s2025_t5": {
+          "endpoint": "rosters",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 37 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 37,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2025_t5_page_1.json",
+          "checkpoint": "checkpoint_rosters.json"
+        },
+        "roster_s2025_t14": {
+          "endpoint": "rosters",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 36 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 36,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/rosters/roster_s2025_t14_page_1.json",
+          "checkpoint": "checkpoint_rosters.json"
+        }
+      }
+    }
+  },
+  "lakehouse_integrity": {
+    "is_valid": true,
+    "table_counts": {
+      "matches": 1140,
+      "matches_features": 1140,
+      "standings": 2,
+      "teams": 24,
+      "teams_clustered": 60
+    },
+    "discrepancies": {},
+    "original_parquets_exist": {
+      "matches.parquet": true,
+      "matches_features.parquet": true,
+      "standings.parquet": true,
+      "teams.parquet": true,
+      "teams_clustered.parquet": true
+    }
+  }
+}

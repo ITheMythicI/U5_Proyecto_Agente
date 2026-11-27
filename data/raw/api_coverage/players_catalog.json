@@ -1,0 +1,88 @@
+{
+  "data": [
+    {
+      "id": 214,
+      "first_name": "Aaron",
+      "last_name": "Anselmino",
+      "display_name": "Aaron Anselmino",
+      "short_name": "A. Anselmino",
+      "date_of_birth": "2005-04-29",
+      "age": 21,
+      "height": "6' 1\"",
+      "weight": "183 lbs",
+      "citizenship": "Argentina",
+      "preferred_foot": "Right",
+      "team_ids": [
+        7
+      ]
+    },
+    {
+      "id": 4027,
+      "first_name": "Aaron",
+      "last_name": "Bott",
+      "display_name": "Aaron Bott",
+      "short_name": "A. Bott",
+      "date_of_birth": "2004-09-06",
+      "age": 21,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": "Right",
+      "team_ids": [
+        16
+      ]
+    },
+    {
+      "id": 6375,
+      "first_name": "Aaron",
+      "last_name": "Connolly",
+      "display_name": "Aaron Connolly",
+      "short_name": "A Connolly",
+      "date_of_birth": "2000-01-28",
+      "age": 25,
+      "height": "5' 9\"",
+      "weight": "161 lbs",
+      "citizenship": "Republic of Ireland",
+      "preferred_foot": null,
+      "team_ids": [
+        5
+      ]
+    },
+    {
+      "id": 583,
+      "first_name": "Aaron",
+      "last_name": "Cresswell",
+      "display_name": "Aaron Cresswell",
+      "short_name": "A Cresswell",
+      "date_of_birth": "1989-12-15",
+      "age": 36,
+      "height": "5' 7\"",
+      "weight": "146 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        19
+      ]
+    },
+    {
+      "id": 101,
+      "first_name": "Aaron",
+      "last_name": "Hickey",
+      "display_name": "Aaron Hickey",
+      "short_name": "A. Hickey",
+      "date_of_birth": "2002-06-10",
+      "age": 24,
+      "height": "6' 1\"",
+      "weight": "159 lbs",
+      "citizenship": "Scotland",
+      "preferred_foot": "Both",
+      "team_ids": [
+        4
+      ]
+    }
+  ],
+  "meta": {
+    "next_cursor": 101,
+    "per_page": 5
+  }
+}

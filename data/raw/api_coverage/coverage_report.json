@@ -1,0 +1,979 @@
+{
+  "generated_at": "2026-11-26T09:46:12.344498",
+  "total_checks": 25,
+  "successful": 25,
+  "errors": 0,
+  "empty_responses": 0,
+  "results": {
+    "players_catalog": {
+      "status": "success",
+      "endpoint": "/players",
+      "params": {
+        "per_page": 5
+      },
+      "records": 5,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "id",
+        "first_name",
+        "last_name",
+        "display_name",
+        "short_name",
+        "date_of_birth",
+        "age",
+        "height",
+        "weight",
+        "citizenship",
+        "preferred_foot",
+        "team_ids"
+      ],
+      "raw_file": "data/raw/api_coverage/players_catalog.json",
+      "checked_at": "2026-11-26T09:40:18.510287"
+    },
+    "roster_2022": {
+      "status": "success",
+      "endpoint": "/rosters",
+      "params": {
+        "team_id": 2,
+        "season": 2022
+      },
+      "records": 35,
+      "empty": false,
+      "response_keys": [
+        "data"
+      ],
+      "sample_fields": [
+        "team_id",
+        "player",
+        "season",
+        "jersey_number",
+        "position",
+        "position_abbreviation",
+        "is_active"
+      ],
+      "raw_file": "data/raw/api_coverage/roster_2022.json",
+      "checked_at": "2026-11-26T09:40:27.432515"
+    },
+    "roster_2023": {
+      "status": "success",
+      "endpoint": "/rosters",
+      "params": {
+        "team_id": 2,
+        "season": 2023
+      },
+      "records": 32,
+      "empty": false,
+      "response_keys": [
+        "data"
+      ],
+      "sample_fields": [
+        "team_id",
+        "player",
+        "season",
+        "jersey_number",
+        "position",
+        "position_abbreviation",
+        "is_active"
+      ],
+      "raw_file": "data/raw/api_coverage/roster_2023.json",
+      "checked_at": "2026-11-26T09:40:43.351675"
+    },
+    "roster_2024": {
+      "status": "success",
+      "endpoint": "/rosters",
+      "params": {
+        "team_id": 1,
+        "season": 2024
+      },
+      "records": 32,
+      "empty": false,
+      "response_keys": [
+        "data"
+      ],
+      "sample_fields": [
+        "team_id",
+        "player",
+        "season",
+        "jersey_number",
+        "position",
+        "position_abbreviation",
+        "is_active"
+      ],
+      "raw_file": "data/raw/api_coverage/roster_2024.json",
+      "checked_at": "2026-11-26T09:40:57.515371"
+    },
+    "roster_2025": {
+      "status": "success",
+      "endpoint": "/rosters",
+      "params": {
+        "team_id": 2,
+        "season": 2025
+      },
+      "records": 39,
+      "empty": false,
+      "response_keys": [
+        "data"
+      ],
+      "sample_fields": [
+        "team_id",
+        "player",
+        "season",
+        "jersey_number",
+        "position",
+        "position_abbreviation",
+        "is_active"
+      ],
+      "raw_file": "data/raw/api_coverage/roster_2025.json",
+      "checked_at": "2026-11-26T09:41:12.319792"
+    },
+    "player_match_stats_2022_6590": {
+      "status": "success",
+      "endpoint": "/player_match_stats",
+      "params": {
+        "match_ids[]": 6590,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "player_id",
+        "team_id",
+        "appearances",
+        "goals",
+        "assists",
+        "shots_total",
+        "shots_on_target",
+        "fouls_committed",
+        "fouls_suffered",
+        "offsides",
+        "saves",
+        "yellow_cards",
+        "red_cards",
+        "own_goals",
+        "rating",
+        "minutes_played",
+        "expected_goals",
+        "expected_assists",
+        "key_passes",
+        "passes_total",
+        "passes_accurate",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "dribbles_attempted",
+        "dribbles_completed",
+        "duels_won",
+        "duels_lost",
+        "aerial_duels_won",
+        "aerial_duels_lost",
+        "tackles",
+        "tackles_won",
+        "interceptions",
+        "clearances",
+        "ball_recoveries",
+        "touches",
+        "possession_lost",
+        "was_fouled",
+        "big_chances_created",
+        "big_chances_missed",
+        "blocked_shots",
+        "hit_woodwork",
+        "total_progression",
+        "ball_carries_count",
+        "ball_carries_distance",
+        "goalkeeper_saves",
+        "saves_inside_box",
+        "penalty_saves",
+        "punches",
+        "keeper_sweeper_total",
+        "keeper_sweeper_accurate",
+        "shirt_number",
+        "lineup_position",
+        "was_substitute"
+      ],
+      "raw_file": "data/raw/api_coverage/player_match_stats_2022_6590.json",
+      "checked_at": "2026-11-26T09:41:27.353003"
+    },
+    "team_match_stats_2022_6590": {
+      "status": "success",
+      "endpoint": "/team_match_stats",
+      "params": {
+        "match_ids[]": 6590,
+        "per_page": 100
+      },
+      "records": 2,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "possession_pct",
+        "shots",
+        "shots_on_target",
+        "fouls",
+        "yellow_cards",
+        "red_cards",
+        "corners",
+        "passes",
+        "pass_accuracy_pct",
+        "expected_goals",
+        "big_chances",
+        "big_chances_missed",
+        "shots_off_target",
+        "shots_blocked",
+        "shots_inside_box",
+        "shots_outside_box",
+        "hit_woodwork",
+        "offsides",
+        "throw_ins",
+        "goal_kicks",
+        "free_kicks",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "ground_duels_won",
+        "ground_duels_total",
+        "aerial_duels_won",
+        "aerial_duels_total",
+        "dribbles_completed",
+        "dribbles_total",
+        "tackles",
+        "interceptions",
+        "clearances",
+        "saves",
+        "big_saves"
+      ],
+      "raw_file": "data/raw/api_coverage/team_match_stats_2022_6590.json",
+      "checked_at": "2026-11-26T09:41:42.573273"
+    },
+    "match_events_2022_6590": {
+      "status": "success",
+      "endpoint": "/match_events",
+      "params": {
+        "match_ids[]": 6590,
+        "per_page": 100
+      },
+      "records": 15,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "id",
+        "match_id",
+        "team_id",
+        "event_type",
+        "event_time",
+        "period",
+        "player",
+        "secondary_player",
+        "goal_type",
+        "is_own_goal"
+      ],
+      "raw_file": "data/raw/api_coverage/match_events_2022_6590.json",
+      "checked_at": "2026-11-26T09:41:57.372252"
+    },
+    "match_lineups_2022_6590": {
+      "status": "success",
+      "endpoint": "/match_lineups",
+      "params": {
+        "match_ids[]": 6590,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "player",
+        "is_starter",
+        "position",
+        "position_abbreviation",
+        "formation_position",
+        "jersey_number"
+      ],
+      "raw_file": "data/raw/api_coverage/match_lineups_2022_6590.json",
+      "checked_at": "2026-11-26T09:42:12.428088"
+    },
+    "player_match_stats_2023_8141": {
+      "status": "success",
+      "endpoint": "/player_match_stats",
+      "params": {
+        "match_ids[]": 8141,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "player_id",
+        "team_id",
+        "appearances",
+        "goals",
+        "assists",
+        "shots_total",
+        "shots_on_target",
+        "fouls_committed",
+        "fouls_suffered",
+        "offsides",
+        "saves",
+        "yellow_cards",
+        "red_cards",
+        "own_goals",
+        "rating",
+        "minutes_played",
+        "expected_goals",
+        "expected_assists",
+        "key_passes",
+        "passes_total",
+        "passes_accurate",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "dribbles_attempted",
+        "dribbles_completed",
+        "duels_won",
+        "duels_lost",
+        "aerial_duels_won",
+        "aerial_duels_lost",
+        "tackles",
+        "tackles_won",
+        "interceptions",
+        "clearances",
+        "ball_recoveries",
+        "touches",
+        "possession_lost",
+        "was_fouled",
+        "big_chances_created",
+        "big_chances_missed",
+        "blocked_shots",
+        "hit_woodwork",
+        "total_progression",
+        "ball_carries_count",
+        "ball_carries_distance",
+        "goalkeeper_saves",
+        "saves_inside_box",
+        "penalty_saves",
+        "punches",
+        "keeper_sweeper_total",
+        "keeper_sweeper_accurate",
+        "shirt_number",
+        "lineup_position",
+        "was_substitute"
+      ],
+      "raw_file": "data/raw/api_coverage/player_match_stats_2023_8141.json",
+      "checked_at": "2026-11-26T09:42:27.713111"
+    },
+    "team_match_stats_2023_8141": {
+      "status": "success",
+      "endpoint": "/team_match_stats",
+      "params": {
+        "match_ids[]": 8141,
+        "per_page": 100
+      },
+      "records": 2,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "possession_pct",
+        "shots",
+        "shots_on_target",
+        "fouls",
+        "yellow_cards",
+        "red_cards",
+        "corners",
+        "passes",
+        "pass_accuracy_pct",
+        "expected_goals",
+        "big_chances",
+        "big_chances_missed",
+        "shots_off_target",
+        "shots_blocked",
+        "shots_inside_box",
+        "shots_outside_box",
+        "hit_woodwork",
+        "offsides",
+        "throw_ins",
+        "goal_kicks",
+        "free_kicks",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "ground_duels_won",
+        "ground_duels_total",
+        "aerial_duels_won",
+        "aerial_duels_total",
+        "dribbles_completed",
+        "dribbles_total",
+        "tackles",
+        "interceptions",
+        "clearances",
+        "saves",
+        "big_saves"
+      ],
+      "raw_file": "data/raw/api_coverage/team_match_stats_2023_8141.json",
+      "checked_at": "2026-11-26T09:42:42.342340"
+    },
+    "match_events_2023_8141": {
+      "status": "success",
+      "endpoint": "/match_events",
+      "params": {
+        "match_ids[]": 8141,
+        "per_page": 100
+      },
+      "records": 16,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "id",
+        "match_id",
+        "team_id",
+        "event_type",
+        "event_time",
+        "period",
+        "player",
+        "secondary_player",
+        "goal_type",
+        "is_own_goal"
+      ],
+      "raw_file": "data/raw/api_coverage/match_events_2023_8141.json",
+      "checked_at": "2026-11-26T09:42:57.370967"
+    },
+    "match_lineups_2023_8141": {
+      "status": "success",
+      "endpoint": "/match_lineups",
+      "params": {
+        "match_ids[]": 8141,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "player",
+        "is_starter",
+        "position",
+        "position_abbreviation",
+        "formation_position",
+        "jersey_number"
+      ],
+      "raw_file": "data/raw/api_coverage/match_lineups_2023_8141.json",
+      "checked_at": "2026-11-26T09:43:12.333681"
+    },
+    "player_match_stats_2024_371": {
+      "status": "success",
+      "endpoint": "/player_match_stats",
+      "params": {
+        "match_ids[]": 371,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "player_id",
+        "team_id",
+        "appearances",
+        "goals",
+        "assists",
+        "shots_total",
+        "shots_on_target",
+        "fouls_committed",
+        "fouls_suffered",
+        "offsides",
+        "saves",
+        "yellow_cards",
+        "red_cards",
+        "own_goals",
+        "rating",
+        "minutes_played",
+        "expected_goals",
+        "expected_assists",
+        "key_passes",
+        "passes_total",
+        "passes_accurate",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "dribbles_attempted",
+        "dribbles_completed",
+        "duels_won",
+        "duels_lost",
+        "aerial_duels_won",
+        "aerial_duels_lost",
+        "tackles",
+        "tackles_won",
+        "interceptions",
+        "clearances",
+        "ball_recoveries",
+        "touches",
+        "possession_lost",
+        "was_fouled",
+        "big_chances_created",
+        "big_chances_missed",
+        "blocked_shots",
+        "hit_woodwork",
+        "total_progression",
+        "ball_carries_count",
+        "ball_carries_distance",
+        "goalkeeper_saves",
+        "saves_inside_box",
+        "penalty_saves",
+        "punches",
+        "keeper_sweeper_total",
+        "keeper_sweeper_accurate",
+        "shirt_number",
+        "lineup_position",
+        "was_substitute"
+      ],
+      "raw_file": "data/raw/api_coverage/player_match_stats_2024_371.json",
+      "checked_at": "2026-11-26T09:43:27.351905"
+    },
+    "team_match_stats_2024_371": {
+      "status": "success",
+      "endpoint": "/team_match_stats",
+      "params": {
+        "match_ids[]": 371,
+        "per_page": 100
+      },
+      "records": 2,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "possession_pct",
+        "shots",
+        "shots_on_target",
+        "fouls",
+        "yellow_cards",
+        "red_cards",
+        "corners",
+        "passes",
+        "pass_accuracy_pct",
+        "expected_goals",
+        "big_chances",
+        "big_chances_missed",
+        "shots_off_target",
+        "shots_blocked",
+        "shots_inside_box",
+        "shots_outside_box",
+        "hit_woodwork",
+        "offsides",
+        "throw_ins",
+        "goal_kicks",
+        "free_kicks",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "ground_duels_won",
+        "ground_duels_total",
+        "aerial_duels_won",
+        "aerial_duels_total",
+        "dribbles_completed",
+        "dribbles_total",
+        "tackles",
+        "interceptions",
+        "clearances",
+        "saves",
+        "big_saves"
+      ],
+      "raw_file": "data/raw/api_coverage/team_match_stats_2024_371.json",
+      "checked_at": "2026-11-26T09:43:42.646901"
+    },
+    "match_events_2024_371": {
+      "status": "success",
+      "endpoint": "/match_events",
+      "params": {
+        "match_ids[]": 371,
+        "per_page": 100
+      },
+      "records": 14,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "id",
+        "match_id",
+        "team_id",
+        "event_type",
+        "event_time",
+        "period",
+        "player",
+        "secondary_player",
+        "goal_type",
+        "is_own_goal"
+      ],
+      "raw_file": "data/raw/api_coverage/match_events_2024_371.json",
+      "checked_at": "2026-11-26T09:43:57.456578"
+    },
+    "match_lineups_2024_371": {
+      "status": "success",
+      "endpoint": "/match_lineups",
+      "params": {
+        "match_ids[]": 371,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "player",
+        "is_starter",
+        "position",
+        "position_abbreviation",
+        "formation_position",
+        "jersey_number"
+      ],
+      "raw_file": "data/raw/api_coverage/match_lineups_2024_371.json",
+      "checked_at": "2026-11-26T09:44:12.342687"
+    },
+    "player_match_stats_2025_1932": {
+      "status": "success",
+      "endpoint": "/player_match_stats",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "player_id",
+        "team_id",
+        "appearances",
+        "goals",
+        "assists",
+        "shots_total",
+        "shots_on_target",
+        "fouls_committed",
+        "fouls_suffered",
+        "offsides",
+        "saves",
+        "yellow_cards",
+        "red_cards",
+        "own_goals",
+        "rating",
+        "minutes_played",
+        "expected_goals",
+        "expected_assists",
+        "key_passes",
+        "passes_total",
+        "passes_accurate",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "dribbles_attempted",
+        "dribbles_completed",
+        "duels_won",
+        "duels_lost",
+        "aerial_duels_won",
+        "aerial_duels_lost",
+        "tackles",
+        "tackles_won",
+        "interceptions",
+        "clearances",
+        "ball_recoveries",
+        "touches",
+        "possession_lost",
+        "was_fouled",
+        "big_chances_created",
+        "big_chances_missed",
+        "blocked_shots",
+        "hit_woodwork",
+        "total_progression",
+        "ball_carries_count",
+        "ball_carries_distance",
+        "goalkeeper_saves",
+        "saves_inside_box",
+        "penalty_saves",
+        "punches",
+        "keeper_sweeper_total",
+        "keeper_sweeper_accurate",
+        "shirt_number",
+        "lineup_position",
+        "was_substitute"
+      ],
+      "raw_file": "data/raw/api_coverage/player_match_stats_2025_1932.json",
+      "checked_at": "2026-11-26T09:44:27.365144"
+    },
+    "team_match_stats_2025_1932": {
+      "status": "success",
+      "endpoint": "/team_match_stats",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 2,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "possession_pct",
+        "shots",
+        "shots_on_target",
+        "fouls",
+        "yellow_cards",
+        "red_cards",
+        "corners",
+        "passes",
+        "pass_accuracy_pct",
+        "expected_goals",
+        "big_chances",
+        "big_chances_missed",
+        "shots_off_target",
+        "shots_blocked",
+        "shots_inside_box",
+        "shots_outside_box",
+        "hit_woodwork",
+        "offsides",
+        "throw_ins",
+        "goal_kicks",
+        "free_kicks",
+        "long_balls_total",
+        "long_balls_accurate",
+        "crosses_total",
+        "crosses_accurate",
+        "ground_duels_won",
+        "ground_duels_total",
+        "aerial_duels_won",
+        "aerial_duels_total",
+        "dribbles_completed",
+        "dribbles_total",
+        "tackles",
+        "interceptions",
+        "clearances",
+        "saves",
+        "big_saves"
+      ],
+      "raw_file": "data/raw/api_coverage/team_match_stats_2025_1932.json",
+      "checked_at": "2026-11-26T09:44:42.586013"
+    },
+    "match_events_2025_1932": {
+      "status": "success",
+      "endpoint": "/match_events",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 14,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "id",
+        "match_id",
+        "team_id",
+        "event_type",
+        "event_time",
+        "period",
+        "player",
+        "secondary_player",
+        "goal_type",
+        "is_own_goal"
+      ],
+      "raw_file": "data/raw/api_coverage/match_events_2025_1932.json",
+      "checked_at": "2026-11-26T09:44:57.349512"
+    },
+    "match_lineups_2025_1932": {
+      "status": "success",
+      "endpoint": "/match_lineups",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 40,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "player",
+        "is_starter",
+        "position",
+        "position_abbreviation",
+        "formation_position",
+        "jersey_number"
+      ],
+      "raw_file": "data/raw/api_coverage/match_lineups_2025_1932.json",
+      "checked_at": "2026-11-26T09:45:12.352533"
+    },
+    "match_shots_2025_1932": {
+      "status": "success",
+      "endpoint": "/match_shots",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 23,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "id",
+        "match_id",
+        "player_id",
+        "team_id",
+        "is_home",
+        "shot_type",
+        "situation",
+        "body_part",
+        "goal_type",
+        "xg",
+        "xgot",
+        "player_x",
+        "player_y",
+        "goal_mouth_x",
+        "goal_mouth_y",
+        "block_x",
+        "block_y",
+        "time_minute",
+        "added_time",
+        "time_seconds"
+      ],
+      "raw_file": "data/raw/api_coverage/match_shots_2025_1932.json",
+      "checked_at": "2026-11-26T09:45:27.463736"
+    },
+    "match_momentum_2025_1932": {
+      "status": "success",
+      "endpoint": "/match_momentum",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 92,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "minute",
+        "value"
+      ],
+      "raw_file": "data/raw/api_coverage/match_momentum_2025_1932.json",
+      "checked_at": "2026-11-26T09:45:42.420409"
+    },
+    "match_best_players_2025_1932": {
+      "status": "success",
+      "endpoint": "/match_best_players",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 14,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "player_id",
+        "team_id",
+        "is_home",
+        "side_rank",
+        "is_man_of_match",
+        "rating"
+      ],
+      "raw_file": "data/raw/api_coverage/match_best_players_2025_1932.json",
+      "checked_at": "2026-11-26T09:45:57.590800"
+    },
+    "match_pregame_forms_2025_1932": {
+      "status": "success",
+      "endpoint": "/match_pregame_forms",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "records": 2,
+      "empty": false,
+      "response_keys": [
+        "data",
+        "meta"
+      ],
+      "sample_fields": [
+        "match_id",
+        "team_id",
+        "is_home",
+        "avg_rating",
+        "position",
+        "value",
+        "form"
+      ],
+      "raw_file": "data/raw/api_coverage/match_pregame_forms_2025_1932.json",
+      "checked_at": "2026-11-26T09:46:12.342258"
+    }
+  }
+}

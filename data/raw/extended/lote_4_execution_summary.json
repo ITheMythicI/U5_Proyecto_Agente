@@ -1,0 +1,339 @@
+{
+  "batch": "lote_4",
+  "executed_at": "2026-11-26T22:28:37.732596",
+  "duration_seconds": 45.4,
+  "executed_tasks_count": 4,
+  "results": [
+    {
+      "task_id": "match_shots_s2025_m1932",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 23,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_shots/match_shots_s2025_m1932_page_1.json"
+      ]
+    },
+    {
+      "task_id": "match_momentum_s2025_m1932",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 92,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_momentum/match_momentum_s2025_m1932_page_1.json"
+      ]
+    },
+    {
+      "task_id": "match_best_players_s2025_m1932",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 14,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_best_players/match_best_players_s2025_m1932_page_1.json"
+      ]
+    },
+    {
+      "task_id": "match_pregame_forms_s2025_m1932",
+      "status": "completed",
+      "resumed": false,
+      "pages_downloaded": 1,
+      "total_records": 2,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_pregame_forms/match_pregame_forms_s2025_m1932_page_1.json"
+      ]
+    }
+  ],
+  "validation": {
+    "is_valid": true,
+    "expected_tasks_count": 4,
+    "validated_tasks_count": 4,
+    "complete_tasks_count": 4,
+    "exploratory_partial_count": 0,
+    "summary": {
+      "exploratory_partial_tasks": [],
+      "complete_tasks": [
+        "match_shots_s2025_m1932",
+        "match_momentum_s2025_m1932",
+        "match_best_players_s2025_m1932",
+        "match_pregame_forms_s2025_m1932"
+      ]
+    },
+    "errors": [],
+    "details": {
+      "partial_tasks": {},
+      "complete_tasks": {
+        "match_shots_s2025_m1932": {
+          "endpoint": "match_shots",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 23 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 23,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_shots/match_shots_s2025_m1932_page_1.json",
+          "checkpoint": "checkpoint_match_shots.json"
+        },
+        "match_momentum_s2025_m1932": {
+          "endpoint": "match_momentum",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 92 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 92,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_momentum/match_momentum_s2025_m1932_page_1.json",
+          "checkpoint": "checkpoint_match_momentum.json"
+        },
+        "match_best_players_s2025_m1932": {
+          "endpoint": "match_best_players",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 14 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 14,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_best_players/match_best_players_s2025_m1932_page_1.json",
+          "checkpoint": "checkpoint_match_best_players.json"
+        },
+        "match_pregame_forms_s2025_m1932": {
+          "endpoint": "match_pregame_forms",
+          "status": "completed",
+          "classification": "complete",
+          "description": "Plantilla completa verificada (1 páginas, 2 jugadores, cursor nulo)",
+          "pages_downloaded": 1,
+          "total_records": 2,
+          "last_page_file": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_pregame_forms/match_pregame_forms_s2025_m1932_page_1.json",
+          "checkpoint": "checkpoint_match_pregame_forms.json"
+        }
+      }
+    }
+  },
+  "lakehouse_integrity_before": {
+    "is_valid": true,
+    "table_counts": {
+      "matches": 1140,
+      "matches_features": 1140,
+      "standings": 2,
+      "teams": 24,
+      "teams_clustered": 60
+    },
+    "discrepancies": {},
+    "original_parquets_exist": {
+      "matches.parquet": true,
+      "matches_features.parquet": true,
+      "standings.parquet": true,
+      "teams.parquet": true,
+      "teams_clustered.parquet": true
+    }
+  },
+  "lakehouse_integrity_after": {
+    "is_valid": true,
+    "table_counts": {
+      "matches": 1140,
+      "matches_features": 1140,
+      "standings": 2,
+      "teams": 24,
+      "teams_clustered": 60
+    },
+    "discrepancies": {},
+    "original_parquets_exist": {
+      "matches.parquet": true,
+      "matches_features.parquet": true,
+      "standings.parquet": true,
+      "teams.parquet": true,
+      "teams_clustered.parquet": true
+    }
+  },
+  "cumulative_stats": {
+    "total_tasks_count": 26,
+    "total_raw_records": 790,
+    "total_raw_pages": 26,
+    "tasks": {
+      "match_best_players_s2025_m1932": {
+        "endpoint": "match_best_players",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 14,
+        "next_cursor": null
+      },
+      "match_events_s2022_m6590": {
+        "endpoint": "match_events",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 15,
+        "next_cursor": null
+      },
+      "match_events_s2023_m8141": {
+        "endpoint": "match_events",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 16,
+        "next_cursor": null
+      },
+      "match_events_s2024_m371": {
+        "endpoint": "match_events",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 14,
+        "next_cursor": null
+      },
+      "match_events_s2025_m1932": {
+        "endpoint": "match_events",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 14,
+        "next_cursor": null
+      },
+      "match_lineups_s2022_m6590": {
+        "endpoint": "match_lineups",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "match_lineups_s2023_m8141": {
+        "endpoint": "match_lineups",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "match_lineups_s2024_m371": {
+        "endpoint": "match_lineups",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "match_lineups_s2025_m1932": {
+        "endpoint": "match_lineups",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "match_momentum_s2025_m1932": {
+        "endpoint": "match_momentum",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 92,
+        "next_cursor": null
+      },
+      "match_pregame_forms_s2025_m1932": {
+        "endpoint": "match_pregame_forms",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 2,
+        "next_cursor": null
+      },
+      "match_shots_s2025_m1932": {
+        "endpoint": "match_shots",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 23,
+        "next_cursor": null
+      },
+      "player_match_stats_s2022_m6590": {
+        "endpoint": "player_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "player_match_stats_s2023_m8141": {
+        "endpoint": "player_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "player_match_stats_s2024_m371": {
+        "endpoint": "player_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "player_match_stats_s2025_m1932": {
+        "endpoint": "player_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 40,
+        "next_cursor": null
+      },
+      "players_catalog_audited_sample": {
+        "endpoint": "players",
+        "status": "in_progress",
+        "pages_downloaded": 1,
+        "total_records": 100,
+        "next_cursor": 2090
+      },
+      "roster_s2022_t2": {
+        "endpoint": "rosters",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 35,
+        "next_cursor": null
+      },
+      "roster_s2023_t2": {
+        "endpoint": "rosters",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 32,
+        "next_cursor": null
+      },
+      "roster_s2024_t1": {
+        "endpoint": "rosters",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 32,
+        "next_cursor": null
+      },
+      "roster_s2025_t5": {
+        "endpoint": "rosters",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 37,
+        "next_cursor": null
+      },
+      "roster_s2025_t14": {
+        "endpoint": "rosters",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 36,
+        "next_cursor": null
+      },
+      "team_match_stats_s2022_m6590": {
+        "endpoint": "team_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 2,
+        "next_cursor": null
+      },
+      "team_match_stats_s2023_m8141": {
+        "endpoint": "team_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 2,
+        "next_cursor": null
+      },
+      "team_match_stats_s2024_m371": {
+        "endpoint": "team_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 2,
+        "next_cursor": null
+      },
+      "team_match_stats_s2025_m1932": {
+        "endpoint": "team_match_stats",
+        "status": "completed",
+        "pages_downloaded": 1,
+        "total_records": 2,
+        "next_cursor": null
+      }
+    }
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "data": [
+    {
+      "team_id": 14,
+      "player": {
+        "id": 436,
+        "first_name": "Ayden",
+        "last_name": "Heaven",
+        "display_name": "Ayden Heaven",
+        "short_name": "A. Heaven",
+        "date_of_birth": "2006-09-22",
+        "age": 20,
+        "height": "6' 2\"",
+        "weight": "170 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "26",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 3958,
+        "first_name": "Diego",
+        "last_name": "León",
+        "display_name": "Diego León",
+        "short_name": "D. León",
+        "date_of_birth": "2007-04-03",
+        "age": 19,
+        "height": "5' 10\"",
+        "weight": "181 lbs",
+        "citizenship": "Paraguay",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "35",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 431,
+        "first_name": "Diogo",
+        "last_name": "Dalot",
+        "display_name": "Diogo Dalot",
+        "short_name": "D. Dalot",
+        "date_of_birth": "1999-03-18",
+        "age": 27,
+        "height": "6' 0\"",
+        "weight": "181 lbs",
+        "citizenship": "Portugal",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "2",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 455,
+        "first_name": "Godwill",
+        "last_name": "Kukonki",
+        "display_name": "Godwill Kukonki",
+        "short_name": "G. Kukonki",
+        "date_of_birth": "2008-02-06",
+        "age": 18,
+        "height": "6' 5\"",
+        "weight": "185 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "72",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 439,
+        "first_name": "Harry",
+        "last_name": "Amass",
+        "display_name": "Harry Amass",
+        "short_name": "H. Amass",
+        "date_of_birth": "2007-03-16",
+        "age": 19,
+        "height": "5' 11\"",
+        "weight": "157 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "41",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 419,
+        "first_name": "Harry",
+        "last_name": "Maguire",
+        "display_name": "Harry Maguire",
+        "short_name": "H. Maguire",
+        "date_of_birth": "1993-03-05",
+        "age": 33,
+        "height": "6' 4\"",
+        "weight": "196 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "5",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 427,
+        "first_name": "Leny",
+        "last_name": "Yoro",
+        "display_name": "Leny Yoro",
+        "short_name": "L. Yoro",
+        "date_of_birth": "2005-11-13",
+        "age": 21,
+        "height": "6' 3\"",
+        "weight": "183 lbs",
+        "citizenship": "France",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "15",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 420,
+        "first_name": "Lisandro",
+        "last_name": "Martínez",
+        "display_name": "Lisandro Martínez",
+        "short_name": "L. Martínez",
+        "date_of_birth": "1998-01-18",
+        "age": 28,
+        "height": "5' 9\"",
+        "weight": "172 lbs",
+        "citizenship": "Argentina",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "6",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 433,
+        "first_name": "Luke",
+        "last_name": "Shaw",
+        "display_name": "Luke Shaw",
+        "short_name": "L. Shaw",
+        "date_of_birth": "1995-07-12",
+        "age": 31,
+        "height": "5' 10\"",
+        "weight": "174 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "23",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 418,
+        "first_name": "Matthijs",
+        "last_name": "de Ligt",
+        "display_name": "Matthijs de Ligt",
+        "short_name": "M. de Ligt",
+        "date_of_birth": "1999-08-12",
+        "age": 27,
+        "height": "6' 2\"",
+        "weight": "194 lbs",
+        "citizenship": "Netherlands",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "4",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 417,
+        "first_name": "Noussair",
+        "last_name": "Mazraoui",
+        "display_name": "Noussair Mazraoui",
+        "short_name": "N. Mazraoui",
+        "date_of_birth": "1997-11-14",
+        "age": 29,
+        "height": "6' 0\"",
+        "weight": "172 lbs",
+        "citizenship": "Morocco",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "3",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 425,
+        "first_name": "Patrick",
+        "last_name": "Dorgu",
+        "display_name": "Patrick Dorgu",
+        "short_name": "P. Dorgu",
+        "date_of_birth": "2004-10-26",
+        "age": 22,
+        "height": "6' 1\"",
+        "weight": "150 lbs",
+        "citizenship": "Denmark",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "13",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 445,
+        "first_name": "Tyler",
+        "last_name": "Fredricson",
+        "display_name": "Tyler Fredricson",
+        "short_name": "T. Fredricson",
+        "date_of_birth": "2005-02-23",
+        "age": 21,
+        "height": "6' 0\"",
+        "weight": "152 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "33",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 3346,
+        "first_name": "Tyrell",
+        "last_name": "Malacia",
+        "display_name": "Tyrell Malacia",
+        "short_name": "T. Malacia",
+        "date_of_birth": "1999-08-17",
+        "age": 27,
+        "height": "5' 7\"",
+        "weight": "148 lbs",
+        "citizenship": "Netherlands",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "12",
+      "position": "Defender",
+      "position_abbreviation": "D",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 428,
+        "first_name": "Amad",
+        "last_name": "Diallo",
+        "display_name": "Amad Diallo",
+        "short_name": "A. Diallo",
+        "date_of_birth": "2002-07-11",
+        "age": 24,
+        "height": "5' 8\"",
+        "weight": "159 lbs",
+        "citizenship": "Ivory Coast",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "16",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 454,
+        "first_name": "Bendito",
+        "last_name": "Mantato",
+        "display_name": "Bendito Mantato",
+        "short_name": "B. Mantato",
+        "date_of_birth": "2008-01-25",
+        "age": 18,
+        "height": "5' 11\"",
+        "weight": null,
+        "citizenship": "England",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "70",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 1000,
+        "first_name": "Benjamin",
+        "last_name": "Sesko",
+        "display_name": "Benjamin Sesko",
+        "short_name": "B. Sesko",
+        "date_of_birth": "2003-05-31",
+        "age": 23,
+        "height": "6' 5\"",
+        "weight": "185 lbs",
+        "citizenship": "Slovenia",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "30",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 115,
+        "first_name": "Bryan",
+        "last_name": "Mbeumo",
+        "display_name": "Bryan Mbeumo",
+        "short_name": "B. Mbeumo",
+        "date_of_birth": "1999-08-07",
+        "age": 27,
+        "height": "5' 8\"",
+        "weight": "139 lbs",
+        "citizenship": "Cameroon",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "19",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 446,
+        "first_name": "Chido",
+        "last_name": "Obi",
+        "display_name": "Chido Obi",
+        "short_name": "C. Obi",
+        "date_of_birth": "2007-11-29",
+        "age": 18,
+        "height": "6' 2\"",
+        "weight": "150 lbs",
+        "citizenship": "Denmark",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "32",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 2759,
+        "first_name": "Ethan",
+        "last_name": "Wheatley",
+        "display_name": "Ethan Wheatley",
+        "short_name": "E. Wheatley",
+        "date_of_birth": "2006-01-20",
+        "age": 20,
+        "height": "6' 2\"",
+        "weight": "168 lbs",
+        "citizenship": "England",
+        "preferred_foot": null
+      },
+      "season": 2025,
+      "jersey_number": "36",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 424,
+        "first_name": "Joshua",
+        "last_name": "Zirkzee",
+        "display_name": "Joshua Zirkzee",
+        "short_name": "J. Zirkzee",
+        "date_of_birth": "2001-05-22",
+        "age": 25,
+        "height": "6' 4\"",
+        "weight": "183 lbs",
+        "citizenship": "Netherlands",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "11",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 621,
+        "first_name": "Matheus",
+        "last_name": "Cunha",
+        "display_name": "Matheus Cunha",
+        "short_name": "M. Cunha",
+        "date_of_birth": "1999-05-27",
+        "age": 27,
+        "height": "6' 0\"",
+        "weight": "168 lbs",
+        "citizenship": "Brazil",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "10",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 3961,
+        "first_name": "Shea",
+        "last_name": "Lacey",
+        "display_name": "Shea Lacey",
+        "short_name": "S. Lacey",
+        "date_of_birth": "2007-04-14",
+        "age": 19,
+        "height": "5' 6\"",
+        "weight": null,
+        "citizenship": "England",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "61",
+      "position": "Forward",
+      "position_abbreviation": "F",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 415,
+        "first_name": "Altay",
+        "last_name": "Bayindir",
+        "display_name": "Altay Bayindir",
+        "short_name": "A. Bayindir",
+        "date_of_birth": "1998-04-14",
+        "age": 28,
+        "height": "6' 6\"",
+        "weight": "192 lbs",
+        "citizenship": "Türkiye",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "1",
+      "position": "Goalkeeper",
+      "position_abbreviation": "G",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 3955,
+        "first_name": "Senne",
+        "last_name": "Lammens",
+        "display_name": "Senne Lammens",
+        "short_name": "S. Lammens",
+        "date_of_birth": "2002-07-07",
+        "age": 24,
+        "height": "6' 4\"",
+        "weight": "192 lbs",
+        "citizenship": "Belgium",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "31",
+      "position": "Goalkeeper",
+      "position_abbreviation": "G",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 432,
+        "first_name": "Tom",
+        "last_name": "Heaton",
+        "display_name": "Tom Heaton",
+        "short_name": "T. Heaton",
+        "date_of_birth": "1986-04-15",
+        "age": 40,
+        "height": "6' 2\"",
+        "weight": "185 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "22",
+      "position": "Goalkeeper",
+      "position_abbreviation": "G",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 422,
+        "first_name": "Bruno",
+        "last_name": "Fernandes",
+        "display_name": "Bruno Fernandes",
+        "short_name": "B. Fernandes",
+        "date_of_birth": "1994-09-08",
+        "age": 32,
+        "height": "6' 0\"",
+        "weight": "139 lbs",
+        "citizenship": "Portugal",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "8",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 430,
+        "first_name": "Casemiro",
+        "last_name": "Casemiro",
+        "display_name": "Casemiro",
+        "short_name": "Casemiro",
+        "date_of_birth": "1992-02-23",
+        "age": 34,
+        "height": "6' 1\"",
+        "weight": "183 lbs",
+        "citizenship": "Brazil",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "18",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 447,
+        "first_name": "Jack",
+        "last_name": "Fletcher",
+        "display_name": "Jack Fletcher",
+        "short_name": "J. Fletcher",
+        "date_of_birth": "2007-03-19",
+        "age": 19,
+        "height": "5' 11\"",
+        "weight": "172 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Left"
+      },
+      "season": 2025,
+      "jersey_number": "38",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 449,
+        "first_name": "Jack",
+        "last_name": "Moorhouse",
+        "display_name": "Jack Moorhouse",
+        "short_name": "J. Moorhouse",
+        "date_of_birth": "2005-11-29",
+        "age": 20,
+        "height": "6' 0\"",
+        "weight": "152 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Both"
+      },
+      "season": 2025,
+      "jersey_number": "48",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 331144,
+        "first_name": "Jim",
+        "last_name": "Thwaites",
+        "display_name": "Jim Thwaites",
+        "short_name": "J. Thwaites",
+        "date_of_birth": "2007-12-20",
+        "age": 18,
+        "height": null,
+        "weight": null,
+        "citizenship": "England",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "77",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 438,
+        "first_name": "Kobbie",
+        "last_name": "Mainoo",
+        "display_name": "Kobbie Mainoo",
+        "short_name": "K. Mainoo",
+        "date_of_birth": "2005-04-19",
+        "age": 21,
+        "height": "6' 0\"",
+        "weight": "159 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "37",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 435,
+        "first_name": "Manuel",
+        "last_name": "Ugarte",
+        "display_name": "Manuel Ugarte",
+        "short_name": "M. Ugarte",
+        "date_of_birth": "2001-04-11",
+        "age": 25,
+        "height": "6' 0\"",
+        "weight": "170 lbs",
+        "citizenship": "Uruguay",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "25",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 421,
+        "first_name": "Mason",
+        "last_name": "Mount",
+        "display_name": "Mason Mount",
+        "short_name": "M. Mount",
+        "date_of_birth": "1999-01-10",
+        "age": 27,
+        "height": "5' 11\"",
+        "weight": "168 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "7",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 441,
+        "first_name": "Toby",
+        "last_name": "Collyer",
+        "display_name": "Toby Collyer",
+        "short_name": "T. Collyer",
+        "date_of_birth": "2004-01-03",
+        "age": 22,
+        "height": "5' 11\"",
+        "weight": "161 lbs",
+        "citizenship": "England",
+        "preferred_foot": "Both"
+      },
+      "season": 2025,
+      "jersey_number": "43",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    },
+    {
+      "team_id": 14,
+      "player": {
+        "id": 90736,
+        "first_name": "Tyler",
+        "last_name": "Fletcher",
+        "display_name": "Tyler Fletcher",
+        "short_name": "T. Fletcher",
+        "date_of_birth": "2007-03-19",
+        "age": 19,
+        "height": "6' 0\"",
+        "weight": "159 lbs",
+        "citizenship": "Scotland",
+        "preferred_foot": "Right"
+      },
+      "season": 2025,
+      "jersey_number": "39",
+      "position": "Midfielder",
+      "position_abbreviation": "M",
+      "is_active": true
+    }
+  ],
+  "meta": {
+    "pages": 1
+  }
+}

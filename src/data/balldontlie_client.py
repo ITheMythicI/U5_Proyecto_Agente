@@ -30,15 +30,25 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 logger = logging.getLogger("BALLDONTLIEClient")
 
 PAID_ENDPOINTS = {
+    # ALL-STAR / GOAT
     "/matches",
     "/match_events",
     "/match_lineups",
-    "/team_match_stats",
-    "/player_match_stats",
-    "/odds",
-    "/match_shots"
-}
 
+    # GOAT
+    "/player_match_stats",
+    "/team_match_stats",
+    "/player_injuries",
+    "/odds",
+    "/odds/player_props",
+    "/odds/player_props/opening",
+    "/match_shots",
+    "/match_momentum",
+    "/match_best_players",
+    "/match_avg_positions",
+    "/match_heatmaps",
+    "/match_pregame_forms",
+}
 
 class BallDontLieAPIError(Exception):
     """Excepción para errores de la API de BallDontLie."""
@@ -74,73 +84,128 @@ class BALLDONTLIEClient:
         if self.api_key:
             self.session.headers.update({"Authorization": self.api_key})
 
-    def _throttle(self) -> None:
-        """Aplica control de tasa estricto para evitar bloqueos por cuota (Rate Limit)."""
-        elapsed = time.time() - self.last_request_time
-        if elapsed < self.request_interval:
-            sleep_time = self.request_interval - elapsed
-            logger.debug(f"Rate Limiter: esperando {sleep_time:.2f}s antes de la siguiente petición...")
-            time.sleep(sleep_time)
-        self.last_request_time = time.time()
 
-    def _request(self, endpoint: str, params: Optional[Dict[str, Any]] = None, max_retries: int = 3) -> Dict[str, Any]:
-        """Realiza una petición HTTP GET con manejo de errores, reintentos y control de pago."""
+    def _throttle(self) -> None:
+        """Garantiza el intervalo mínimo entre solicitudes."""
+        elapsed = time.monotonic() - self.last_request_time
+
+        if elapsed < self.request_interval:
+            wait_time = self.request_interval - elapsed
+            logger.info(
+                f"Rate limiter: esperando {wait_time:.2f}s..."
+            )
+            time.sleep(wait_time)
+
+        self.last_request_time = time.monotonic()
+
+    def _request(
+        self,
+        endpoint: str,
+        params: Optional[Dict[str, Any]] = None,
+        max_retries: int = 4
+    ) -> Dict[str, Any]:
+        """
+        GET resiliente con:
+        - Control de tasa.
+        - Respeto de Retry-After.
+        - Backoff exponencial.
+        - Protección de endpoints de pago.
+        """
+
         clean_endpoint = "/" + endpoint.lstrip("/")
-        
-        # Salvaguarda de endpoints de pago
-        if clean_endpoint in PAID_ENDPOINTS and not self.allow_paid_endpoints:
+
+        if (
+            clean_endpoint in PAID_ENDPOINTS
+            and not self.allow_paid_endpoints
+        ):
             raise PaidEndpointRestrictedError(
-                f"Acceso bloqueado por salvaguarda: El endpoint '{clean_endpoint}' requiere confirmación "
-                "de acceso a plan ALL-STAR / GOAT o prueba activa. No se realizarán llamadas a endpoints de pago "
-                "hasta confirmación explícita."
+                f"Acceso bloqueado: {clean_endpoint} requiere "
+                "autorización explícita."
             )
 
         url = f"{self.base_url}{clean_endpoint}"
-        retries = 0
-        backoff = 2.0
 
-        while retries <= max_retries:
+        for attempt in range(max_retries + 1):
             self._throttle()
+
             try:
-                logger.info(f"GET {url} (params={params})")
-                response = self.session.get(url, params=params, timeout=20)
-                
-                # Manejo de estados HTTP
+                logger.info(
+                    f"GET {clean_endpoint} | "
+                    f"Intento {attempt + 1}/{max_retries + 1}"
+                )
+
+                response = self.session.get(
+                    url,
+                    params=params,
+                    timeout=30
+                )
+
                 if response.status_code == 200:
                     return response.json()
-                elif response.status_code == 401:
-                    if clean_endpoint in PAID_ENDPOINTS:
-                        raise BallDontLieAPIError(
-                            f"Error 401 Unauthorized en endpoint de pago '{clean_endpoint}': "
-                            "La API Key pertenece al plan Free y no tiene suscripción activa para acceder a este recurso "
-                            "(requiere ALL-STAR / GOAT o prueba activa). Se detiene la ingesta conforme a la política de integridad."
-                        )
-                    else:
-                        raise BallDontLieAPIError(
-                            "Error 401 Unauthorized: La API Key de BALLDONTLIE no es válida o está ausente. "
-                            "Verifica BALLDONTLIE_API_KEY en tu archivo .env."
-                        )
-                elif response.status_code == 403:
+
+                if response.status_code in (401, 403):
                     raise BallDontLieAPIError(
-                        f"Error 403 Forbidden en '{clean_endpoint}': El plan actual de la API Key no tiene "
-                        "permisos para este endpoint. Se detiene la ingesta para reportar la limitación."
+                        f"HTTP {response.status_code} en "
+                        f"{clean_endpoint}. Comprueba los permisos "
+                        "de tu cuenta y la API Key."
                     )
-                elif response.status_code == 429:
-                    retries += 1
-                    wait_time = backoff * (2 ** retries)
-                    logger.warning(f"Error 429 Too Many Requests. Reintentando en {wait_time}s (Intento {retries}/{max_retries})...")
+
+                if response.status_code == 429:
+                    if attempt >= max_retries:
+                        raise BallDontLieAPIError(
+                            f"Se agotaron los reintentos por HTTP 429 "
+                            f"en {clean_endpoint}."
+                        )
+
+                    retry_after = response.headers.get("Retry-After")
+
+                    try:
+                        server_wait = float(retry_after)
+                    except (TypeError, ValueError):
+                        server_wait = 60.0
+
+                    exponential_wait = 15.0 * (2 ** attempt)
+
+                    wait_time = max(
+                        server_wait,
+                        exponential_wait,
+                        self.request_interval
+                    )
+
+                    logger.warning(
+                        f"HTTP 429. Esperando {wait_time:.1f}s "
+                        "antes de reintentar."
+                    )
+
                     time.sleep(wait_time)
-                else:
-                    response.raise_for_status()
-            except requests.RequestException as e:
-                retries += 1
-                if retries > max_retries:
-                    raise BallDontLieAPIError(f"Fallo de conexión tras {max_retries} reintentos: {e}")
-                wait_time = backoff * retries
-                logger.warning(f"Error de red: {e}. Reintentando en {wait_time}s...")
+                    continue
+
+                response.raise_for_status()
+
+            except BallDontLieAPIError:
+                raise
+
+            except requests.RequestException as exc:
+                if attempt >= max_retries:
+                    raise BallDontLieAPIError(
+                        f"Error de conexión en {clean_endpoint}: {exc}"
+                    ) from exc
+
+                wait_time = max(
+                    15.0 * (2 ** attempt),
+                    self.request_interval
+                )
+
+                logger.warning(
+                    f"Error de red: {exc}. "
+                    f"Reintentando en {wait_time:.1f}s."
+                )
+
                 time.sleep(wait_time)
 
-        raise BallDontLieAPIError(f"No fue posible completar la petición a {url} tras {max_retries} intentos.")
+        raise BallDontLieAPIError(
+            f"No se pudo completar la petición: {clean_endpoint}"
+        )
 
     def _save_raw_json(self, name: str, data: Any) -> str:
         """Persiste la respuesta cruda en JSON dentro de data/raw/ con marca de tiempo."""

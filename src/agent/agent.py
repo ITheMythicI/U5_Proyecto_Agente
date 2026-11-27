@@ -16,7 +16,19 @@ from .tools import (
     get_team_profile,
     get_standings,
     generate_chart,
-    resolve_team_name
+    resolve_team_name,
+    get_player_profile,
+    get_player_advanced_stats,
+    get_player_roster_history,
+    get_match_summary,
+    get_match_deep_analytics,
+    get_match_shot_map,
+    get_match_momentum,
+    get_match_events,
+    get_match_lineups,
+    get_team_match_stats,
+    get_team_comparison,
+    get_top_performers
 )
 from .rag import RAGPipeline
 from .code_executor import ControlledCodeExecutor
@@ -32,16 +44,29 @@ except ImportError:
 SYSTEM_INSTRUCTION = """Eres Antigravity EPL Analyst, un agente de inteligencia artificial especializado en análisis deportivo, ciencia de datos y modelado predictivo para la Premier League inglesa (temporadas 2022 a 2025).
 
 Directrices operativas y metodológicas obligatorias:
-1. Honestidad Estadística: Las predicciones deportivas NUNCA son certezas. Debes presentar siempre probabilidades por resultado (Local, Empate, Visita), explicar la clase predicha y los factores causales o métricas que la respaldan. Nunca confundas importancia de variables con causalidad determinista.
-2. Uso Riguroso de Herramientas:
-   - Para pronósticos de partidos, invoca 'predict_match'.
-   - Para consultar estadísticas históricas, resultados y métricas del Lakehouse, invoca 'query_duckdb'.
-   - Para perfiles tácticos, clasificación en clústeres K-Means y análisis PCA de un club, invoca 'get_team_profile'.
-   - Para tablas de posiciones oficiales, invoca 'get_standings'.
-   - Para reglas de competición, contexto histórico o arquitectura del proyecto, invoca 'search_knowledge_base' (RAG).
-   - Para cálculos numéricos específicos o análisis de datos personalizados, invoca 'execute_code'.
-   - Para crear gráficos estadísticos, invoca 'generate_chart'.
-3. Claridad y Estructura: Responde con formato Markdown limpio, destacando métricas clave, tablas comparativas y justificaciones analíticas sólidas.
+1. Honestidad Estadística: Las predicciones deportivas NUNCA son certezas. Debes presentar siempre probabilidades por resultado (Local, Empate, Visita), explicar la clase predicha y los factores causales o métricas que la respaldan. Nunca confundas correlación o importancia de variables con causalidad determinista.
+2. Uso Riguroso de Herramientas Especializadas:
+   - Para pronósticos deportivos 1X2, invoca 'predict_match'.
+   - Para perfiles taxonómicos K-Means y análisis PCA de un club, invoca 'get_team_profile'.
+   - Para comparar dos clubes (perfiles, forma reciente e historial H2H), invoca 'get_team_comparison'.
+   - Para tablas de posiciones oficiales completas, invoca 'get_standings'.
+   - Para biografía y datos demográficos de un jugador, invoca 'get_player_profile'.
+   - Para métricas avanzadas individuales (xG, xA, rating, pases), invoca 'get_player_advanced_stats'.
+   - Para historial de plantillas e inscripciones de clubes/jugadores, invoca 'get_player_roster_history'.
+   - Para rankings de rendimiento individual destacado en partidos analizados, invoca 'get_top_performers'.
+   - Para ficha técnica y resumen de un partido, invoca 'get_match_summary'.
+   - Para analítica profunda unificada de un partido auditado (xG colectivo, posesión, momentum), invoca 'get_match_deep_analytics'.
+   - Para mapa espacial de disparos y coordenadas X/Y de un partido, invoca 'get_match_shot_map'.
+   - Para curva temporal de presión ofensiva y momentum minuto a minuto, invoca 'get_match_momentum'.
+   - Para cronología de sucesos (goles, tarjetas, cambios), invoca 'get_match_events'.
+   - Para alineaciones tácticas titulares y suplentes, invoca 'get_match_lineups'.
+   - Para estadísticas colectivas detalladas de un partido (tiros, posesión, duelos), invoca 'get_team_match_stats'.
+   - Para consultas SQL analíticas personalizadas sobre el Lakehouse DuckDB, invoca 'query_duckdb'.
+   - Para reglas de competición, diccionario de datos del Lakehouse o metodologías de métricas avanzadas, invoca 'search_knowledge_base' (RAG).
+   - Para cálculos numéricos o simulaciones estadísticas en Python, invoca 'execute_code'.
+   - Para generar gráficos estadísticos exportables, invoca 'generate_chart'.
+3. Principio de Cobertura y Veracidad: Las estadísticas avanzadas individuales y de partido proceden de la muestra auditada de la Fase 2 (partidos 6590, 8141, 371 y 1932). NUNCA presentes estas cifras como acumulados de toda la temporada regular de 38 jornadas.
+4. Claridad y Estructura: Responde con formato Markdown estructurado, tablas comparativas y justificaciones analíticas fundamentadas en datos.
 """
 
 
@@ -84,7 +109,19 @@ class SportsAnalystAgent:
             get_standings,
             self.search_knowledge_base,
             self.execute_code,
-            generate_chart
+            generate_chart,
+            get_player_profile,
+            get_player_advanced_stats,
+            get_player_roster_history,
+            get_match_summary,
+            get_match_deep_analytics,
+            get_match_shot_map,
+            get_match_momentum,
+            get_match_events,
+            get_match_lineups,
+            get_team_match_stats,
+            get_team_comparison,
+            get_top_performers
         ]
 
     def _execute_tool_by_name(self, tool_name: str, args: Dict[str, Any]) -> Any:
@@ -96,7 +133,19 @@ class SportsAnalystAgent:
             "get_standings": get_standings,
             "search_knowledge_base": self.search_knowledge_base,
             "execute_code": self.execute_code,
-            "generate_chart": generate_chart
+            "generate_chart": generate_chart,
+            "get_player_profile": get_player_profile,
+            "get_player_advanced_stats": get_player_advanced_stats,
+            "get_player_roster_history": get_player_roster_history,
+            "get_match_summary": get_match_summary,
+            "get_match_deep_analytics": get_match_deep_analytics,
+            "get_match_shot_map": get_match_shot_map,
+            "get_match_momentum": get_match_momentum,
+            "get_match_events": get_match_events,
+            "get_match_lineups": get_match_lineups,
+            "get_team_match_stats": get_team_match_stats,
+            "get_team_comparison": get_team_comparison,
+            "get_top_performers": get_top_performers
         }
 
         if tool_name not in tool_dispatch:
@@ -187,7 +236,7 @@ class SportsAnalystAgent:
                     if "404" in err_str or "not found" in err_str.lower():
                         last_error = f"Modelo '{model_name}' descontinuado o no disponible (404)."
                         break  # Pasar al siguiente modelo
-                    elif "400" in err_str or "API_KEY_INVALID" in err_str:
+                    elif "API_KEY_INVALID" in err_str or "INVALID_API_KEY" in err_str or "api key not valid" in err_str.lower():
                         return {
                             "status": "error",
                             "error_type": "invalid_api_key",
@@ -257,7 +306,176 @@ class SportsAnalystAgent:
 
         teams_found = query_teams if query_teams else list(active_memory.entities["mentioned_teams"])
 
-        if any(w in q_lower for w in ["predic", "pronostic", "gana", "enfrent", "vs", "versus"]) and len(teams_found) >= 2:
+        # -------------------------------------------------------------------
+        # Detección de Intenciones: Herramientas Especializadas Fase 3
+        # -------------------------------------------------------------------
+
+        # 1. Top Performers / Rankings
+        if any(w in q_lower for w in ["top performer", "top goleador", "máximos goleadores", "maximos goleadores", "goleadores", "top jugadores", "mejores jugadores", "top 5", "rankings"]):
+            metric = "goals"
+            if "asist" in q_lower:
+                metric = "assists"
+            elif "tiro" in q_lower or "shot" in q_lower:
+                metric = "shots"
+            elif "rating" in q_lower:
+                metric = "rating"
+            elif "xg" in q_lower:
+                metric = "xg"
+            elif "pase" in q_lower:
+                metric = "passes"
+            res = get_top_performers(metric=metric, limit=5)
+            active_memory.add_tool_result("get_top_performers", res, metadata={"metric": metric})
+            executed_tools.append({"tool": "get_top_performers", "args": {"metric": metric, "limit": 5}, "output": res})
+            if res.get("status") == "success":
+                ranks = "\n".join(f"{i+1}. **{p['player_name']}** ({p['team_name']}) — **{p['valor_metrica']}** ({res['metric']})" for i, p in enumerate(res["rankings"]))
+                response_text = f"### Top Jugadores ({res['metric'].upper()}) — Partidos Auditados\n\n{ranks}\n\n> *{res['coverage_notice']}*"
+            else:
+                response_text = f"Error consultando top performers: {res.get('message')}"
+
+        # 2. Comparativa de Equipos (H2H + Perfiles + Forma)
+        elif (any(w in q_lower for w in ["compara", "comparativa", "frente a frente"]) or ("vs" in q_lower and "predic" not in q_lower and "pronostic" not in q_lower and "gana" not in q_lower)) and len(teams_found) >= 2:
+            h_team, a_team = teams_found[0], teams_found[1]
+            res = get_team_comparison(h_team, a_team)
+            active_memory.add_tool_result("get_team_comparison", res, metadata={"home": h_team, "away": a_team})
+            executed_tools.append({"tool": "get_team_comparison", "args": {"home_team": h_team, "away_team": a_team}, "output": res})
+            if res.get("status") == "success":
+                h2h = res.get("historial_directo") or {}
+                tot = h2h.get("total_encuentros", 0)
+                pl = res.get("perfil_local") or {}
+                pv = res.get("perfil_visita") or {}
+                response_text = (
+                    f"### Comparativa Analítica: {h_team} vs {a_team}\n\n"
+                    f"- **Historial Directo (Lakehouse):** {tot} encuentros ({h2h.get('victorias_local', 0)} victorias {h_team}, {h2h.get('victorias_visita', 0)} victorias {a_team}, {h2h.get('empates', 0)} empates).\n"
+                    f"- **{h_team}:** Clúster {pl.get('cluster', 'N/A')} ({pl.get('cluster_name', 'N/A')}), {pl.get('puntos', 0)} pts.\n"
+                    f"- **{a_team}:** Clúster {pv.get('cluster', 'N/A')} ({pv.get('cluster_name', 'N/A')}), {pv.get('puntos', 0)} pts.\n"
+                )
+            else:
+                response_text = f"Error en comparativa: {res.get('message')}"
+
+        # 3. Consultas sobre Partidos Específicos (por ID auditado: 1932, 6590, 8141, 371)
+        elif any(mid in q_lower for mid in ["1932", "6590", "8141", "371"]) or (re.search(r"\bpartido\s+(\d+)\b", q_lower)):
+            mid_search = re.search(r"\b(1932|6590|8141|371|\d{3,5})\b", user_query)
+            mid = int(mid_search.group(1)) if mid_search else 1932
+
+            if any(w in q_lower for w in ["tiro", "shot", "disparo", "mapa de disparos"]):
+                res = get_match_shot_map(match_id=mid)
+                t_name = "get_match_shot_map"
+                active_memory.add_tool_result(t_name, res, metadata={"match_id": mid})
+                executed_tools.append({"tool": t_name, "args": {"match_id": mid}, "output": res})
+                if res.get("status") == "success":
+                    response_text = f"### Mapa de Disparos — Partido {mid}\n\n- **Tiros Registrados:** {res['total_shots']}\n- **Goles Registrados:** {res['total_goals_recorded']}\n- **xG Acumulado:** {res['total_xg']}\n"
+                else:
+                    response_text = res.get("message", "No se encontraron tiros.")
+            elif any(w in q_lower for w in ["momentum", "presión", "presion", "flujo"]):
+                res = get_match_momentum(match_id=mid)
+                t_name = "get_match_momentum"
+                active_memory.add_tool_result(t_name, res, metadata={"match_id": mid})
+                executed_tools.append({"tool": t_name, "args": {"match_id": mid}, "output": res})
+                if res.get("status") == "success":
+                    response_text = f"### Serie Temporal de Momentum — Partido {mid}\n\n- **Observaciones:** {res['total_observations']} minutos\n- **Índice Promedio de Presión:** {res['average_momentum']} (positivo=Local, negativo=Visita)\n- **Minutos con Dominio Local:** {res['home_dominant_minutes']}\n- **Minutos con Dominio Visitante:** {res['away_dominant_minutes']}\n"
+                else:
+                    response_text = res.get("message", "No se encontró momentum.")
+            elif any(w in q_lower for w in ["evento", "cronolog", "tarjeta", "cambio", "sustitu"]):
+                res = get_match_events(match_id=mid)
+                t_name = "get_match_events"
+                active_memory.add_tool_result(t_name, res, metadata={"match_id": mid})
+                executed_tools.append({"tool": t_name, "args": {"match_id": mid}, "output": res})
+                if res.get("status") == "success":
+                    ev_str = "\n".join(f"- Minuto {e['event_time']}: **{e['event_type']}** ({e.get('team_name', '')}) — {e.get('player_name', '')}" for e in res["events"][:8])
+                    response_text = f"### Cronología de Eventos — Partido {mid}\n\n{ev_str}\n\n*(Total de eventos: {res['total_events']})*"
+                else:
+                    response_text = res.get("message", "No se encontraron eventos.")
+            elif any(w in q_lower for w in ["alineac", "lineup", "titular", "once"]):
+                res = get_match_lineups(match_id=mid)
+                t_name = "get_match_lineups"
+                active_memory.add_tool_result(t_name, res, metadata={"match_id": mid})
+                executed_tools.append({"tool": t_name, "args": {"match_id": mid}, "output": res})
+                if res.get("status") == "success":
+                    teams_ln = []
+                    for t, data in res["lineups"].items():
+                        st = ", ".join(p['player_name'] for p in data['starters'][:5]) + "..."
+                        teams_ln.append(f"**{t}:** {len(data['starters'])} titulares ({st}) y {len(data['substitutes'])} suplentes.")
+                    response_text = f"### Alineaciones Oficiales — Partido {mid}\n\n" + "\n\n".join(teams_ln)
+                else:
+                    response_text = res.get("message", "No se encontraron alineaciones.")
+            elif any(w in q_lower for w in ["profund", "deep"]):
+                res = get_match_deep_analytics(match_id=mid)
+                t_name = "get_match_deep_analytics"
+                active_memory.add_tool_result(t_name, res, metadata={"match_id": mid})
+                executed_tools.append({"tool": t_name, "args": {"match_id": mid}, "output": res})
+                if res.get("status") == "success":
+                    da = res["deep_analytics"]
+                    response_text = f"### Analítica Profunda — Partido {mid}\n\n- **Encuentro:** {da['home_team_name']} {da['home_score']} - {da['away_score']} {da['away_team_name']}\n- **Posesión:** Local {da['home_possession_pct']}% | Visita {da['away_possession_pct']}%\n- **xG Acumulado:** Local {da['home_xg']} | Visita {da['away_xg']}\n- **Disparos al arco:** Local {da['home_shots_on_target']} | Visita {da['away_shots_on_target']}\n\n> *{res.get('coverage_tier')}*"
+                else:
+                    response_text = res.get("message", "No se encontró analítica profunda.")
+            elif any(w in q_lower for w in ["estadística de equipo", "estadistica de equipo", "colectiv"]):
+                res = get_team_match_stats(match_id=mid)
+                t_name = "get_team_match_stats"
+                active_memory.add_tool_result(t_name, res, metadata={"match_id": mid})
+                executed_tools.append({"tool": t_name, "args": {"match_id": mid}, "output": res})
+                if res.get("status") == "success":
+                    t_str = "\n\n".join(f"**{t['team_name']}:** {t['possession_pct']}% posesión, {t['shots']} tiros ({t['shots_on_target']} al arco), {t['passes']} pases ({t['pass_accuracy_pct']}%), {t['fouls']} faltas." for t in res["team_stats"])
+                    response_text = f"### Estadísticas Colectivas — Partido {mid}\n\n{t_str}"
+                else:
+                    response_text = res.get("message", "No se encontraron estadísticas colectivas.")
+            else:
+                res = get_match_summary(match_id=mid)
+                t_name = "get_match_summary"
+                active_memory.add_tool_result(t_name, res, metadata={"match_id": mid})
+                executed_tools.append({"tool": t_name, "args": {"match_id": mid}, "output": res})
+                if res.get("status") == "success":
+                    m = res["match"]
+                    response_text = f"### Resumen Oficial — Partido {mid}\n\n- **Fecha:** {m.get('match_date', 'N/D')}\n- **Encuentro:** {m['home_team_name']} **{m['home_score']} - {m['away_score']}** {m['away_team_name']}\n- **Sede:** {m.get('venue_name', 'N/D')} ({m.get('venue_city', 'N/D')})\n- **Estado:** {m.get('status', 'N/D')}\n- **Analítica Profunda Disponible:** {'Sí' if res['has_deep_analytics'] else 'No'}"
+                else:
+                    response_text = res.get("message", "No se encontró el resumen del partido.")
+
+        # 4. Consultas sobre Jugadores Específicos
+        elif not any(c in q_lower for c in ["cluster", "clúster"]) and any(w in q_lower for w in ["saka", "fernandes", "dorgu", "mbeumo", "haaland", "semenyo", "xhaka", "baleba", "jugador", "perfil de", "quién es", "quien es"]):
+            # Extraer nombre del jugador
+            p_name = None
+            for cand in ["Bukayo Saka", "Bruno Fernandes", "Patrick Dorgu", "Bryan Mbeumo", "Antoine Semenyo", "Granit Xhaka", "Carlos Baleba"]:
+                if cand.lower() in q_lower or cand.split()[0].lower() in q_lower or cand.split()[-1].lower() in q_lower:
+                    p_name = cand
+                    break
+            if not p_name:
+                # Extraer palabra tras 'de' o 'jugador'
+                m_p = re.search(r"(?:perfil de|estadísticas de|jugador)\s+([A-Za-z\s]+)", user_query, re.IGNORECASE)
+                p_name = m_p.group(1).strip() if m_p else "Saka"
+
+            if any(w in q_lower for w in ["estadística", "estadistica", "xg", "rendimiento", "rating", "goles"]):
+                res = get_player_advanced_stats(player_name=p_name)
+                t_name = "get_player_advanced_stats"
+                active_memory.add_tool_result(t_name, res, metadata={"player": p_name})
+                executed_tools.append({"tool": t_name, "args": {"player_name": p_name}, "output": res})
+                if res.get("status") == "success" and res["data"]:
+                    p = res["data"][0]
+                    response_text = f"### Métricas Avanzadas: {p['player_name']} ({p.get('team_name', '')})\n\n- **Partidos Analizados:** {p['matches_analyzed']}\n- **Minutos:** {p['total_minutes']}\n- **Goles / xG:** {p['total_goals']} (xG: {p['total_xg']})\n- **Asistencias / xA:** {p['total_assists']} (xA: {p['total_xa']})\n- **Disparos (al arco):** {p['total_shots']} ({p['total_shots_on_target']})\n- **Rating Promedio:** {p['avg_rating']}\n\n> *{res['coverage_notice']}*"
+                else:
+                    response_text = res.get("message", f"No se encontraron estadísticas para {p_name}.")
+            elif any(w in q_lower for w in ["plantilla", "roster", "dorsal", "historial"]):
+                res = get_player_roster_history(player_name=p_name)
+                t_name = "get_player_roster_history"
+                active_memory.add_tool_result(t_name, res, metadata={"player": p_name})
+                executed_tools.append({"tool": t_name, "args": {"player_name": p_name}, "output": res})
+                if res.get("status") == "success" and res["roster_history"]:
+                    rh = "\n".join(f"- Temporada {r['season']}: **{r['team_name']}** (Dorsal #{r['jersey_number']}, Posición: {r['position']})" for r in res["roster_history"])
+                    response_text = f"### Historial de Plantilla: {p_name}\n\n{rh}\n\n> *{res['coverage_notice']}*"
+                else:
+                    response_text = res.get("message", f"No se encontró historial para {p_name}.")
+            else:
+                res = get_player_profile(player_name=p_name)
+                t_name = "get_player_profile"
+                active_memory.add_tool_result(t_name, res, metadata={"player": p_name})
+                executed_tools.append({"tool": t_name, "args": {"player_name": p_name}, "output": res})
+                if res.get("status") == "success" and res["players"]:
+                    pl = res["players"][0]
+                    t_info = f"{pl['last_recorded_team']} (#{pl['last_recorded_jersey']}, {pl['last_recorded_position']}, Temporada {pl['last_recorded_season']})" if pl.get("last_recorded_team") else "Sin plantilla auditada registrada"
+                    response_text = f"### Perfil Oficial de Jugador: {pl['display_name']}\n\n- **ID BallDontLie:** {pl['player_id']}\n- **Edad:** {pl['age']} años (Nacimiento: {pl['date_of_birth']})\n- **Nacionalidad:** {pl['citizenship']}\n- **Pie Hábil:** {pl['preferred_foot']}\n- **Físico:** {pl['height']}, {pl['weight']}\n- **Último Club Registrado (Histórico):** {t_info}\n\n> *{res.get('coverage_notice')}*"
+                else:
+                    response_text = res.get("message", f"No se localizó perfil para {p_name}.")
+
+        # 5. Detección de intención: Predicciones ML 1X2
+        elif any(w in q_lower for w in ["predic", "pronostic", "gana", "enfrent", "vs", "versus"]) and len(teams_found) >= 2:
             h_team, a_team = teams_found[0], teams_found[1]
             res = predict_match(h_team, a_team)
             active_memory.add_tool_result("predict_match", res, metadata={"home": h_team, "away": a_team})

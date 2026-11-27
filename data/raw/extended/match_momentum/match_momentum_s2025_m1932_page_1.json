@@ -1,0 +1,467 @@
+{
+  "data": [
+    {
+      "match_id": 1932,
+      "minute": 1,
+      "value": 1
+    },
+    {
+      "match_id": 1932,
+      "minute": 2,
+      "value": -3
+    },
+    {
+      "match_id": 1932,
+      "minute": 3,
+      "value": -1
+    },
+    {
+      "match_id": 1932,
+      "minute": 4,
+      "value": -7
+    },
+    {
+      "match_id": 1932,
+      "minute": 5,
+      "value": -17
+    },
+    {
+      "match_id": 1932,
+      "minute": 6,
+      "value": -11
+    },
+    {
+      "match_id": 1932,
+      "minute": 7,
+      "value": -3
+    },
+    {
+      "match_id": 1932,
+      "minute": 8,
+      "value": 22
+    },
+    {
+      "match_id": 1932,
+      "minute": 9,
+      "value": 6
+    },
+    {
+      "match_id": 1932,
+      "minute": 10,
+      "value": 38
+    },
+    {
+      "match_id": 1932,
+      "minute": 11,
+      "value": 22
+    },
+    {
+      "match_id": 1932,
+      "minute": 12,
+      "value": 10
+    },
+    {
+      "match_id": 1932,
+      "minute": 13,
+      "value": 37
+    },
+    {
+      "match_id": 1932,
+      "minute": 14,
+      "value": 33
+    },
+    {
+      "match_id": 1932,
+      "minute": 15,
+      "value": 19
+    },
+    {
+      "match_id": 1932,
+      "minute": 16,
+      "value": 2
+    },
+    {
+      "match_id": 1932,
+      "minute": 17,
+      "value": 4
+    },
+    {
+      "match_id": 1932,
+      "minute": 18,
+      "value": 3
+    },
+    {
+      "match_id": 1932,
+      "minute": 19,
+      "value": 4
+    },
+    {
+      "match_id": 1932,
+      "minute": 20,
+      "value": 4
+    },
+    {
+      "match_id": 1932,
+      "minute": 21,
+      "value": 7
+    },
+    {
+      "match_id": 1932,
+      "minute": 22,
+      "value": 12
+    },
+    {
+      "match_id": 1932,
+      "minute": 23,
+      "value": 22
+    },
+    {
+      "match_id": 1932,
+      "minute": 24,
+      "value": 6
+    },
+    {
+      "match_id": 1932,
+      "minute": 25,
+      "value": -11
+    },
+    {
+      "match_id": 1932,
+      "minute": 26,
+      "value": -6
+    },
+    {
+      "match_id": 1932,
+      "minute": 27,
+      "value": -6
+    },
+    {
+      "match_id": 1932,
+      "minute": 28,
+      "value": -13
+    },
+    {
+      "match_id": 1932,
+      "minute": 29,
+      "value": -1
+    },
+    {
+      "match_id": 1932,
+      "minute": 30,
+      "value": 8
+    },
+    {
+      "match_id": 1932,
+      "minute": 31,
+      "value": 12
+    },
+    {
+      "match_id": 1932,
+      "minute": 32,
+      "value": 25
+    },
+    {
+      "match_id": 1932,
+      "minute": 33,
+      "value": 19
+    },
+    {
+      "match_id": 1932,
+      "minute": 34,
+      "value": -44
+    },
+    {
+      "match_id": 1932,
+      "minute": 35,
+      "value": -17
+    },
+    {
+      "match_id": 1932,
+      "minute": 36,
+      "value": -32
+    },
+    {
+      "match_id": 1932,
+      "minute": 37,
+      "value": -17
+    },
+    {
+      "match_id": 1932,
+      "minute": 38,
+      "value": -29
+    },
+    {
+      "match_id": 1932,
+      "minute": 39,
+      "value": -10
+    },
+    {
+      "match_id": 1932,
+      "minute": 40,
+      "value": 29
+    },
+    {
+      "match_id": 1932,
+      "minute": 41,
+      "value": 47
+    },
+    {
+      "match_id": 1932,
+      "minute": 42,
+      "value": 17
+    },
+    {
+      "match_id": 1932,
+      "minute": 43,
+      "value": -25
+    },
+    {
+      "match_id": 1932,
+      "minute": 44,
+      "value": -62
+    },
+    {
+      "match_id": 1932,
+      "minute": 45,
+      "value": -34
+    },
+    {
+      "match_id": 1932,
+      "minute": 45.5,
+      "value": 6
+    },
+    {
+      "match_id": 1932,
+      "minute": 46,
+      "value": 6
+    },
+    {
+      "match_id": 1932,
+      "minute": 47,
+      "value": 17
+    },
+    {
+      "match_id": 1932,
+      "minute": 48,
+      "value": 6
+    },
+    {
+      "match_id": 1932,
+      "minute": 49,
+      "value": -15
+    },
+    {
+      "match_id": 1932,
+      "minute": 50,
+      "value": -9
+    },
+    {
+      "match_id": 1932,
+      "minute": 51,
+      "value": -20
+    },
+    {
+      "match_id": 1932,
+      "minute": 52,
+      "value": -73
+    },
+    {
+      "match_id": 1932,
+      "minute": 53,
+      "value": -76
+    },
+    {
+      "match_id": 1932,
+      "minute": 54,
+      "value": -49
+    },
+    {
+      "match_id": 1932,
+      "minute": 55,
+      "value": -60
+    },
+    {
+      "match_id": 1932,
+      "minute": 56,
+      "value": -60
+    },
+    {
+      "match_id": 1932,
+      "minute": 57,
+      "value": -56
+    },
+    {
+      "match_id": 1932,
+      "minute": 58,
+      "value": -15
+    },
+    {
+      "match_id": 1932,
+      "minute": 59,
+      "value": -7
+    },
+    {
+      "match_id": 1932,
+      "minute": 60,
+      "value": 15
+    },
+    {
+      "match_id": 1932,
+      "minute": 61,
+      "value": -32
+    },
+    {
+      "match_id": 1932,
+      "minute": 62,
+      "value": -10
+    },
+    {
+      "match_id": 1932,
+      "minute": 63,
+      "value": 16
+    },
+    {
+      "match_id": 1932,
+      "minute": 64,
+      "value": 8
+    },
+    {
+      "match_id": 1932,
+      "minute": 65,
+      "value": 2
+    },
+    {
+      "match_id": 1932,
+      "minute": 66,
+      "value": 2
+    },
+    {
+      "match_id": 1932,
+      "minute": 67,
+      "value": 3
+    },
+    {
+      "match_id": 1932,
+      "minute": 68,
+      "value": -2
+    },
+    {
+      "match_id": 1932,
+      "minute": 69,
+      "value": 25
+    },
+    {
+      "match_id": 1932,
+      "minute": 70,
+      "value": 1
+    },
+    {
+      "match_id": 1932,
+      "minute": 71,
+      "value": 4
+    },
+    {
+      "match_id": 1932,
+      "minute": 72,
+      "value": 8
+    },
+    {
+      "match_id": 1932,
+      "minute": 73,
+      "value": 11
+    },
+    {
+      "match_id": 1932,
+      "minute": 74,
+      "value": 15
+    },
+    {
+      "match_id": 1932,
+      "minute": 75,
+      "value": 20
+    },
+    {
+      "match_id": 1932,
+      "minute": 76,
+      "value": 13
+    },
+    {
+      "match_id": 1932,
+      "minute": 77,
+      "value": 10
+    },
+    {
+      "match_id": 1932,
+      "minute": 78,
+      "value": -41
+    },
+    {
+      "match_id": 1932,
+      "minute": 79,
+      "value": -8
+    },
+    {
+      "match_id": 1932,
+      "minute": 80,
+      "value": 6
+    },
+    {
+      "match_id": 1932,
+      "minute": 81,
+      "value": 20
+    },
+    {
+      "match_id": 1932,
+      "minute": 82,
+      "value": 9
+    },
+    {
+      "match_id": 1932,
+      "minute": 83,
+      "value": 5
+    },
+    {
+      "match_id": 1932,
+      "minute": 84,
+      "value": -4
+    },
+    {
+      "match_id": 1932,
+      "minute": 85,
+      "value": -5
+    },
+    {
+      "match_id": 1932,
+      "minute": 86,
+      "value": -4
+    },
+    {
+      "match_id": 1932,
+      "minute": 87,
+      "value": 84
+    },
+    {
+      "match_id": 1932,
+      "minute": 88,
+      "value": 49
+    },
+    {
+      "match_id": 1932,
+      "minute": 89,
+      "value": -66
+    },
+    {
+      "match_id": 1932,
+      "minute": 90,
+      "value": 54
+    },
+    {
+      "match_id": 1932,
+      "minute": 90.5,
+      "value": 3
+    }
+  ],
+  "meta": {
+    "per_page": 100
+  }
+}

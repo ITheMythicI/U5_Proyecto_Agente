@@ -1,0 +1,1638 @@
+{
+  "data": [
+    {
+      "id": 214,
+      "first_name": "Aaron",
+      "last_name": "Anselmino",
+      "display_name": "Aaron Anselmino",
+      "short_name": "A. Anselmino",
+      "date_of_birth": "2005-04-29",
+      "age": 21,
+      "height": "6' 1\"",
+      "weight": "183 lbs",
+      "citizenship": "Argentina",
+      "preferred_foot": "Right",
+      "team_ids": [
+        7
+      ]
+    },
+    {
+      "id": 4027,
+      "first_name": "Aaron",
+      "last_name": "Bott",
+      "display_name": "Aaron Bott",
+      "short_name": "A. Bott",
+      "date_of_birth": "2004-09-06",
+      "age": 21,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": "Right",
+      "team_ids": [
+        16
+      ]
+    },
+    {
+      "id": 6375,
+      "first_name": "Aaron",
+      "last_name": "Connolly",
+      "display_name": "Aaron Connolly",
+      "short_name": "A Connolly",
+      "date_of_birth": "2000-01-28",
+      "age": 25,
+      "height": "5' 9\"",
+      "weight": "161 lbs",
+      "citizenship": "Republic of Ireland",
+      "preferred_foot": null,
+      "team_ids": [
+        5
+      ]
+    },
+    {
+      "id": 583,
+      "first_name": "Aaron",
+      "last_name": "Cresswell",
+      "display_name": "Aaron Cresswell",
+      "short_name": "A Cresswell",
+      "date_of_birth": "1989-12-15",
+      "age": 36,
+      "height": "5' 7\"",
+      "weight": "146 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        19
+      ]
+    },
+    {
+      "id": 101,
+      "first_name": "Aaron",
+      "last_name": "Hickey",
+      "display_name": "Aaron Hickey",
+      "short_name": "A. Hickey",
+      "date_of_birth": "2002-06-10",
+      "age": 24,
+      "height": "6' 1\"",
+      "weight": "159 lbs",
+      "citizenship": "Scotland",
+      "preferred_foot": "Both",
+      "team_ids": [
+        4
+      ]
+    },
+    {
+      "id": 16961,
+      "first_name": "Aaron",
+      "last_name": "Hughes",
+      "display_name": "Aaron Hughes",
+      "short_name": "A Hughes",
+      "date_of_birth": "1979-11-08",
+      "age": 46,
+      "height": "6' 0\"",
+      "weight": "157 lbs",
+      "citizenship": "Northern Ireland",
+      "preferred_foot": null,
+      "team_ids": [
+        10
+      ]
+    },
+    {
+      "id": 14879,
+      "first_name": "Aaron",
+      "last_name": "Keto-Diyawa",
+      "display_name": "Aaron Keto-Diyawa",
+      "short_name": "A Keto-Diyawa",
+      "date_of_birth": "2003-09-11",
+      "age": 22,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        20
+      ]
+    },
+    {
+      "id": 9431,
+      "first_name": "Aaron",
+      "last_name": "Lennon",
+      "display_name": "Aaron Lennon",
+      "short_name": "A Lennon",
+      "date_of_birth": "1987-04-16",
+      "age": 38,
+      "height": "5' 5\"",
+      "weight": "139 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        18,
+        6,
+        9
+      ]
+    },
+    {
+      "id": 14033,
+      "first_name": "Aaron",
+      "last_name": "Mooy",
+      "display_name": "Aaron Mooy",
+      "short_name": "A Mooy",
+      "date_of_birth": "1990-09-15",
+      "age": 35,
+      "height": "5' 9\"",
+      "weight": "161 lbs",
+      "citizenship": "Australia",
+      "preferred_foot": null,
+      "team_ids": [
+        5
+      ]
+    },
+    {
+      "id": 2428,
+      "first_name": "Aaron",
+      "last_name": "Ramsdale",
+      "display_name": "Aaron Ramsdale",
+      "short_name": "A. Ramsdale",
+      "date_of_birth": "1998-05-14",
+      "age": 28,
+      "height": "6' 3\"",
+      "weight": "192 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Right",
+      "team_ids": [
+        2,
+        1,
+        15
+      ]
+    },
+    {
+      "id": 178,
+      "first_name": "Aaron",
+      "last_name": "Ramsey",
+      "display_name": "Aaron Ramsey",
+      "short_name": "A Ramsey",
+      "date_of_birth": "2003-01-21",
+      "age": 22,
+      "height": "5' 11\"",
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        6
+      ]
+    },
+    {
+      "id": 8849,
+      "first_name": "Aaron",
+      "last_name": "Ramsey",
+      "display_name": "Aaron Ramsey",
+      "short_name": "A Ramsey",
+      "date_of_birth": "1990-12-26",
+      "age": 34,
+      "height": "5' 10\"",
+      "weight": "168 lbs",
+      "citizenship": "Wales",
+      "preferred_foot": null,
+      "team_ids": [
+        2
+      ]
+    },
+    {
+      "id": 603,
+      "first_name": "Aaron",
+      "last_name": "Wan-Bissaka",
+      "display_name": "Aaron Wan-Bissaka",
+      "short_name": "A. Wan-Bissaka",
+      "date_of_birth": "1997-11-26",
+      "age": 28,
+      "height": "6' 0\"",
+      "weight": "159 lbs",
+      "citizenship": "Congo DR",
+      "preferred_foot": "Right",
+      "team_ids": [
+        19,
+        14,
+        8,
+        3
+      ]
+    },
+    {
+      "id": 21614,
+      "first_name": "Aaron",
+      "last_name": "Wilbraham",
+      "display_name": "Aaron Wilbraham",
+      "short_name": "A Wilbraham",
+      "date_of_birth": "1979-10-21",
+      "age": 46,
+      "height": "6' 3\"",
+      "weight": "159 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        8
+      ]
+    },
+    {
+      "id": 17069,
+      "first_name": "Abdisalam",
+      "last_name": "Ibrahim",
+      "display_name": "Abdisalam Ibrahim",
+      "short_name": "A Ibrahim",
+      "date_of_birth": "1991-05-01",
+      "age": 34,
+      "height": "6' 1\"",
+      "weight": "157 lbs",
+      "citizenship": "Norway",
+      "preferred_foot": null,
+      "team_ids": [
+        13
+      ]
+    },
+    {
+      "id": 277,
+      "first_name": "Abdoulaye",
+      "last_name": "Doucouré",
+      "display_name": "Abdoulaye Doucouré",
+      "short_name": "A. Doucouré",
+      "date_of_birth": "1993-01-01",
+      "age": 33,
+      "height": "6' 0\"",
+      "weight": "163 lbs",
+      "citizenship": "Mali",
+      "preferred_foot": "Right",
+      "team_ids": [
+        9
+      ]
+    },
+    {
+      "id": 525,
+      "first_name": "Abdoullah",
+      "last_name": "Ba",
+      "display_name": "Abdoullah Ba",
+      "short_name": "A. Ba",
+      "date_of_birth": "2003-07-31",
+      "age": 23,
+      "height": "5' 11\"",
+      "weight": "152 lbs",
+      "citizenship": "France",
+      "preferred_foot": "Both",
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 2298,
+      "first_name": "Abdoul",
+      "last_name": "Ouattara",
+      "display_name": "Abdoul Ouattara",
+      "short_name": "A. Ouattara",
+      "date_of_birth": "2005-10-22",
+      "age": 21,
+      "height": "5' 10\"",
+      "weight": "150 lbs",
+      "citizenship": "France",
+      "preferred_foot": "Right",
+      "team_ids": [
+        115
+      ]
+    },
+    {
+      "id": 405,
+      "first_name": "Abdukodir",
+      "last_name": "Khusanov",
+      "display_name": "Abdukodir Khusanov",
+      "short_name": "A. Khusanov",
+      "date_of_birth": "2004-02-29",
+      "age": 22,
+      "height": "6' 1\"",
+      "weight": "183 lbs",
+      "citizenship": "Uzbekistan",
+      "preferred_foot": "Right",
+      "team_ids": [
+        13
+      ]
+    },
+    {
+      "id": 532206,
+      "first_name": "Abdülkadir",
+      "last_name": "Ömür",
+      "display_name": "Abdülkadir Ömür",
+      "short_name": "A. Ömür",
+      "date_of_birth": "1999-06-25",
+      "age": 27,
+      "height": "5' 6\"",
+      "weight": "137 lbs",
+      "citizenship": "Türkiye",
+      "preferred_foot": "Left",
+      "team_ids": [
+        30583
+      ]
+    },
+    {
+      "id": 26754,
+      "first_name": "Abdul Rahman",
+      "last_name": "Baba",
+      "display_name": "Abdul Rahman Baba",
+      "short_name": "A Baba",
+      "date_of_birth": "1994-07-02",
+      "age": 31,
+      "height": "5' 11\"",
+      "weight": "159 lbs",
+      "citizenship": "Ghana",
+      "preferred_foot": null,
+      "team_ids": [
+        7
+      ]
+    },
+    {
+      "id": 17075,
+      "first_name": "Abdul",
+      "last_name": "Razak",
+      "display_name": "Abdul Razak",
+      "short_name": "A Razak",
+      "date_of_birth": "1992-11-11",
+      "age": 33,
+      "height": "5' 11\"",
+      "weight": "174 lbs",
+      "citizenship": null,
+      "preferred_foot": null,
+      "team_ids": [
+        13,
+        19
+      ]
+    },
+    {
+      "id": 16767,
+      "first_name": "Abou",
+      "last_name": "Diaby",
+      "display_name": "Abou Diaby",
+      "short_name": "A Diaby",
+      "date_of_birth": "1986-05-11",
+      "age": 39,
+      "height": "6' 2\"",
+      "weight": "163 lbs",
+      "citizenship": "France",
+      "preferred_foot": null,
+      "team_ids": [
+        2
+      ]
+    },
+    {
+      "id": 4958,
+      "first_name": "Abu",
+      "last_name": "Kamara",
+      "display_name": "Abu Kamara",
+      "short_name": "A. Kamara",
+      "date_of_birth": "2003-07-21",
+      "age": 23,
+      "height": "6' 1\"",
+      "weight": "179 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Left",
+      "team_ids": [
+        30583
+      ]
+    },
+    {
+      "id": 2420,
+      "first_name": "Adam",
+      "last_name": "Armstrong",
+      "display_name": "Adam Armstrong",
+      "short_name": "A. Armstrong",
+      "date_of_birth": "1997-02-10",
+      "age": 29,
+      "height": "5' 8\"",
+      "weight": "150 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Right",
+      "team_ids": [
+        15,
+        20
+      ]
+    },
+    {
+      "id": 309,
+      "first_name": "Adama",
+      "last_name": "Traoré",
+      "display_name": "Adama Traoré",
+      "short_name": "A. Traoré",
+      "date_of_birth": "1996-01-25",
+      "age": 30,
+      "height": "5' 10\"",
+      "weight": "190 lbs",
+      "citizenship": "Spain",
+      "preferred_foot": "Right",
+      "team_ids": [
+        10,
+        20,
+        3,
+        19
+      ]
+    },
+    {
+      "id": 762,
+      "first_name": "Adam",
+      "last_name": "Aznou",
+      "display_name": "Adam Aznou",
+      "short_name": "A. Aznou",
+      "date_of_birth": "2006-06-02",
+      "age": 20,
+      "height": "5' 10\"",
+      "weight": "152 lbs",
+      "citizenship": "Morocco",
+      "preferred_foot": "Left",
+      "team_ids": [
+        9
+      ]
+    },
+    {
+      "id": 8928,
+      "first_name": "Adam",
+      "last_name": "Bogdan",
+      "display_name": "Adam Bogdan",
+      "short_name": "A Bogdan",
+      "date_of_birth": "1987-09-27",
+      "age": 38,
+      "height": "6' 4\"",
+      "weight": "181 lbs",
+      "citizenship": "Hungary",
+      "preferred_foot": null,
+      "team_ids": [
+        12
+      ]
+    },
+    {
+      "id": 24922,
+      "first_name": "Adam",
+      "last_name": "Campbell",
+      "display_name": "Adam Campbell",
+      "short_name": "A Campbell",
+      "date_of_birth": "1995-01-01",
+      "age": 30,
+      "height": "5' 7\"",
+      "weight": "137 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        15
+      ]
+    },
+    {
+      "id": 26497,
+      "first_name": "Adam",
+      "last_name": "Federici",
+      "display_name": "Adam Federici",
+      "short_name": "A Federici",
+      "date_of_birth": "1985-01-31",
+      "age": 40,
+      "height": "6' 2\"",
+      "weight": "196 lbs",
+      "citizenship": "Australia",
+      "preferred_foot": null,
+      "team_ids": [
+        1
+      ]
+    },
+    {
+      "id": 6555,
+      "first_name": "Adam",
+      "last_name": "Forshaw",
+      "display_name": "Adam Forshaw",
+      "short_name": "A Forshaw",
+      "date_of_birth": "1991-10-08",
+      "age": 34,
+      "height": "5' 9\"",
+      "weight": "157 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": 17317,
+      "first_name": "Adam",
+      "last_name": "Hammill",
+      "display_name": "Adam Hammill",
+      "short_name": "A Hammill",
+      "date_of_birth": "1988-01-25",
+      "age": 37,
+      "height": "5' 11\"",
+      "weight": "161 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        20
+      ]
+    },
+    {
+      "id": 3990,
+      "first_name": "Adam",
+      "last_name": "Harrison",
+      "display_name": "Adam Harrison",
+      "short_name": "A. Harrison",
+      "date_of_birth": "2006-10-20",
+      "age": 19,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        15
+      ]
+    },
+    {
+      "id": 17038,
+      "first_name": "Adam",
+      "last_name": "Johnson",
+      "display_name": "Adam Johnson",
+      "short_name": "A Johnson",
+      "date_of_birth": "1987-07-14",
+      "age": 38,
+      "height": "5' 10\"",
+      "weight": "150 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        17,
+        13
+      ]
+    },
+    {
+      "id": 24696,
+      "first_name": "Adam",
+      "last_name": "Kay",
+      "display_name": "Adam Kay",
+      "short_name": "A Kay",
+      "date_of_birth": "1990-03-05",
+      "age": 35,
+      "height": "5' 11\"",
+      "weight": "157 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        6
+      ]
+    },
+    {
+      "id": 2748,
+      "first_name": "Adam",
+      "last_name": "Lallana",
+      "display_name": "Adam Lallana",
+      "short_name": "A Lallana",
+      "date_of_birth": "1988-05-10",
+      "age": 37,
+      "height": "5' 8\"",
+      "weight": "161 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        12,
+        5
+      ]
+    },
+    {
+      "id": 47859,
+      "first_name": "Adam",
+      "last_name": "Legzdins",
+      "display_name": "Adam Legzdins",
+      "short_name": "A Legzdins",
+      "date_of_birth": "1986-11-28",
+      "age": 39,
+      "height": "6' 3\"",
+      "weight": "172 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        6
+      ]
+    },
+    {
+      "id": 53072,
+      "first_name": "Adam",
+      "last_name": "Lewis",
+      "display_name": "Adam Lewis",
+      "short_name": "A Lewis",
+      "date_of_birth": "1999-11-08",
+      "age": 26,
+      "height": "5' 9\"",
+      "weight": "161 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        12
+      ]
+    },
+    {
+      "id": 26687,
+      "first_name": "Adam",
+      "last_name": "Matthews",
+      "display_name": "Adam Matthews",
+      "short_name": "A Matthews",
+      "date_of_birth": "1992-01-13",
+      "age": 33,
+      "height": "5' 10\"",
+      "weight": "157 lbs",
+      "citizenship": "Wales",
+      "preferred_foot": null,
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 24925,
+      "first_name": "Adam",
+      "last_name": "Mitchell",
+      "display_name": "Adam Mitchell",
+      "short_name": "A Mitchell",
+      "date_of_birth": "1996-06-01",
+      "age": 29,
+      "height": "6' 3\"",
+      "weight": "183 lbs",
+      "citizenship": "New Zealand",
+      "preferred_foot": null,
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 24823,
+      "first_name": "Adam",
+      "last_name": "Morgan",
+      "display_name": "Adam Morgan",
+      "short_name": "A Morgan",
+      "date_of_birth": "1994-04-21",
+      "age": 31,
+      "height": "5' 10\"",
+      "weight": "157 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        12
+      ]
+    },
+    {
+      "id": 16895,
+      "first_name": "Adam",
+      "last_name": "Phillip",
+      "display_name": "Adam Phillip",
+      "short_name": "A Phillip",
+      "date_of_birth": "1991-06-19",
+      "age": 34,
+      "height": "5' 10\"",
+      "weight": "152 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        7
+      ]
+    },
+    {
+      "id": 16546,
+      "first_name": "Adam",
+      "last_name": "Davies",
+      "display_name": "Adam Rhys Davies",
+      "short_name": "A Davies",
+      "date_of_birth": "1992-07-17",
+      "age": 33,
+      "height": "6' 1\"",
+      "weight": "163 lbs",
+      "citizenship": "Wales",
+      "preferred_foot": null,
+      "team_ids": [
+        9
+      ]
+    },
+    {
+      "id": 6748,
+      "first_name": "Adam",
+      "last_name": "Richards",
+      "display_name": "Adam Richards",
+      "short_name": "A Richards",
+      "date_of_birth": "2003-08-17",
+      "age": 22,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 12,
+      "first_name": "Adam",
+      "last_name": "Smith",
+      "display_name": "Adam Smith",
+      "short_name": "A. Smith",
+      "date_of_birth": "1991-04-29",
+      "age": 35,
+      "height": "5' 11\"",
+      "weight": "172 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Right",
+      "team_ids": [
+        1,
+        18
+      ]
+    },
+    {
+      "id": 17203,
+      "first_name": "Adam",
+      "last_name": "Tull",
+      "display_name": "Adam Tull",
+      "short_name": "A Tull",
+      "date_of_birth": "1991-05-08",
+      "age": 34,
+      "height": "5' 5\"",
+      "weight": "119 lbs",
+      "citizenship": "Philippines",
+      "preferred_foot": null,
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 133,
+      "first_name": "Adam",
+      "last_name": "Webster",
+      "display_name": "Adam Webster",
+      "short_name": "A. Webster",
+      "date_of_birth": "1995-01-04",
+      "age": 31,
+      "height": "6' 3\"",
+      "weight": "163 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Right",
+      "team_ids": [
+        5
+      ]
+    },
+    {
+      "id": 250,
+      "first_name": "Adam",
+      "last_name": "Wharton",
+      "display_name": "Adam Wharton",
+      "short_name": "A. Wharton",
+      "date_of_birth": "2004-02-06",
+      "age": 22,
+      "height": "6' 0\"",
+      "weight": "170 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Left",
+      "team_ids": [
+        8
+      ]
+    },
+    {
+      "id": 19863,
+      "first_name": "Ade",
+      "last_name": "Akinbiyi",
+      "display_name": "Ade Akinbiyi",
+      "short_name": "A Akinbiyi",
+      "date_of_birth": "1974-10-10",
+      "age": 51,
+      "height": "6' 1\"",
+      "weight": "190 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        8
+      ]
+    },
+    {
+      "id": 3995,
+      "first_name": "Adedamola",
+      "last_name": "Alabi",
+      "display_name": "Adedamola Alabi",
+      "short_name": "A. Alabi",
+      "date_of_birth": "2009-07-09",
+      "age": 16,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": "Left",
+      "team_ids": [
+        15
+      ]
+    },
+    {
+      "id": 6807,
+      "first_name": "Ademipo",
+      "last_name": "Odubeko",
+      "display_name": "Ademipo Odubeko",
+      "short_name": "A Odubeko",
+      "date_of_birth": "2002-10-21",
+      "age": 23,
+      "height": "5' 11\"",
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        19
+      ]
+    },
+    {
+      "id": 3176,
+      "first_name": "Ademola",
+      "last_name": "Lookman",
+      "display_name": "Ademola Lookman",
+      "short_name": "A. Lookman",
+      "date_of_birth": "1997-10-20",
+      "age": 29,
+      "height": "5' 9\"",
+      "weight": "157 lbs",
+      "citizenship": "Nigeria",
+      "preferred_foot": "Right",
+      "team_ids": [
+        10,
+        9
+      ]
+    },
+    {
+      "id": 527,
+      "first_name": "Adil",
+      "last_name": "Aouchiche",
+      "display_name": "Adil Aouchiche",
+      "short_name": "A. Aouchiche",
+      "date_of_birth": "2002-07-15",
+      "age": 24,
+      "height": "5' 11\"",
+      "weight": "159 lbs",
+      "citizenship": "Algeria",
+      "preferred_foot": "Right",
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 17496,
+      "first_name": "Adil",
+      "last_name": "Chihi",
+      "display_name": "Adil Chihi",
+      "short_name": "A Chihi",
+      "date_of_birth": "1988-02-21",
+      "age": 37,
+      "height": "6' 0\"",
+      "weight": "172 lbs",
+      "citizenship": "Germany",
+      "preferred_foot": null,
+      "team_ids": [
+        10
+      ]
+    },
+    {
+      "id": 17332,
+      "first_name": "Adlène",
+      "last_name": "Guédioura",
+      "display_name": "Adlène Guédioura",
+      "short_name": "A Guédioura",
+      "date_of_birth": "1985-11-12",
+      "age": 40,
+      "height": "6' 1\"",
+      "weight": "179 lbs",
+      "citizenship": "Algeria",
+      "preferred_foot": null,
+      "team_ids": [
+        20,
+        8
+      ]
+    },
+    {
+      "id": 11849,
+      "first_name": "Adler",
+      "last_name": "Nascimento",
+      "display_name": "Adler Nascimento",
+      "short_name": "A. Nascimento",
+      "date_of_birth": "2004-11-25",
+      "age": 21,
+      "height": "6' 0\"",
+      "weight": null,
+      "citizenship": "Portugal",
+      "preferred_foot": "Right",
+      "team_ids": [
+        8
+      ]
+    },
+    {
+      "id": 3215,
+      "first_name": "Adnan",
+      "last_name": "Januzaj",
+      "display_name": "Adnan Januzaj",
+      "short_name": "A. Januzaj",
+      "date_of_birth": "1995-02-05",
+      "age": 31,
+      "height": "6' 1\"",
+      "weight": "168 lbs",
+      "citizenship": "Belgium",
+      "preferred_foot": "Left",
+      "team_ids": [
+        14,
+        17
+      ]
+    },
+    {
+      "id": 1638,
+      "first_name": "Adrián",
+      "last_name": "",
+      "display_name": "Adrián",
+      "short_name": "Adrián",
+      "date_of_birth": "1987-01-03",
+      "age": 39,
+      "height": "6' 3\"",
+      "weight": "174 lbs",
+      "citizenship": "Spain",
+      "preferred_foot": "Right",
+      "team_ids": [
+        12,
+        19
+      ]
+    },
+    {
+      "id": 6649,
+      "first_name": "Adrián",
+      "last_name": "Bernabé",
+      "display_name": "Adrián Bernabé",
+      "short_name": "A. Bernabé",
+      "date_of_birth": "2001-05-26",
+      "age": 25,
+      "height": "5' 7\"",
+      "weight": "146 lbs",
+      "citizenship": "Spain",
+      "preferred_foot": "Left",
+      "team_ids": [
+        13
+      ]
+    },
+    {
+      "id": 26511,
+      "first_name": "Adrian",
+      "last_name": "Mariappa",
+      "display_name": "Adrian Mariappa",
+      "short_name": "A Mariappa",
+      "date_of_birth": "1986-10-03",
+      "age": 39,
+      "height": "5' 8\"",
+      "weight": "172 lbs",
+      "citizenship": "Jamaica",
+      "preferred_foot": null,
+      "team_ids": [
+        8
+      ]
+    },
+    {
+      "id": 17325,
+      "first_name": "Adriano",
+      "last_name": "Basso",
+      "display_name": "Adriano Basso",
+      "short_name": "A Basso",
+      "date_of_birth": "1975-04-18",
+      "age": 50,
+      "height": "6' 1\"",
+      "weight": "161 lbs",
+      "citizenship": null,
+      "preferred_foot": null,
+      "team_ids": [
+        20
+      ]
+    },
+    {
+      "id": 2237,
+      "first_name": "Adrien",
+      "last_name": "Truffert",
+      "display_name": "Adrien Truffert",
+      "short_name": "A. Truffert",
+      "date_of_birth": "2001-11-20",
+      "age": 25,
+      "height": "5' 9\"",
+      "weight": "159 lbs",
+      "citizenship": "France",
+      "preferred_foot": "Left",
+      "team_ids": [
+        1
+      ]
+    },
+    {
+      "id": 9576,
+      "first_name": "Adrion",
+      "last_name": "Pajaziti",
+      "display_name": "Adrion Pajaziti",
+      "short_name": "A Pajaziti",
+      "date_of_birth": "2002-11-16",
+      "age": 23,
+      "height": "5' 11\"",
+      "weight": null,
+      "citizenship": "Albania",
+      "preferred_foot": null,
+      "team_ids": [
+        10
+      ]
+    },
+    {
+      "id": 17257,
+      "first_name": "Ahmed",
+      "last_name": "Abdulla",
+      "display_name": "Ahmed Abdulla",
+      "short_name": "A Abdulla",
+      "date_of_birth": "1991-11-12",
+      "age": 34,
+      "height": null,
+      "weight": null,
+      "citizenship": null,
+      "preferred_foot": null,
+      "team_ids": [
+        19
+      ]
+    },
+    {
+      "id": 4055,
+      "first_name": "Ahmed",
+      "last_name": "Abdullahi",
+      "display_name": "Ahmed Abdullahi",
+      "short_name": "A. Abdullahi",
+      "date_of_birth": "2004-06-19",
+      "age": 22,
+      "height": "5' 11\"",
+      "weight": "163 lbs",
+      "citizenship": "Nigeria",
+      "preferred_foot": "Right",
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 6346,
+      "first_name": "Ahmed",
+      "last_name": "Elmohamady",
+      "display_name": "Ahmed Elmohamady",
+      "short_name": "A Elmohamady",
+      "date_of_birth": "1987-09-09",
+      "age": 38,
+      "height": "6' 0\"",
+      "weight": "163 lbs",
+      "citizenship": "Egypt",
+      "preferred_foot": null,
+      "team_ids": [
+        3,
+        17
+      ]
+    },
+    {
+      "id": 95,
+      "first_name": "Aidan",
+      "last_name": "Borland",
+      "display_name": "Aidan Borland",
+      "short_name": "A Borland",
+      "date_of_birth": "2007-04-25",
+      "age": 18,
+      "height": "5' 10\"",
+      "weight": "141 lbs",
+      "citizenship": "Scotland",
+      "preferred_foot": "Right",
+      "team_ids": [
+        3
+      ]
+    },
+    {
+      "id": 532101,
+      "first_name": "Aidan",
+      "last_name": "Dausch",
+      "display_name": "Aidan Dausch",
+      "short_name": "A. Dausch",
+      "date_of_birth": "2006-06-01",
+      "age": 20,
+      "height": "6' 0\"",
+      "weight": "157 lbs",
+      "citizenship": "USA",
+      "preferred_foot": null,
+      "team_ids": [
+        7825480
+      ]
+    },
+    {
+      "id": 14680,
+      "first_name": "Aidan",
+      "last_name": "Harris",
+      "display_name": "Aidan Harris",
+      "short_name": "A. Harris",
+      "date_of_birth": "2006-12-16",
+      "age": 19,
+      "height": "5' 7\"",
+      "weight": "146 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Left",
+      "team_ids": [
+        15
+      ]
+    },
+    {
+      "id": 6735,
+      "first_name": "Aiden",
+      "last_name": "McGeady",
+      "display_name": "Aiden McGeady",
+      "short_name": "A McGeady",
+      "date_of_birth": "1986-04-04",
+      "age": 39,
+      "height": "5' 11\"",
+      "weight": "157 lbs",
+      "citizenship": "Republic of Ireland",
+      "preferred_foot": null,
+      "team_ids": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": 6721,
+      "first_name": "Aiden",
+      "last_name": "O'Brien",
+      "display_name": "Aiden O'Brien",
+      "short_name": "A O'Brien",
+      "date_of_birth": "1993-10-04",
+      "age": 32,
+      "height": "6' 0\"",
+      "weight": "159 lbs",
+      "citizenship": "Republic of Ireland",
+      "preferred_foot": null,
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 47456,
+      "first_name": "Aiden",
+      "last_name": "O'Neill",
+      "display_name": "Aiden O'Neill",
+      "short_name": "A. O'Neill",
+      "date_of_birth": "1998-07-04",
+      "age": 28,
+      "height": "6' 0\"",
+      "weight": "152 lbs",
+      "citizenship": "Australia",
+      "preferred_foot": "Right",
+      "team_ids": [
+        6
+      ]
+    },
+    {
+      "id": 2110,
+      "first_name": "Ainsley",
+      "last_name": "Maitland-Niles",
+      "display_name": "Ainsley Maitland-Niles",
+      "short_name": "A. Maitland-Niles",
+      "date_of_birth": "1997-08-29",
+      "age": 29,
+      "height": "5' 10\"",
+      "weight": "157 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Right",
+      "team_ids": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": 4136,
+      "first_name": "Airidas",
+      "last_name": "Golambeckis",
+      "display_name": "Airidas Golambeckis",
+      "short_name": "A. Golambeckis",
+      "date_of_birth": "2007-11-04",
+      "age": 18,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        19
+      ]
+    },
+    {
+      "id": 6289,
+      "first_name": "Ajani",
+      "last_name": "Burchall",
+      "display_name": "Ajani Burchall",
+      "short_name": "A Burchall",
+      "date_of_birth": "2004-11-05",
+      "age": 21,
+      "height": null,
+      "weight": null,
+      "citizenship": "Bermuda",
+      "preferred_foot": null,
+      "team_ids": [
+        1
+      ]
+    },
+    {
+      "id": 539,
+      "first_name": "Ajibola",
+      "last_name": "Alese",
+      "display_name": "Ajibola Alese",
+      "short_name": "A. Alese",
+      "date_of_birth": "2001-01-17",
+      "age": 25,
+      "height": "6' 4\"",
+      "weight": "174 lbs",
+      "citizenship": "England",
+      "preferred_foot": "Left",
+      "team_ids": [
+        17,
+        19
+      ]
+    },
+    {
+      "id": 19861,
+      "first_name": "Aki",
+      "last_name": "Riihilahti",
+      "display_name": "Aki Riihilahti",
+      "short_name": "A Riihilahti",
+      "date_of_birth": "1976-09-09",
+      "age": 49,
+      "height": "6' 1\"",
+      "weight": "176 lbs",
+      "citizenship": "Finland",
+      "preferred_foot": null,
+      "team_ids": [
+        8
+      ]
+    },
+    {
+      "id": 6355,
+      "first_name": "Akos",
+      "last_name": "Onodi",
+      "display_name": "Akos Onodi",
+      "short_name": "A Onodi",
+      "date_of_birth": "2001-09-02",
+      "age": 24,
+      "height": null,
+      "weight": null,
+      "citizenship": "Hungary",
+      "preferred_foot": null,
+      "team_ids": [
+        3
+      ]
+    },
+    {
+      "id": 1909,
+      "first_name": "Aladji",
+      "last_name": "Bamba",
+      "display_name": "Aladji Bamba",
+      "short_name": "A. Bamba",
+      "date_of_birth": "2006-07-14",
+      "age": 20,
+      "height": "5' 11\"",
+      "weight": "148 lbs",
+      "citizenship": "France",
+      "preferred_foot": "Right",
+      "team_ids": [
+        15
+      ]
+    },
+    {
+      "id": 532476,
+      "first_name": "Alan",
+      "last_name": "Browne",
+      "display_name": "Alan Browne",
+      "short_name": "A. Browne",
+      "date_of_birth": "1995-04-15",
+      "age": 31,
+      "height": "5' 10\"",
+      "weight": "161 lbs",
+      "citizenship": "Republic of Ireland",
+      "preferred_foot": "Right",
+      "team_ids": [
+        17
+      ]
+    },
+    {
+      "id": 17213,
+      "first_name": "Alan",
+      "last_name": "Hutton",
+      "display_name": "Alan Hutton",
+      "short_name": "A Hutton",
+      "date_of_birth": "1984-11-30",
+      "age": 41,
+      "height": "6' 1\"",
+      "weight": "160 lbs",
+      "citizenship": "Scotland",
+      "preferred_foot": null,
+      "team_ids": [
+        18,
+        3
+      ]
+    },
+    {
+      "id": 17145,
+      "first_name": "Alan",
+      "last_name": "Smith",
+      "display_name": "Alan Smith",
+      "short_name": "A Smith",
+      "date_of_birth": "1980-10-28",
+      "age": 45,
+      "height": "5' 10\"",
+      "weight": "153 lbs",
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        15
+      ]
+    },
+    {
+      "id": 16984,
+      "first_name": "Alberto",
+      "last_name": "Aquilani",
+      "display_name": "Alberto Aquilani",
+      "short_name": "A Aquilani",
+      "date_of_birth": "1984-07-07",
+      "age": 41,
+      "height": "6' 0\"",
+      "weight": "161 lbs",
+      "citizenship": "Italy",
+      "preferred_foot": null,
+      "team_ids": [
+        12
+      ]
+    },
+    {
+      "id": 7926,
+      "first_name": "Alberto",
+      "last_name": "Moreno",
+      "display_name": "Alberto Moreno",
+      "short_name": "A. Moreno",
+      "date_of_birth": "1992-07-05",
+      "age": 33,
+      "height": "5' 7\"",
+      "weight": "141 lbs",
+      "citizenship": "Spain",
+      "preferred_foot": "Left",
+      "team_ids": [
+        12
+      ]
+    },
+    {
+      "id": 1750,
+      "first_name": "Albert Sambi",
+      "last_name": "Lokonga",
+      "display_name": "Albert Sambi Lokonga",
+      "short_name": "A. Lokonga",
+      "date_of_birth": "1999-10-22",
+      "age": 27,
+      "height": "6' 0\"",
+      "weight": "148 lbs",
+      "citizenship": "Belgium",
+      "preferred_foot": "Right",
+      "team_ids": [
+        8,
+        2
+      ]
+    },
+    {
+      "id": 43449,
+      "first_name": "Albian",
+      "last_name": "Ajeti",
+      "display_name": "Albian Ajeti",
+      "short_name": "A Ajeti",
+      "date_of_birth": "1997-02-26",
+      "age": 28,
+      "height": "6' 0\"",
+      "weight": "172 lbs",
+      "citizenship": "Switzerland",
+      "preferred_foot": null,
+      "team_ids": [
+        19
+      ]
+    },
+    {
+      "id": 715,
+      "first_name": "Aleix",
+      "last_name": "García",
+      "display_name": "Aleix García",
+      "short_name": "A. García",
+      "date_of_birth": "1997-06-28",
+      "age": 29,
+      "height": "5' 8\"",
+      "weight": "150 lbs",
+      "citizenship": "Spain",
+      "preferred_foot": "Right",
+      "team_ids": [
+        13
+      ]
+    },
+    {
+      "id": 429,
+      "first_name": "Alejandro",
+      "last_name": "Garnacho",
+      "display_name": "Alejandro Garnacho",
+      "short_name": "A. Garnacho",
+      "date_of_birth": "2004-07-01",
+      "age": 22,
+      "height": "5' 11\"",
+      "weight": "161 lbs",
+      "citizenship": "Argentina",
+      "preferred_foot": "Right",
+      "team_ids": [
+        14,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 9032,
+      "first_name": "Aleksandar",
+      "last_name": "Kolarov",
+      "display_name": "Aleksandar Kolarov",
+      "short_name": "A Kolarov",
+      "date_of_birth": "1985-11-10",
+      "age": 40,
+      "height": "6' 2\"",
+      "weight": "179 lbs",
+      "citizenship": "Serbia",
+      "preferred_foot": null,
+      "team_ids": [
+        13
+      ]
+    },
+    {
+      "id": 6531,
+      "first_name": "Aleksandar",
+      "last_name": "Mitrovic",
+      "display_name": "Aleksandar Mitrovic",
+      "short_name": "A Mitrovic",
+      "date_of_birth": "1994-09-16",
+      "age": 31,
+      "height": "6' 2\"",
+      "weight": "194 lbs",
+      "citizenship": "Serbia",
+      "preferred_foot": null,
+      "team_ids": [
+        10,
+        15
+      ]
+    },
+    {
+      "id": 26999,
+      "first_name": "Aleksandar",
+      "last_name": "Tonev",
+      "display_name": "Aleksandar Tonev",
+      "short_name": "A Tonev",
+      "date_of_birth": "1990-02-03",
+      "age": 35,
+      "height": "5' 10\"",
+      "weight": "150 lbs",
+      "citizenship": "Bulgaria",
+      "preferred_foot": null,
+      "team_ids": [
+        3
+      ]
+    },
+    {
+      "id": 47828,
+      "first_name": "Ales",
+      "last_name": "Mateju",
+      "display_name": "Ales Mateju",
+      "short_name": "A Mateju",
+      "date_of_birth": "1996-06-03",
+      "age": 29,
+      "height": "6' 1\"",
+      "weight": "183 lbs",
+      "citizenship": "Czechia",
+      "preferred_foot": null,
+      "team_ids": [
+        5
+      ]
+    },
+    {
+      "id": 16882,
+      "first_name": "Alex",
+      "last_name": null,
+      "display_name": "Alex",
+      "short_name": "Alex",
+      "date_of_birth": "1982-06-17",
+      "age": 43,
+      "height": "6' 2\"",
+      "weight": "203 lbs",
+      "citizenship": "Brazil",
+      "preferred_foot": null,
+      "team_ids": [
+        7
+      ]
+    },
+    {
+      "id": 24881,
+      "first_name": "Alexander",
+      "last_name": "Büttner",
+      "display_name": "Alexander Büttner",
+      "short_name": "A Büttner",
+      "date_of_birth": "1989-02-11",
+      "age": 36,
+      "height": "5' 9\"",
+      "weight": "163 lbs",
+      "citizenship": "Netherlands",
+      "preferred_foot": null,
+      "team_ids": [
+        14
+      ]
+    },
+    {
+      "id": 12120,
+      "first_name": "Alexander",
+      "last_name": "Gibson-Hammond",
+      "display_name": "Alexander Gibson-Hammond",
+      "short_name": "A Gibson-Hammond",
+      "date_of_birth": "2002-11-10",
+      "age": 23,
+      "height": null,
+      "weight": null,
+      "citizenship": "England",
+      "preferred_foot": null,
+      "team_ids": [
+        16
+      ]
+    },
+    {
+      "id": 468,
+      "first_name": "Alexander",
+      "last_name": "Isak",
+      "display_name": "Alexander Isak",
+      "short_name": "A. Isak",
+      "date_of_birth": "1999-09-21",
+      "age": 27,
+      "height": "6' 3\"",
+      "weight": "161 lbs",
+      "citizenship": "Sweden",
+      "preferred_foot": "Right",
+      "team_ids": [
+        15,
+        12
+      ]
+    },
+    {
+      "id": 24697,
+      "first_name": "Alexander",
+      "last_name": "MacDonald",
+      "display_name": "Alexander MacDonald",
+      "short_name": "A MacDonald",
+      "date_of_birth": "1990-04-14",
+      "age": 35,
+      "height": "5' 7\"",
+      "weight": "159 lbs",
+      "citizenship": "Scotland",
+      "preferred_foot": null,
+      "team_ids": [
+        6
+      ]
+    },
+    {
+      "id": 25225,
+      "first_name": "Alexander",
+      "last_name": "Manninger",
+      "display_name": "Alexander Manninger",
+      "short_name": "A Manninger",
+      "date_of_birth": "1977-06-04",
+      "age": 48,
+      "height": "6' 2\"",
+      "weight": "185 lbs",
+      "citizenship": "Austria",
+      "preferred_foot": null,
+      "team_ids": [
+        12
+      ]
+    },
+    {
+      "id": 1275,
+      "first_name": "Alexander",
+      "last_name": "Sørloth",
+      "display_name": "Alexander Sørloth",
+      "short_name": "A. Sørloth",
+      "date_of_birth": "1995-12-05",
+      "age": 30,
+      "height": "6' 5\"",
+      "weight": "205 lbs",
+      "citizenship": "Norway",
+      "preferred_foot": "Left",
+      "team_ids": [
+        8
+      ]
+    },
+    {
+      "id": 2090,
+      "first_name": "Alexandre",
+      "last_name": "Lacazette",
+      "display_name": "Alexandre Lacazette",
+      "short_name": "A Lacazette",
+      "date_of_birth": "1991-05-28",
+      "age": 34,
+      "height": "5' 9\"",
+      "weight": "161 lbs",
+      "citizenship": "France",
+      "preferred_foot": null,
+      "team_ids": [
+        2
+      ]
+    }
+  ],
+  "meta": {
+    "next_cursor": 2090,
+    "per_page": 100
+  }
+}

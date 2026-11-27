@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-11-26T22:25:28.230577",
+  "updated_at": "2026-11-26T22:25:28.246865",
+  "tasks": {
+    "player_match_stats_s2022_m6590": {
+      "status": "completed",
+      "pages_downloaded": 1,
+      "total_records": 40,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2022_m6590_page_1.json"
+      ],
+      "endpoint": "player_match_stats",
+      "task_id": "player_match_stats_s2022_m6590",
+      "adopted_from": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2022_6590.json",
+      "updated_at": "2026-11-26T22:25:28.234379"
+    },
+    "player_match_stats_s2023_m8141": {
+      "status": "completed",
+      "pages_downloaded": 1,
+      "total_records": 40,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2023_m8141_page_1.json"
+      ],
+      "endpoint": "player_match_stats",
+      "task_id": "player_match_stats_s2023_m8141",
+      "adopted_from": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2023_8141.json",
+      "updated_at": "2026-11-26T22:25:28.238387"
+    },
+    "player_match_stats_s2024_m371": {
+      "status": "completed",
+      "pages_downloaded": 1,
+      "total_records": 40,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2024_m371_page_1.json"
+      ],
+      "endpoint": "player_match_stats",
+      "task_id": "player_match_stats_s2024_m371",
+      "adopted_from": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2024_371.json",
+      "updated_at": "2026-11-26T22:25:28.242186"
+    },
+    "player_match_stats_s2025_m1932": {
+      "status": "completed",
+      "pages_downloaded": 1,
+      "total_records": 40,
+      "next_cursor": null,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/player_match_stats/player_match_stats_s2025_m1932_page_1.json"
+      ],
+      "endpoint": "player_match_stats",
+      "task_id": "player_match_stats_s2025_m1932",
+      "adopted_from": "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/api_coverage/player_match_stats_2025_1932.json",
+      "updated_at": "2026-11-26T22:25:28.246833"
+    }
+  }
+}

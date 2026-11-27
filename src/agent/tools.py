@@ -96,10 +96,64 @@ def resolve_team_name(name: str) -> Optional[str]:
     return None
 
 
+def _clean_val(v: Any) -> Any:
+    """Convierte tipos especiales de DuckDB/Numpy/Pandas a tipos nativos de Python conformes con JSON estándar (RFC 8259)."""
+    if v is None:
+        return None
+    try:
+        import math
+        if isinstance(v, (float, np.floating)):
+            if math.isnan(v) or math.isinf(v):
+                return None
+            return float(v)
+    except Exception:
+        pass
+    if isinstance(v, (int, np.integer)):
+        return int(v)
+    if isinstance(v, dict):
+        return {k: _clean_val(val) for k, val in v.items()}
+    if isinstance(v, (list, tuple)):
+        return [_clean_val(item) for item in v]
+    if hasattr(v, "isoformat"):
+        return v.isoformat()
+    if str(v) == "NaT" or str(v) == "nan":
+        return None
+    return v
+
+
+def _clean_records(records: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Limpia registros de DuckDB para garantizar serialización JSON sin NaN ni NaT."""
+    return [{k: _clean_val(v) for k, v in row.items()} for row in records]
+
+
 def query_duckdb(sql_query: str) -> Dict[str, Any]:
     """
     Ejecuta una consulta SQL en modo de solo lectura sobre el Lakehouse DuckDB.
     Bloquea sentencias DDL/DML destructivas y limita los registros devueltos.
+
+    Tablas disponibles en el Lakehouse:
+    - Fase 1 (Originales):
+        * matches (1,140 partidos de temporadas 2022 a 2024)
+        * matches_features (1,140 filas de características rodantes)
+        * teams (24 clubes de Premier League)
+        * standings (clasificaciones oficiales)
+        * teams_clustered (perfiles de clústeres K-Means/PCA)
+    - Capa SILVER (Fase 2.2 Ampliada):
+        * silver_players (301 jugadores únicos con datos demográficos)
+        * silver_team_rosters (172 asignaciones oficiales de plantilla)
+        * silver_team_match_stats (8 registros de métricas colectivas)
+        * silver_match_events (59 eventos cronológicos de partido)
+        * silver_match_lineups (160 alineaciones oficiales y táctica)
+        * silver_player_match_stats (160 evaluaciones individuales con 56 métricas)
+        * silver_match_shots (23 registros espaciales de disparos y xG)
+        * silver_match_momentum (92 minutos de presión y flujo ofensivo)
+        * silver_match_best_players (14 calificaciones y MVP)
+        * silver_match_pregame_forms (2 rachas y forma previa)
+        * silver_matches (1,141 partidos incluyendo partido 1932 de 2025)
+    - Capa GOLD (Consumo Analítico):
+        * gold_player_performance_summary (rendimiento individual agrupado)
+        * gold_match_deep_analytics (tablero unificado de partido)
+        * gold_tactical_lineups_events (alineaciones cruzadas con eventos)
     """
     # Validación de seguridad: solo lectura, sin DDL/DML, sin acceso a archivos externos ni extensiones
     forbidden_exact = [
@@ -139,19 +193,16 @@ def query_duckdb(sql_query: str) -> Dict[str, Any]:
         df = con.execute(executed_query).fetchdf()
         con.close()
 
-        # Convertir timestamps a ISO strings
-        records = df.to_dict(orient="records")
-        for r in records:
-            for k, v in r.items():
-                if hasattr(v, "isoformat"):
-                    r[k] = v.isoformat()
+        # Convertir timestamps a ISO strings y sanitizar NaNs
+        raw_records = df.to_dict(orient="records")
+        clean_rows = _clean_records(raw_records)
 
         return {
             "status": "success",
             "sql_query": executed_query,
             "row_count": len(df),
             "columns": list(df.columns),
-            "rows": records
+            "rows": clean_rows
         }
     except Exception as e:
         return {
@@ -337,8 +388,9 @@ def get_team_profile(team_name: str, season: Optional[int] = None) -> Dict[str, 
         WHERE team_name = '{canonical}' {season_filter}
         ORDER BY season DESC
     """
-    rows = con.execute(query).fetchdf().to_dict(orient="records")
+    raw_rows = con.execute(query).fetchdf().to_dict(orient="records")
     con.close()
+    rows = _clean_records(raw_rows)
 
     if not rows:
         return {"status": "error", "message": f"No se encontraron registros de clúster para {canonical}."}
@@ -363,8 +415,9 @@ def get_standings(season: int = 2024) -> Dict[str, Any]:
         WHERE season = {season}
         ORDER BY puntos DESC, diferencia_goles DESC
     """
-    rows = con.execute(query).fetchdf().to_dict(orient="records")
+    raw_rows = con.execute(query).fetchdf().to_dict(orient="records")
     con.close()
+    rows = _clean_records(raw_rows)
 
     if not rows:
         return {"status": "error", "message": f"No hay datos para la temporada {season}."}
@@ -428,3 +481,674 @@ def generate_chart(chart_type: str, sql_query: str, title: str, output_filename:
     except Exception as e:
         plt.close(fig)
         return {"status": "error", "message": f"Error generando gráfico: {str(e)}"}
+
+
+# ===========================================================================
+# Herramientas Especializadas Fase 3: Lakehouse Ampliado (Silver y Gold)
+# ===========================================================================
+
+def get_player_profile(player_name: Optional[str] = None, player_id: Optional[int] = None) -> Dict[str, Any]:
+    """
+    Obtiene el perfil biográfico y deportivo oficial de un jugador desde la capa SILVER.
+    
+    Args:
+        player_name: Nombre o apellido del jugador (búsqueda insensible a mayúsculas).
+        player_id: Identificador numérico único del jugador en BALLDONTLIE.
+    """
+    if not player_name and player_id is None:
+        return {
+            "status": "error",
+            "message": "Debe proporcionar al menos un nombre ('player_name') o identificador ('player_id')."
+        }
+
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        where_clauses = []
+        params = []
+
+        if player_id is not None:
+            where_clauses.append("p.player_id = ?")
+            params.append(int(player_id))
+        if player_name:
+            where_clauses.append("(p.display_name ILIKE ? OR (p.first_name || ' ' || p.last_name) ILIKE ?)")
+            params.extend([f"%{player_name.strip()}%", f"%{player_name.strip()}%"])
+
+        query = f"""
+            SELECT p.player_id, p.display_name, p.first_name, p.last_name, p.date_of_birth, p.age,
+                   p.height, p.weight, p.citizenship, p.preferred_foot,
+                   r.position, r.jersey_number, t.team_name, r.season
+            FROM silver_players p
+            LEFT JOIN silver_team_rosters r ON p.player_id = r.player_id
+            LEFT JOIN teams t ON r.team_id = t.team_id
+            WHERE {" AND ".join(where_clauses)}
+            ORDER BY r.season DESC NULLS LAST
+            LIMIT 10
+        """
+        raw_rows = con.execute(query, params).fetchdf().to_dict(orient="records")
+        con.close()
+
+        if not raw_rows:
+            return {
+                "status": "not_found",
+                "message": f"No se encontró ningún jugador registrado con los criterios: name='{player_name}', id={player_id}."
+            }
+
+        # Consolidar registros para agrupar clubes y temporadas
+        players_map: Dict[int, Dict[str, Any]] = {}
+        for row in raw_rows:
+            pid = row["player_id"]
+            if pid not in players_map:
+                players_map[pid] = {
+                    "player_id": pid,
+                    "display_name": row["display_name"],
+                    "first_name": row["first_name"],
+                    "last_name": row["last_name"],
+                    "date_of_birth": _clean_val(row["date_of_birth"]),
+                    "age": _clean_val(row["age"]),
+                    "height": row["height"],
+                    "weight": row["weight"],
+                    "citizenship": row["citizenship"],
+                    "preferred_foot": row["preferred_foot"],
+                    "last_recorded_position": row["position"],
+                    "last_recorded_jersey": _clean_val(row["jersey_number"]),
+                    "last_recorded_team": row["team_name"],
+                    "last_recorded_season": _clean_val(row["season"]),
+                    "current_position": row["position"],  # Alias histórico retrocompatible
+                    "current_jersey": _clean_val(row["jersey_number"]),
+                    "current_team": row["team_name"],
+                    "roster_records": []
+                }
+            if row["team_name"] and row["season"]:
+                players_map[pid]["roster_records"].append({
+                    "season": _clean_val(row["season"]),
+                    "team": row["team_name"],
+                    "jersey": _clean_val(row["jersey_number"]),
+                    "position": row["position"]
+                })
+
+        return {
+            "status": "success",
+            "total_found": len(players_map),
+            "players": list(players_map.values()),
+            "coverage_notice": "Aviso de Cobertura: El club, dorsal y posición corresponden al último registro histórico en las plantillas auditadas del Lakehouse (temporadas 2022 a 2025). No constituyen una fuente de transferencias en tiempo real."
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando perfil de jugador: {str(e)}"}
+
+
+def get_player_advanced_stats(player_name: Optional[str] = None, player_id: Optional[int] = None, match_id: Optional[int] = None) -> Dict[str, Any]:
+    """
+    Consulta métricas avanzadas de rendimiento individual (xG, xA, disparos, pases, rating).
+    Si se especifica match_id, retorna las estadísticas del partido; si no, retorna el acumulado analizado (GOLD).
+    
+    Args:
+        player_name: Nombre o apellido del jugador.
+        player_id: Identificador único del jugador.
+        match_id: Identificador opcional de un partido específico.
+    """
+    if not player_name and player_id is None:
+        return {
+            "status": "error",
+            "message": "Debe especificar 'player_name' o 'player_id'."
+        }
+
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        if match_id is not None:
+            where_clauses = ["s.match_id = ?"]
+            params: List[Any] = [int(match_id)]
+            if player_id is not None:
+                where_clauses.append("s.player_id = ?")
+                params.append(int(player_id))
+            if player_name:
+                where_clauses.append("(p.display_name ILIKE ? OR (p.first_name || ' ' || p.last_name) ILIKE ?)")
+                params.extend([f"%{player_name.strip()}%", f"%{player_name.strip()}%"])
+
+            query = f"""
+                SELECT s.match_id, m.match_date, m.home_team_name || ' vs ' || m.away_team_name as match_name,
+                       s.player_id, p.display_name as player_name, t.team_name,
+                       s.minutes_played, s.shirt_number, s.lineup_position, s.was_substitute,
+                       s.goals, s.assists, s.shots_total, s.shots_on_target, s.expected_goals, s.expected_assists,
+                       s.passes_total, s.passes_accurate, s.key_passes, s.tackles, s.duels_won,
+                       COALESCE(b.rating, s.rating) as rating, b.is_man_of_match
+                FROM silver_player_match_stats s
+                JOIN silver_players p ON s.player_id = p.player_id
+                JOIN silver_matches m ON s.match_id = m.match_id
+                LEFT JOIN teams t ON s.team_id = t.team_id
+                LEFT JOIN silver_match_best_players b ON s.match_id = b.match_id AND s.player_id = b.player_id
+                WHERE {" AND ".join(where_clauses)}
+            """
+            rows = _clean_records(con.execute(query, params).fetchdf().to_dict(orient="records"))
+            con.close()
+
+            return {
+                "status": "success",
+                "scope": f"partido_individual_{match_id}",
+                "total_records": len(rows),
+                "data": rows,
+                "coverage_notice": "Aviso Metodológico: Estadísticas individuales del partido auditado en el Lakehouse."
+            }
+        else:
+            where_clauses = []
+            params = []
+            if player_id is not None:
+                where_clauses.append("player_id = ?")
+                params.append(int(player_id))
+            if player_name:
+                where_clauses.append("player_name ILIKE ?")
+                params.append(f"%{player_name.strip()}%")
+
+            query = f"""
+                SELECT player_id, player_name, team_id, team_name, matches_analyzed,
+                       total_minutes, total_goals, total_assists, total_shots, total_shots_on_target,
+                       total_xg, total_xa, total_passes, total_passes_accurate, avg_rating, coverage_scope
+                FROM gold_player_performance_summary
+                WHERE {" AND ".join(where_clauses)}
+            """
+            rows = _clean_records(con.execute(query, params).fetchdf().to_dict(orient="records"))
+            con.close()
+
+            return {
+                "status": "success",
+                "scope": "resumen_acumulado_gold",
+                "total_records": len(rows),
+                "data": rows,
+                "coverage_notice": "Aviso de Cobertura: Métricas derivadas de la muestra auditada de partidos analizados (Fase 2.1). No representan totales acumulados de temporada completa."
+            }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando estadísticas avanzadas: {str(e)}"}
+
+
+def get_player_roster_history(player_name: Optional[str] = None, player_id: Optional[int] = None, team_name: Optional[str] = None) -> Dict[str, Any]:
+    """
+    Consulta el historial de inscripciones y plantillas oficiales de un jugador o plantilla de un club.
+    
+    Args:
+        player_name: Nombre o apellido del jugador.
+        player_id: Identificador numérico del jugador.
+        team_name: Nombre del club (ej. 'Arsenal', 'Manchester United').
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        where_clauses = []
+        params: List[Any] = []
+
+        if player_id is not None:
+            where_clauses.append("r.player_id = ?")
+            params.append(int(player_id))
+        if player_name:
+            where_clauses.append("(p.display_name ILIKE ? OR (p.first_name || ' ' || p.last_name) ILIKE ?)")
+            params.extend([f"%{player_name.strip()}%", f"%{player_name.strip()}%"])
+        if team_name:
+            c_team = resolve_team_name(team_name) or team_name
+            where_clauses.append("t.team_name ILIKE ?")
+            params.append(f"%{c_team}%")
+
+        if not where_clauses:
+            con.close()
+            return {"status": "error", "message": "Debe especificar al menos 'player_name', 'player_id' o 'team_name'."}
+
+        query = f"""
+            SELECT r.season, t.team_name, p.player_id, p.display_name as player_name,
+                   r.jersey_number, r.position, r.position_abbreviation, r.is_active
+            FROM silver_team_rosters r
+            JOIN silver_players p ON r.player_id = p.player_id
+            JOIN teams t ON r.team_id = t.team_id
+            WHERE {" AND ".join(where_clauses)}
+            ORDER BY r.season DESC, r.jersey_number ASC
+        """
+        rows = _clean_records(con.execute(query, params).fetchdf().to_dict(orient="records"))
+        con.close()
+
+        return {
+            "status": "success",
+            "total_records": len(rows),
+            "roster_history": rows,
+            "coverage_notice": "Historial de plantillas oficiales auditadas en Fase 2 (Arsenal 2022-2023, Bournemouth 2024, Brighton 2025, Man United 2025)."
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando historial de plantillas: {str(e)}"}
+
+
+def get_match_summary(match_id: int) -> Dict[str, Any]:
+    """
+    Obtiene la ficha técnica oficial y resumen de un partido de Premier League.
+    
+    Args:
+        match_id: Identificador numérico del partido.
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        query = """
+            SELECT match_id, match_date, match_name, season,
+                   home_team_name, away_team_name, home_score, away_score,
+                   resultado_1x2, total_goles, diferencia_goles,
+                   venue_name, venue_city, attendance, status
+            FROM silver_matches
+            WHERE match_id = ?
+        """
+        raw = con.execute(query, [int(match_id)]).fetchdf().to_dict(orient="records")
+        if not raw:
+            con.close()
+            return {"status": "not_found", "message": f"No se encontró el partido con ID {match_id} en el Lakehouse."}
+
+        match_info = _clean_records(raw)[0]
+
+        # Verificar si cuenta con analítica profunda
+        deep_chk = con.execute("SELECT home_xg, away_xg, home_possession_pct, away_possession_pct FROM gold_match_deep_analytics WHERE match_id = ?", [int(match_id)]).fetchdf().to_dict(orient="records")
+        con.close()
+
+        has_deep = len(deep_chk) > 0
+        deep_data = _clean_records(deep_chk)[0] if has_deep else None
+
+        return {
+            "status": "success",
+            "match_id": int(match_id),
+            "match": match_info,
+            "has_deep_analytics": has_deep,
+            "quick_metrics": deep_data
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error obteniendo resumen del partido: {str(e)}"}
+
+
+def get_match_deep_analytics(match_id: int) -> Dict[str, Any]:
+    """
+    Consulta la analítica profunda unificada (Capa GOLD) para un partido auditado.
+    Incluye posesión, tiros, xG acumulado, observaciones de momentum y nivel de cobertura.
+    
+    Args:
+        match_id: Identificador del partido (auditoría disponible: 6590, 8141, 371, 1932).
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        query = "SELECT * FROM gold_match_deep_analytics WHERE match_id = ?"
+        raw = con.execute(query, [int(match_id)]).fetchdf().to_dict(orient="records")
+        con.close()
+
+        if not raw:
+            return {
+                "status": "not_found",
+                "message": f"El partido {match_id} no cuenta con registro en gold_match_deep_analytics. Los 4 partidos auditados con analítica profunda son: 6590 (2022), 8141 (2023), 371 (2024) y 1932 (2025)."
+            }
+
+        data = _clean_records(raw)[0]
+        return {
+            "status": "success",
+            "match_id": int(match_id),
+            "deep_analytics": data,
+            "coverage_tier": data.get("coverage_tier")
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando analítica profunda: {str(e)}"}
+
+
+def get_match_shot_map(match_id: int) -> Dict[str, Any]:
+    """
+    Obtiene el mapa espacial y métricas de disparos (xG, xGOT, coordenadas X/Y) de un partido.
+    
+    Args:
+        match_id: Identificador numérico del partido.
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        query = """
+            SELECT s.id as shot_id, s.match_id, s.time_minute, s.added_time,
+                   p.display_name as player_name, s.is_home, s.shot_type,
+                   s.situation, s.body_part, s.goal_type, s.xg, s.xgot,
+                   s.player_x, s.player_y, s.goal_mouth_x, s.goal_mouth_y
+            FROM silver_match_shots s
+            LEFT JOIN silver_players p ON s.player_id = p.player_id
+            WHERE s.match_id = ?
+            ORDER BY s.time_minute ASC, s.time_seconds ASC NULLS LAST
+        """
+        raw = con.execute(query, [int(match_id)]).fetchdf().to_dict(orient="records")
+        con.close()
+
+        if not raw:
+            return {
+                "status": "not_found",
+                "message": f"No hay registros espaciales de disparos para el partido {match_id}. El mapa de disparos está auditado para el partido 1932."
+            }
+
+        shots = _clean_records(raw)
+        total_xg = sum(s["xg"] for s in shots if s["xg"] is not None)
+        goals = sum(1 for s in shots if s.get("goal_type") is not None)
+
+        return {
+            "status": "success",
+            "match_id": int(match_id),
+            "total_shots": len(shots),
+            "total_goals_recorded": goals,
+            "total_xg": round(total_xg, 4),
+            "shots": shots
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando mapa de disparos: {str(e)}"}
+
+
+def get_match_momentum(match_id: int) -> Dict[str, Any]:
+    """
+    Obtiene la serie temporal de presión ofensiva y momentum minuto a minuto de un partido.
+    
+    Args:
+        match_id: Identificador del partido.
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        query = """
+            SELECT minute, value
+            FROM silver_match_momentum
+            WHERE match_id = ?
+            ORDER BY minute ASC, seq_id ASC
+        """
+        raw = con.execute(query, [int(match_id)]).fetchdf().to_dict(orient="records")
+        con.close()
+
+        if not raw:
+            return {
+                "status": "not_found",
+                "message": f"No hay registros de momentum para el partido {match_id}. La serie de momentum está auditada para el partido 1932."
+            }
+
+        momentum_points = _clean_records(raw)
+        values = [p["value"] for p in momentum_points if p["value"] is not None]
+        avg_val = sum(values) / len(values) if values else 0.0
+
+        home_dominant = sum(1 for v in values if v > 0)
+        away_dominant = sum(1 for v in values if v < 0)
+
+        return {
+            "status": "success",
+            "match_id": int(match_id),
+            "total_observations": len(momentum_points),
+            "average_momentum": round(avg_val, 2),
+            "home_dominant_minutes": home_dominant,
+            "away_dominant_minutes": away_dominant,
+            "momentum_series": momentum_points
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando momentum del partido: {str(e)}"}
+
+
+def get_match_events(match_id: int, event_type: Optional[str] = None) -> Dict[str, Any]:
+    """
+    Obtiene la cronología detallada de eventos de un partido (goles, tarjetas, sustituciones).
+    
+    Args:
+        match_id: Identificador numérico del partido.
+        event_type: Filtro opcional por tipo de evento ('goal', 'card', 'substitution', etc.).
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        where_clauses = ["e.match_id = ?"]
+        params: List[Any] = [int(match_id)]
+
+        if event_type:
+            where_clauses.append("e.event_type ILIKE ?")
+            params.append(f"%{event_type.strip()}%")
+
+        query = f"""
+            SELECT e.event_id, e.event_time, e.period, e.event_type,
+                   t.team_name, p1.display_name as player_name,
+                   p2.display_name as secondary_player_name,
+                   e.goal_type, e.is_own_goal
+            FROM silver_match_events e
+            LEFT JOIN teams t ON e.team_id = t.team_id
+            LEFT JOIN silver_players p1 ON e.player_id = p1.player_id
+            LEFT JOIN silver_players p2 ON e.secondary_player_id = p2.player_id
+            WHERE {" AND ".join(where_clauses)}
+            ORDER BY e.event_time ASC, e.event_id ASC
+        """
+        raw = con.execute(query, params).fetchdf().to_dict(orient="records")
+        con.close()
+
+        if not raw:
+            return {
+                "status": "not_found",
+                "message": f"No se encontraron eventos para el partido {match_id} (filtro '{event_type}')."
+            }
+
+        return {
+            "status": "success",
+            "match_id": int(match_id),
+            "total_events": len(raw),
+            "events": _clean_records(raw)
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando eventos del partido: {str(e)}"}
+
+
+def get_match_lineups(match_id: int, team_name: Optional[str] = None) -> Dict[str, Any]:
+    """
+    Obtiene las alineaciones oficiales titulares y suplentes con dorsal, posición y goles.
+    
+    Args:
+        match_id: Identificador del partido.
+        team_name: Filtro opcional por nombre del equipo.
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        where_clauses = ["match_id = ?"]
+        params: List[Any] = [int(match_id)]
+
+        if team_name:
+            c_team = resolve_team_name(team_name) or team_name
+            where_clauses.append("team_name ILIKE ?")
+            params.append(f"%{c_team}%")
+
+        query = f"""
+            SELECT match_id, team_id, team_name, player_id, player_name,
+                   is_starter, position, formation_position, jersey_number, goals_scored
+            FROM gold_tactical_lineups_events
+            WHERE {" AND ".join(where_clauses)}
+            ORDER BY team_name, is_starter DESC, jersey_number ASC
+        """
+        raw = con.execute(query, params).fetchdf().to_dict(orient="records")
+        con.close()
+
+        if not raw:
+            return {
+                "status": "not_found",
+                "message": f"No se encontraron alineaciones registradas para el partido {match_id}."
+            }
+
+        records = _clean_records(raw)
+        # Agrupar por equipo y condición de titular/suplente
+        lineups_by_team: Dict[str, Dict[str, List[Dict[str, Any]]]] = {}
+        for r in records:
+            tname = r["team_name"]
+            if tname not in lineups_by_team:
+                lineups_by_team[tname] = {"starters": [], "substitutes": []}
+            if r["is_starter"]:
+                lineups_by_team[tname]["starters"].append(r)
+            else:
+                lineups_by_team[tname]["substitutes"].append(r)
+
+        return {
+            "status": "success",
+            "match_id": int(match_id),
+            "lineups": lineups_by_team
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando alineaciones: {str(e)}"}
+
+
+def get_team_match_stats(match_id: int, team_name: Optional[str] = None) -> Dict[str, Any]:
+    """
+    Obtiene las estadísticas colectivas completas (posesión, tiros, pases, faltas, duelos) de un partido.
+    
+    Args:
+        match_id: Identificador del partido.
+        team_name: Filtro opcional por club.
+    """
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        where_clauses = ["s.match_id = ?"]
+        params: List[Any] = [int(match_id)]
+
+        if team_name:
+            c_team = resolve_team_name(team_name) or team_name
+            where_clauses.append("t.team_name ILIKE ?")
+            params.append(f"%{c_team}%")
+
+        query = f"""
+            SELECT s.match_id, t.team_name, s.possession_pct, s.passes, s.pass_accuracy_pct,
+                   s.shots, s.shots_on_target, s.shots_inside_box, s.expected_goals,
+                   s.big_chances, s.corners, s.fouls, s.yellow_cards, s.red_cards,
+                   s.tackles, s.saves
+            FROM silver_team_match_stats s
+            JOIN teams t ON s.team_id = t.team_id
+            WHERE {" AND ".join(where_clauses)}
+        """
+        raw = con.execute(query, params).fetchdf().to_dict(orient="records")
+        con.close()
+
+        if not raw:
+            return {
+                "status": "not_found",
+                "message": f"No se encontraron estadísticas de equipo para el partido {match_id}."
+            }
+
+        return {
+            "status": "success",
+            "match_id": int(match_id),
+            "team_stats": _clean_records(raw)
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando estadísticas de equipo: {str(e)}"}
+
+
+def get_team_comparison(home_team: str, away_team: str) -> Dict[str, Any]:
+    """
+    Realiza una comparación analítica integral entre dos clubes de Premier League:
+    perfil taxonómico de clústeres, forma reciente, métricas ofensivas/defensivas e historial directo (H2H).
+    
+    Args:
+        home_team: Nombre del primer equipo.
+        away_team: Nombre del segundo equipo.
+    """
+    c_home = resolve_team_name(home_team)
+    c_away = resolve_team_name(away_team)
+
+    if not c_home or not c_away:
+        return {
+            "status": "error",
+            "message": f"No se reconocen los nombres de los clubes. Local detectado: '{c_home}', Visita: '{c_away}'."
+        }
+
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+
+        # 1. Perfil taxonómico y clasificación más reciente
+        home_prof = con.execute("SELECT season, puntos, victorias, empates, derrotas, goles_favor, goles_contra, diferencia_goles, cluster, cluster_name FROM teams_clustered WHERE team_name = ? ORDER BY season DESC LIMIT 1", [c_home]).fetchdf().to_dict(orient="records")
+        away_prof = con.execute("SELECT season, puntos, victorias, empates, derrotas, goles_favor, goles_contra, diferencia_goles, cluster, cluster_name FROM teams_clustered WHERE team_name = ? ORDER BY season DESC LIMIT 1", [c_away]).fetchdf().to_dict(orient="records")
+
+        # 2. Historial directo (H2H) en el Lakehouse
+        h2h_query = """
+            SELECT count(*) as total_encuentros,
+                   sum(case when home_team_name = ? and home_score > away_score then 1
+                            when away_team_name = ? and away_score > home_score then 1 else 0 end) as victorias_local,
+                   sum(case when home_team_name = ? and home_score > away_score then 1
+                            when away_team_name = ? and away_score > home_score then 1 else 0 end) as victorias_visita,
+                   sum(case when home_score = away_score then 1 else 0 end) as empates
+            FROM matches
+            WHERE (home_team_name = ? AND away_team_name = ?)
+               OR (home_team_name = ? AND away_team_name = ?)
+        """
+        h2h_raw = con.execute(h2h_query, [c_home, c_home, c_away, c_away, c_home, c_away, c_away, c_home]).fetchdf().to_dict(orient="records")
+
+        # 3. Forma reciente (últimos 5 partidos) desde matches_features
+        f_home = con.execute("SELECT home_pts_ult5, home_gf_ult5, home_ga_ult5, home_gd_ult5, home_cum_ppg, home_rest_days FROM matches_features WHERE home_team_name = ? ORDER BY match_date DESC LIMIT 1", [c_home]).fetchdf().to_dict(orient="records")
+        f_away = con.execute("SELECT away_pts_ult5, away_gf_ult5, away_ga_ult5, away_gd_ult5, away_cum_ppg, away_rest_days FROM matches_features WHERE away_team_name = ? ORDER BY match_date DESC LIMIT 1", [c_away]).fetchdf().to_dict(orient="records")
+        con.close()
+
+        return {
+            "status": "success",
+            "teams": {"home": c_home, "away": c_away},
+            "perfil_local": _clean_records(home_prof)[0] if home_prof else None,
+            "perfil_visita": _clean_records(away_prof)[0] if away_prof else None,
+            "forma_reciente": {
+                "local": _clean_records(f_home)[0] if f_home else None,
+                "visita": _clean_records(f_away)[0] if f_away else None
+            },
+            "historial_directo": _clean_records(h2h_raw)[0] if h2h_raw else None
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error en comparación de equipos: {str(e)}"}
+
+
+def get_top_performers(metric: str = "goals", limit: int = 5) -> Dict[str, Any]:
+    """
+    Obtiene el ranking de jugadores más destacados según una métrica avanzada en los partidos analizados (GOLD).
+    
+    Args:
+        metric: Métrica a ordenar ('goals', 'assists', 'shots', 'shots_on_target', 'xg', 'xa', 'passes', 'rating').
+        limit: Cantidad de jugadores a devolver (entre 1 y 20, default 5).
+    """
+    metric_col_map = {
+        "goals": "total_goals",
+        "assists": "total_assists",
+        "shots": "total_shots",
+        "shots_on_target": "total_shots_on_target",
+        "xg": "total_xg",
+        "xa": "total_xa",
+        "passes": "total_passes",
+        "rating": "avg_rating"
+    }
+
+    norm_metric = metric.strip().lower()
+    if norm_metric not in metric_col_map:
+        return {
+            "status": "error",
+            "message": f"Métrica '{metric}' no válida. Opciones permitidas: {list(metric_col_map.keys())}"
+        }
+
+    clamped_limit = max(1, min(int(limit), 20))
+    target_col = metric_col_map[norm_metric]
+
+    try:
+        con = duckdb.connect(str(config.lakehouse_db_path), read_only=True)
+        query = f"""
+            SELECT player_name, team_name, {target_col} as valor_metrica,
+                   matches_analyzed, total_minutes, total_goals, total_assists, total_xg, avg_rating
+            FROM gold_player_performance_summary
+            WHERE {target_col} IS NOT NULL
+            ORDER BY {target_col} DESC
+            LIMIT {clamped_limit}
+        """
+        raw = con.execute(query).fetchdf().to_dict(orient="records")
+        con.close()
+
+        return {
+            "status": "success",
+            "metric": norm_metric,
+            "metric_column": target_col,
+            "limit": clamped_limit,
+            "rankings": _clean_records(raw),
+            "coverage_notice": "Aviso de Cobertura: Ranking calculado exclusivamente sobre la muestra auditada de partidos analizados (Fase 2.1). No refleja totales de liga acumulados."
+        }
+    except Exception as e:
+        return {"status": "error", "message": f"Error consultando top performers: {str(e)}"}
+
+
+__all__ = [
+    "query_duckdb",
+    "predict_match",
+    "get_team_profile",
+    "get_standings",
+    "generate_chart",
+    "resolve_team_name",
+    "get_player_profile",
+    "get_player_advanced_stats",
+    "get_player_roster_history",
+    "get_match_summary",
+    "get_match_deep_analytics",
+    "get_match_shot_map",
+    "get_match_momentum",
+    "get_match_events",
+    "get_match_lineups",
+    "get_team_match_stats",
+    "get_team_comparison",
+    "get_top_performers",
+]

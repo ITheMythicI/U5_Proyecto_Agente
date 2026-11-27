@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-11-26T22:28:07.528685",
+  "updated_at": "2026-11-26T22:28:22.465243",
+  "tasks": {
+    "match_best_players_s2025_m1932": {
+      "task_id": "match_best_players_s2025_m1932",
+      "endpoint": "match_best_players",
+      "params": {
+        "match_ids[]": 1932,
+        "per_page": 100
+      },
+      "params_signature": "70409e7f",
+      "status": "completed",
+      "next_cursor": null,
+      "pages_downloaded": 1,
+      "total_records": 14,
+      "page_files": [
+        "/home/erickgpc/Tec AgoDic 2026/Analisis de Datos y Machine Learning/U5_Proyecto/data/raw/extended/match_best_players/match_best_players_s2025_m1932_page_1.json"
+      ],
+      "created_at": "2026-11-26T22:28:07.528701",
+      "updated_at": "2026-11-26T22:28:22.463194",
+      "error_message": null
+    }
+  }
+}

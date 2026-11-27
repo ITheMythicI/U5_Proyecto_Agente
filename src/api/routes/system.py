@@ -2,11 +2,12 @@
 Rutas de diagnóstico, salud del sistema y estado operativo.
 """
 
+import inspect
 from datetime import datetime
 from fastapi import APIRouter, Request, HTTPException
 import duckdb
 
-from ..schemas import HealthResponse, StatusResponse
+from ..schemas import HealthResponse, StatusResponse, ToolsListResponse, ToolItem
 from ...agent.config import config
 
 router = APIRouter(tags=["Sistema"])
@@ -70,4 +71,58 @@ def get_system_status(request: Request):
         rag_status=rag_info,
         duckdb_tables=tables,
         cached_models=cached_models
+    )
+
+
+@router.get("/api/v1/tools", response_model=ToolsListResponse, summary="Catálogo de herramientas especializadas")
+def get_available_tools(request: Request):
+    """
+    Retorna el catálogo completo de herramientas analíticas registradas en el agente,
+    incluyendo su descripción, categoría operativa y parámetros requeridos/opcionales.
+    """
+    agent = getattr(request.app.state, "agent", None)
+    if not agent:
+        from ...agent.agent import SportsAnalystAgent
+        agent = SportsAnalystAgent()
+
+    tools_list = agent._get_tools_list()
+    catalog: list[ToolItem] = []
+
+    for t in tools_list:
+        sig = inspect.signature(t)
+        params = []
+        for pname, param in sig.parameters.items():
+            if pname in ("self", "cls"):
+                continue
+            params.append({
+                "name": pname,
+                "type": str(param.annotation).replace("typing.", ""),
+                "required": param.default == inspect.Parameter.empty,
+                "default": None if param.default == inspect.Parameter.empty else str(param.default)
+            })
+
+        doc = (inspect.getdoc(t) or "").strip().split("\n")[0]
+        
+        # Categorización
+        name = t.__name__
+        if name in ("predict_match", "get_team_profile", "get_team_comparison"):
+            category = "Modelado Predictivo y Taxonomía"
+        elif "player" in name or "top_" in name:
+            category = "Analítica Individual de Jugadores"
+        elif "match" in name:
+            category = "Analítica Profunda de Partido"
+        else:
+            category = "Infraestructura y Datos"
+
+        catalog.append(ToolItem(
+            name=name,
+            description=doc,
+            category=category,
+            parameters=params
+        ))
+
+    return ToolsListResponse(
+        status="success",
+        total_tools=len(catalog),
+        tools=catalog
     )
