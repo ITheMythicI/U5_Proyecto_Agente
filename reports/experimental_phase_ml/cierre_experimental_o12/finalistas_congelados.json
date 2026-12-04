@@ -1,0 +1,510 @@
+{
+  "1x2": {
+    "mode": "1x2",
+    "stage": "O11",
+    "identifier": "1x2_o9_players",
+    "algorithm": "LogisticRegression",
+    "class_weight": "balanced",
+    "seed": 42,
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_players_minutes_played_r5",
+      "home_players_goals_r5",
+      "home_players_assists_r5",
+      "home_players_shots_total_r5",
+      "home_players_shots_on_target_r5",
+      "home_top_scorer_share_r5",
+      "home_top_creator_share_r5",
+      "home_habitual_players_r5",
+      "away_players_minutes_played_r5",
+      "away_players_goals_r5",
+      "away_players_assists_r5",
+      "away_players_shots_total_r5",
+      "away_players_shots_on_target_r5",
+      "away_top_scorer_share_r5",
+      "away_top_creator_share_r5",
+      "away_habitual_players_r5"
+    ],
+    "feature_count": 30,
+    "selection": "The same configuration won all three historical inner selections; freeze it as a fixed configuration. No 2025 tuning.",
+    "fixed_hyperparameters": {
+      "C": 0.1,
+      "penalty": "l1",
+      "scaler": "standard",
+      "interaction": false,
+      "max_iter": 5000
+    },
+    "preprocessing": {
+      "imputer": "SimpleImputer(strategy=median), fit on training only",
+      "scaler": "standard",
+      "selector": "none",
+      "interaction": false,
+      "solver": "saga",
+      "max_iter": 5000,
+      "random_state": 42
+    },
+    "prediction_rule": "argmax probabilities",
+    "outer_fold_parameters_observed": {
+      "2021": {
+        "C": 0.1,
+        "penalty": "l1",
+        "scaler": "standard",
+        "interaction": false,
+        "max_iter": 5000
+      },
+      "2022": {
+        "C": 0.1,
+        "penalty": "l1",
+        "scaler": "standard",
+        "interaction": false,
+        "max_iter": 5000
+      },
+      "2023": {
+        "C": 0.1,
+        "penalty": "l1",
+        "scaler": "standard",
+        "interaction": false,
+        "max_iter": 5000
+      }
+    },
+    "outer_fold_classes": {
+      "2021": [
+        "Empate",
+        "Local",
+        "Visita"
+      ],
+      "2022": [
+        "Empate",
+        "Local",
+        "Visita"
+      ],
+      "2023": [
+        "Empate",
+        "Local",
+        "Visita"
+      ]
+    },
+    "outer_fold_convergence": {
+      "2021": true,
+      "2022": true,
+      "2023": true
+    },
+    "historical_accuracy": 0.5149122807017544,
+    "historical_f1_macro": 0.47492735532629854,
+    "prediction_sha256": "41d6c2e0d251fbfc330371486c90d9f30d544b5f9983128d2c9c189d9df0553f",
+    "source_sha256": {
+      "docker\\deterministic\\o7_runner.py": "11c7367c56d93020ef1d93848874880fd6c0efec35e9c31b133ac606722d1f27",
+      "docker\\deterministic\\o9_runner.py": "4b241342e292dd4b1fd7a9795e51f1a3cf0ee298efa947743e5c4793753ce8b9",
+      "docker\\deterministic\\o11_runner.py": "aaa891490d4ad9a34082221f029aa60bae39b974375443f31d730c7b3f2e8125",
+      "src\\o7_prepare.py": "88098acccee8be09d15f447903b561f0beec184bbeb5a3b672dd4ce43d262f1c",
+      "src\\o9_prepare.py": "5a95f9906482d2f8efbdbb8915a97f7d7dd4b942395e79828a5f9b35b5580119",
+      "src\\o11_prepare.py": "90770050459b9c8081edaacf14a5e0b9b97861c2c64744242a85f2955ce5711e",
+      "data\\experimental\\o11_lr_context\\features_o11.parquet": "efe9133925c2ce643c60e4c88601b3481f110c474220cb552a4a090f8745cfef",
+      "data\\experimental\\o11_lr_context\\manifest.json": "ac5808e11bc9477488faa7a8d32afdd751af7f010d71cd3a977571140fc4d85c",
+      "docker\\deterministic\\requirements.txt": "f69055ac9ea488dd53c886d6efeac57f84ec8e8ab335384887d8b6565caba11c"
+    },
+    "training_protocol_2025": "Use fixed hyperparameters above. Fit on 2019–2024 only after confirming a causal 2024 feature snapshot. Evaluate 2025 exactly once after explicit authorization. No 2024–2026 labels used for selection.",
+    "feature_history_policy_2025": "Frozen historical inputs through 2024 for every 2025 match; no in-season result updates. Validate coverage before evaluation.",
+    "dependencies_pinned_for_docker": {
+      "sklearn": "1.5.2",
+      "pandas": "2.2.3",
+      "numpy": "1.26.4",
+      "pyarrow": "17.0.0"
+    },
+    "dependency_version_observed_here": {
+      "sklearn": "1.9.1",
+      "pandas": "3.1.1",
+      "numpy": "2.5.5"
+    },
+    "dependency_version_caveat": "Host versions are audit environment; Docker image identity/runtime versions must be recorded before final independent evaluation."
+  },
+  "double_chance": {
+    "mode": "double_chance",
+    "stage": "O11",
+    "identifier": "1x2_o9_players",
+    "algorithm": "LogisticRegression",
+    "class_weight": "balanced",
+    "seed": 42,
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_players_minutes_played_r5",
+      "home_players_goals_r5",
+      "home_players_assists_r5",
+      "home_players_shots_total_r5",
+      "home_players_shots_on_target_r5",
+      "home_top_scorer_share_r5",
+      "home_top_creator_share_r5",
+      "home_habitual_players_r5",
+      "away_players_minutes_played_r5",
+      "away_players_goals_r5",
+      "away_players_assists_r5",
+      "away_players_shots_total_r5",
+      "away_players_shots_on_target_r5",
+      "away_top_scorer_share_r5",
+      "away_top_creator_share_r5",
+      "away_habitual_players_r5"
+    ],
+    "feature_count": 30,
+    "selection": "The same configuration won all three historical inner selections; freeze it as a fixed configuration. No 2025 tuning.",
+    "fixed_hyperparameters": {
+      "C": 0.1,
+      "penalty": "l1",
+      "scaler": "standard",
+      "interaction": false,
+      "max_iter": 5000
+    },
+    "preprocessing": {
+      "imputer": "SimpleImputer(strategy=median), fit on training only",
+      "scaler": "standard",
+      "selector": "none",
+      "interaction": false,
+      "solver": "saga",
+      "max_iter": 5000,
+      "random_state": 42
+    },
+    "prediction_rule": "argmax of 1X, X2, 12 summed 1X2 probabilities; fixed tie order 1X, X2, 12",
+    "outer_fold_parameters_observed": {
+      "2021": {
+        "C": 0.1,
+        "penalty": "l1",
+        "scaler": "standard",
+        "interaction": false,
+        "max_iter": 5000
+      },
+      "2022": {
+        "C": 0.1,
+        "penalty": "l1",
+        "scaler": "standard",
+        "interaction": false,
+        "max_iter": 5000
+      },
+      "2023": {
+        "C": 0.1,
+        "penalty": "l1",
+        "scaler": "standard",
+        "interaction": false,
+        "max_iter": 5000
+      }
+    },
+    "outer_fold_classes": {
+      "2021": [
+        "Empate",
+        "Local",
+        "Visita"
+      ],
+      "2022": [
+        "Empate",
+        "Local",
+        "Visita"
+      ],
+      "2023": [
+        "Empate",
+        "Local",
+        "Visita"
+      ]
+    },
+    "outer_fold_convergence": {
+      "2021": true,
+      "2022": true,
+      "2023": true
+    },
+    "historical_accuracy": 0.7894736842105263,
+    "historical_f1_macro": null,
+    "prediction_sha256": "41d6c2e0d251fbfc330371486c90d9f30d544b5f9983128d2c9c189d9df0553f",
+    "source_sha256": {
+      "docker\\deterministic\\o7_runner.py": "11c7367c56d93020ef1d93848874880fd6c0efec35e9c31b133ac606722d1f27",
+      "docker\\deterministic\\o9_runner.py": "4b241342e292dd4b1fd7a9795e51f1a3cf0ee298efa947743e5c4793753ce8b9",
+      "docker\\deterministic\\o11_runner.py": "aaa891490d4ad9a34082221f029aa60bae39b974375443f31d730c7b3f2e8125",
+      "src\\o7_prepare.py": "88098acccee8be09d15f447903b561f0beec184bbeb5a3b672dd4ce43d262f1c",
+      "src\\o9_prepare.py": "5a95f9906482d2f8efbdbb8915a97f7d7dd4b942395e79828a5f9b35b5580119",
+      "src\\o11_prepare.py": "90770050459b9c8081edaacf14a5e0b9b97861c2c64744242a85f2955ce5711e",
+      "data\\experimental\\o11_lr_context\\features_o11.parquet": "efe9133925c2ce643c60e4c88601b3481f110c474220cb552a4a090f8745cfef",
+      "data\\experimental\\o11_lr_context\\manifest.json": "ac5808e11bc9477488faa7a8d32afdd751af7f010d71cd3a977571140fc4d85c",
+      "docker\\deterministic\\requirements.txt": "f69055ac9ea488dd53c886d6efeac57f84ec8e8ab335384887d8b6565caba11c"
+    },
+    "training_protocol_2025": "Use fixed hyperparameters above. Fit on 2019–2024 only after confirming a causal 2024 feature snapshot. Evaluate 2025 exactly once after explicit authorization. No 2024–2026 labels used for selection.",
+    "feature_history_policy_2025": "Frozen historical inputs through 2024 for every 2025 match; no in-season result updates. Validate coverage before evaluation.",
+    "dependencies_pinned_for_docker": {
+      "sklearn": "1.5.2",
+      "pandas": "2.2.3",
+      "numpy": "1.26.4",
+      "pyarrow": "17.0.0"
+    },
+    "dependency_version_observed_here": {
+      "sklearn": "1.9.1",
+      "pandas": "3.1.1",
+      "numpy": "2.5.5"
+    },
+    "dependency_version_caveat": "Host versions are audit environment; Docker image identity/runtime versions must be recorded before final independent evaluation."
+  },
+  "over_under": {
+    "mode": "over_under",
+    "stage": "O8",
+    "identifier": "over_under_o8_compact",
+    "algorithm": "LogisticRegression",
+    "class_weight": "balanced",
+    "seed": 42,
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_gf_r5",
+      "away_gf_r5",
+      "home_ga_r5",
+      "away_ga_r5",
+      "home_points_r5",
+      "away_points_r5",
+      "home_opp_elo_r5",
+      "away_opp_elo_r5",
+      "home_gf_ema",
+      "away_gf_ema"
+    ],
+    "feature_count": 24,
+    "selection": "The same configuration won all three historical inner selections; freeze it as a fixed configuration. No 2025 tuning.",
+    "fixed_hyperparameters": {
+      "C": 0.003,
+      "penalty": "l2",
+      "scaler": "robust",
+      "interaction": false
+    },
+    "preprocessing": {
+      "imputer": "SimpleImputer(strategy=median), fit on training only",
+      "scaler": "robust",
+      "selector": "none",
+      "interaction": false,
+      "solver": "saga",
+      "max_iter": 1600,
+      "random_state": 42
+    },
+    "prediction_rule": "argmax probabilities",
+    "outer_fold_parameters_observed": {
+      "2021": {
+        "C": 0.003,
+        "penalty": "l2",
+        "scaler": "robust",
+        "interaction": false
+      },
+      "2022": {
+        "C": 0.003,
+        "penalty": "l2",
+        "scaler": "robust",
+        "interaction": false
+      },
+      "2023": {
+        "C": 0.003,
+        "penalty": "l2",
+        "scaler": "robust",
+        "interaction": false
+      }
+    },
+    "outer_fold_classes": {
+      "2021": [
+        "Over",
+        "Under"
+      ],
+      "2022": [
+        "Over",
+        "Under"
+      ],
+      "2023": [
+        "Over",
+        "Under"
+      ]
+    },
+    "outer_fold_convergence": {
+      "2021": "not_recorded",
+      "2022": "not_recorded",
+      "2023": "not_recorded"
+    },
+    "historical_accuracy": 0.5526315789473685,
+    "historical_f1_macro": 0.5414522728635021,
+    "prediction_sha256": "6412a206d47ad3f976c5e98061abed9c1e3e5c1885f93aeeb85ffd567c28f4ac",
+    "source_sha256": {
+      "docker\\deterministic\\o7_runner.py": "11c7367c56d93020ef1d93848874880fd6c0efec35e9c31b133ac606722d1f27",
+      "docker\\deterministic\\o8_runner.py": "54eb721edabb75c6aa2070f73b6fa5ee8ef6253ae1dd84f1e9cb5e0e856891a2",
+      "src\\o7_prepare.py": "88098acccee8be09d15f447903b561f0beec184bbeb5a3b672dd4ce43d262f1c",
+      "src\\o8_prepare.py": "768a47d4993c0dd7f14c39e8d57bc001e33d7f75318489e8d4dffedeb7c9dcf7",
+      "data\\experimental\\o8_lr_advanced\\features_o8_v2.parquet": "606ffa7028c1ac39294e1c10c1631545694d6fb8dce60e45acc1b35d89469aec",
+      "data\\experimental\\o8_lr_advanced\\manifest_v2.json": "c04f0576477d75ee256af31b9d8f444da98a7326929fd7f7c2d48fe449c98474",
+      "docker\\deterministic\\requirements.txt": "f69055ac9ea488dd53c886d6efeac57f84ec8e8ab335384887d8b6565caba11c"
+    },
+    "training_protocol_2025": "Use fixed hyperparameters above. Fit on 2019–2024 only after confirming a causal 2024 feature snapshot. Evaluate 2025 exactly once after explicit authorization. No 2024–2026 labels used for selection.",
+    "feature_history_policy_2025": "Frozen historical inputs through 2024 for every 2025 match; no in-season result updates. Validate coverage before evaluation.",
+    "dependencies_pinned_for_docker": {
+      "sklearn": "1.5.2",
+      "pandas": "2.2.3",
+      "numpy": "1.26.4",
+      "pyarrow": "17.0.0"
+    },
+    "dependency_version_observed_here": {
+      "sklearn": "1.9.1",
+      "pandas": "3.1.1",
+      "numpy": "2.5.5"
+    },
+    "dependency_version_caveat": "Host versions are audit environment; Docker image identity/runtime versions must be recorded before final independent evaluation."
+  },
+  "btts": {
+    "mode": "btts",
+    "stage": "O8",
+    "identifier": "btts_o8_full",
+    "algorithm": "LogisticRegression",
+    "class_weight": "balanced",
+    "seed": 42,
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_gf_r5",
+      "away_gf_r5",
+      "home_ga_r5",
+      "away_ga_r5",
+      "home_points_r5",
+      "away_points_r5",
+      "home_opp_elo_r5",
+      "away_opp_elo_r5",
+      "home_gf_ema",
+      "away_gf_ema",
+      "absolute_elo_gap",
+      "absolute_form_gap",
+      "attack_defence_gap",
+      "draw_similarity",
+      "home_shot_accuracy_pre",
+      "away_shot_accuracy_pre",
+      "home_goal_efficiency_pre",
+      "away_goal_efficiency_pre",
+      "home_gf_trend_3_10",
+      "away_gf_trend_3_10"
+    ],
+    "feature_count": 34,
+    "selection": "The same configuration won all three historical inner selections; freeze it as a fixed configuration. No 2025 tuning.",
+    "fixed_hyperparameters": {
+      "C": 0.003,
+      "penalty": "l2",
+      "scaler": "standard",
+      "interaction": false
+    },
+    "preprocessing": {
+      "imputer": "SimpleImputer(strategy=median), fit on training only",
+      "scaler": "standard",
+      "selector": "none",
+      "interaction": false,
+      "solver": "saga",
+      "max_iter": 1600,
+      "random_state": 42
+    },
+    "prediction_rule": "argmax probabilities",
+    "outer_fold_parameters_observed": {
+      "2021": {
+        "C": 0.003,
+        "penalty": "l2",
+        "scaler": "standard",
+        "interaction": false
+      },
+      "2022": {
+        "C": 0.003,
+        "penalty": "l2",
+        "scaler": "standard",
+        "interaction": false
+      },
+      "2023": {
+        "C": 0.003,
+        "penalty": "l2",
+        "scaler": "standard",
+        "interaction": false
+      }
+    },
+    "outer_fold_classes": {
+      "2021": [
+        "No",
+        "Si"
+      ],
+      "2022": [
+        "No",
+        "Si"
+      ],
+      "2023": [
+        "No",
+        "Si"
+      ]
+    },
+    "outer_fold_convergence": {
+      "2021": "not_recorded",
+      "2022": "not_recorded",
+      "2023": "not_recorded"
+    },
+    "historical_accuracy": 0.5289473684210526,
+    "historical_f1_macro": 0.5263139568623658,
+    "prediction_sha256": "cd62a8f53abf1064859b8f50c4c936b4eb1bb0fc4a066396d8b12bb7bfa30f4d",
+    "source_sha256": {
+      "docker\\deterministic\\o7_runner.py": "11c7367c56d93020ef1d93848874880fd6c0efec35e9c31b133ac606722d1f27",
+      "docker\\deterministic\\o8_runner.py": "54eb721edabb75c6aa2070f73b6fa5ee8ef6253ae1dd84f1e9cb5e0e856891a2",
+      "src\\o7_prepare.py": "88098acccee8be09d15f447903b561f0beec184bbeb5a3b672dd4ce43d262f1c",
+      "src\\o8_prepare.py": "768a47d4993c0dd7f14c39e8d57bc001e33d7f75318489e8d4dffedeb7c9dcf7",
+      "data\\experimental\\o8_lr_advanced\\features_o8_v2.parquet": "606ffa7028c1ac39294e1c10c1631545694d6fb8dce60e45acc1b35d89469aec",
+      "data\\experimental\\o8_lr_advanced\\manifest_v2.json": "c04f0576477d75ee256af31b9d8f444da98a7326929fd7f7c2d48fe449c98474",
+      "docker\\deterministic\\requirements.txt": "f69055ac9ea488dd53c886d6efeac57f84ec8e8ab335384887d8b6565caba11c"
+    },
+    "training_protocol_2025": "Use fixed hyperparameters above. Fit on 2019–2024 only after confirming a causal 2024 feature snapshot. Evaluate 2025 exactly once after explicit authorization. No 2024–2026 labels used for selection.",
+    "feature_history_policy_2025": "Frozen historical inputs through 2024 for every 2025 match; no in-season result updates. Validate coverage before evaluation.",
+    "dependencies_pinned_for_docker": {
+      "sklearn": "1.5.2",
+      "pandas": "2.2.3",
+      "numpy": "1.26.4",
+      "pyarrow": "17.0.0"
+    },
+    "dependency_version_observed_here": {
+      "sklearn": "1.9.1",
+      "pandas": "3.1.1",
+      "numpy": "2.5.5"
+    },
+    "dependency_version_caveat": "Host versions are audit environment; Docker image identity/runtime versions must be recorded before final independent evaluation."
+  }
+}

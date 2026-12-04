@@ -1,0 +1,833 @@
+[
+  {
+    "id": "1x2_original",
+    "mode": "1x2",
+    "variant": "original",
+    "features": [
+      "home_pts_ult5",
+      "home_gf_ult5",
+      "home_ga_ult5",
+      "home_gd_ult5",
+      "away_pts_ult5",
+      "away_gf_ult5",
+      "away_ga_ult5",
+      "away_gd_ult5",
+      "diff_pts_ult5",
+      "diff_gd_ult5",
+      "home_cum_ppg",
+      "away_cum_ppg",
+      "diff_cum_ppg",
+      "home_home_ppg_ult5",
+      "away_away_ppg_ult5",
+      "diff_venue_ppg_ult5",
+      "home_home_gd_ult5",
+      "away_away_gd_ult5",
+      "diff_venue_gd_ult5",
+      "h2h_home_games_tracked",
+      "h2h_home_ppg_ult5",
+      "h2h_home_gd_ult5",
+      "home_elo_pre",
+      "away_elo_pre",
+      "elo_diff_pre",
+      "home_rest_days",
+      "away_rest_days",
+      "diff_rest_days",
+      "home_shots_r5",
+      "away_shots_r5",
+      "diff_shots_r5",
+      "home_shots_on_target_r5",
+      "away_shots_on_target_r5",
+      "diff_shots_on_target_r5",
+      "home_possession_r5",
+      "away_possession_r5",
+      "diff_possession_r5",
+      "home_yellow_cards_r5",
+      "away_yellow_cards_r5",
+      "diff_yellow_cards_r5",
+      "home_red_cards_r5",
+      "away_red_cards_r5",
+      "diff_red_cards_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5026315789473684,
+        "f1_macro": 0.4439507860560492,
+        "balanced_accuracy": 0.46014269532246416,
+        "confusion_matrix": [
+          [
+            13,
+            29,
+            46
+          ],
+          [
+            15,
+            91,
+            57
+          ],
+          [
+            17,
+            25,
+            87
+          ]
+        ],
+        "recall": {
+          "Empate": 0.14772727272727273,
+          "Local": 0.558282208588957,
+          "Visita": 0.6744186046511628
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ]
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.4342105263157895,
+        "f1_macro": 0.40725943334638987,
+        "balanced_accuracy": 0.40627488243645765,
+        "confusion_matrix": [
+          [
+            26,
+            29,
+            32
+          ],
+          [
+            54,
+            95,
+            35
+          ],
+          [
+            40,
+            25,
+            44
+          ]
+        ],
+        "recall": {
+          "Empate": 0.2988505747126437,
+          "Local": 0.5163043478260869,
+          "Visita": 0.4036697247706422
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ]
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5210526315789473,
+        "f1_macro": 0.4774822735238726,
+        "balanced_accuracy": 0.4791327913279133,
+        "confusion_matrix": [
+          [
+            20,
+            35,
+            27
+          ],
+          [
+            39,
+            105,
+            31
+          ],
+          [
+            22,
+            28,
+            73
+          ]
+        ],
+        "recall": {
+          "Empate": 0.24390243902439024,
+          "Local": 0.6,
+          "Visita": 0.5934959349593496
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ]
+      }
+    ],
+    "accuracy": 0.4859649122807017,
+    "f1_macro": 0.4428974976421039
+  },
+  {
+    "id": "1x2_new",
+    "mode": "1x2",
+    "variant": "new",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5131578947368421,
+        "f1_macro": 0.4756142192213253,
+        "balanced_accuracy": 0.47754078090074664,
+        "confusion_matrix": [
+          [
+            22,
+            38,
+            28
+          ],
+          [
+            32,
+            98,
+            33
+          ],
+          [
+            24,
+            30,
+            75
+          ]
+        ],
+        "recall": {
+          "Empate": 0.25,
+          "Local": 0.6012269938650306,
+          "Visita": 0.5813953488372093
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ]
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.49736842105263157,
+        "f1_macro": 0.4570221767125369,
+        "balanced_accuracy": 0.46707724119591587,
+        "confusion_matrix": [
+          [
+            21,
+            30,
+            36
+          ],
+          [
+            35,
+            102,
+            47
+          ],
+          [
+            20,
+            23,
+            66
+          ]
+        ],
+        "recall": {
+          "Empate": 0.2413793103448276,
+          "Local": 0.5543478260869565,
+          "Visita": 0.6055045871559633
+        },
+        "parameters": {
+          "C": 0.3,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ]
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5342105263157895,
+        "f1_macro": 0.4643297943417421,
+        "balanced_accuracy": 0.47459543166860235,
+        "confusion_matrix": [
+          [
+            12,
+            33,
+            37
+          ],
+          [
+            27,
+            114,
+            34
+          ],
+          [
+            19,
+            27,
+            77
+          ]
+        ],
+        "recall": {
+          "Empate": 0.14634146341463414,
+          "Local": 0.6514285714285715,
+          "Visita": 0.6260162601626016
+        },
+        "parameters": {
+          "C": 0.3,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ]
+      }
+    ],
+    "accuracy": 0.5149122807017544,
+    "f1_macro": 0.4656553967585348
+  },
+  {
+    "id": "over_under_original",
+    "mode": "over_under",
+    "variant": "original",
+    "features": [
+      "home_pts_ult5",
+      "home_gf_ult5",
+      "home_ga_ult5",
+      "home_gd_ult5",
+      "away_pts_ult5",
+      "away_gf_ult5",
+      "away_ga_ult5",
+      "away_gd_ult5",
+      "diff_pts_ult5",
+      "diff_gd_ult5",
+      "home_cum_ppg",
+      "away_cum_ppg",
+      "diff_cum_ppg",
+      "home_home_ppg_ult5",
+      "away_away_ppg_ult5",
+      "diff_venue_ppg_ult5",
+      "home_home_gd_ult5",
+      "away_away_gd_ult5",
+      "diff_venue_gd_ult5",
+      "h2h_home_games_tracked",
+      "h2h_home_ppg_ult5",
+      "h2h_home_gd_ult5",
+      "home_elo_pre",
+      "away_elo_pre",
+      "elo_diff_pre",
+      "home_rest_days",
+      "away_rest_days",
+      "diff_rest_days",
+      "home_shots_r5",
+      "away_shots_r5",
+      "diff_shots_r5",
+      "home_shots_on_target_r5",
+      "away_shots_on_target_r5",
+      "diff_shots_on_target_r5",
+      "home_possession_r5",
+      "away_possession_r5",
+      "diff_possession_r5",
+      "home_yellow_cards_r5",
+      "away_yellow_cards_r5",
+      "diff_yellow_cards_r5",
+      "home_red_cards_r5",
+      "away_red_cards_r5",
+      "diff_red_cards_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5473684210526316,
+        "f1_macro": 0.544897504456328,
+        "balanced_accuracy": 0.5449477351916376,
+        "confusion_matrix": [
+          [
+            118,
+            87
+          ],
+          [
+            85,
+            90
+          ]
+        ],
+        "recall": {
+          "Over": 0.5756097560975609,
+          "Under": 0.5142857142857142
+        },
+        "parameters": {
+          "C": 0.3,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ]
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.5184210526315789,
+        "f1_macro": 0.5166503325896116,
+        "balanced_accuracy": 0.5230555555555556,
+        "confusion_matrix": [
+          [
+            87,
+            113
+          ],
+          [
+            70,
+            110
+          ]
+        ],
+        "recall": {
+          "Over": 0.435,
+          "Under": 0.6111111111111112
+        },
+        "parameters": {
+          "C": 0.3,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ]
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.49473684210526314,
+        "f1_macro": 0.4725122183984499,
+        "balanced_accuracy": 0.4755490838490475,
+        "confusion_matrix": [
+          [
+            133,
+            113
+          ],
+          [
+            79,
+            55
+          ]
+        ],
+        "recall": {
+          "Over": 0.540650406504065,
+          "Under": 0.41044776119402987
+        },
+        "parameters": {
+          "C": 0.3,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ]
+      }
+    ],
+    "accuracy": 0.5201754385964913,
+    "f1_macro": 0.5113533518147966
+  },
+  {
+    "id": "over_under_new",
+    "mode": "over_under",
+    "variant": "new",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5105263157894737,
+        "f1_macro": 0.5096570096570097,
+        "balanced_accuracy": 0.510383275261324,
+        "confusion_matrix": [
+          [
+            105,
+            100
+          ],
+          [
+            86,
+            89
+          ]
+        ],
+        "recall": {
+          "Over": 0.5121951219512195,
+          "Under": 0.5085714285714286
+        },
+        "parameters": {
+          "C": 3.0,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ]
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.531578947368421,
+        "f1_macro": 0.5300036132188222,
+        "balanced_accuracy": 0.53,
+        "confusion_matrix": [
+          [
+            112,
+            88
+          ],
+          [
+            90,
+            90
+          ]
+        ],
+        "recall": {
+          "Over": 0.56,
+          "Under": 0.5
+        },
+        "parameters": {
+          "C": 3.0,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ]
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.55,
+        "f1_macro": 0.504631217838765,
+        "balanced_accuracy": 0.5046414270112851,
+        "confusion_matrix": [
+          [
+            162,
+            84
+          ],
+          [
+            87,
+            47
+          ]
+        ],
+        "recall": {
+          "Over": 0.6585365853658537,
+          "Under": 0.35074626865671643
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ]
+      }
+    ],
+    "accuracy": 0.530701754385965,
+    "f1_macro": 0.5147639469048656
+  },
+  {
+    "id": "btts_original",
+    "mode": "btts",
+    "variant": "original",
+    "features": [
+      "home_pts_ult5",
+      "home_gf_ult5",
+      "home_ga_ult5",
+      "home_gd_ult5",
+      "away_pts_ult5",
+      "away_gf_ult5",
+      "away_ga_ult5",
+      "away_gd_ult5",
+      "diff_pts_ult5",
+      "diff_gd_ult5",
+      "home_cum_ppg",
+      "away_cum_ppg",
+      "diff_cum_ppg",
+      "home_home_ppg_ult5",
+      "away_away_ppg_ult5",
+      "diff_venue_ppg_ult5",
+      "home_home_gd_ult5",
+      "away_away_gd_ult5",
+      "diff_venue_gd_ult5",
+      "h2h_home_games_tracked",
+      "h2h_home_ppg_ult5",
+      "h2h_home_gd_ult5",
+      "home_elo_pre",
+      "away_elo_pre",
+      "elo_diff_pre",
+      "home_rest_days",
+      "away_rest_days",
+      "diff_rest_days",
+      "home_shots_r5",
+      "away_shots_r5",
+      "diff_shots_r5",
+      "home_shots_on_target_r5",
+      "away_shots_on_target_r5",
+      "diff_shots_on_target_r5",
+      "home_possession_r5",
+      "away_possession_r5",
+      "diff_possession_r5",
+      "home_yellow_cards_r5",
+      "away_yellow_cards_r5",
+      "diff_yellow_cards_r5",
+      "home_red_cards_r5",
+      "away_red_cards_r5",
+      "diff_red_cards_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5131578947368421,
+        "f1_macro": 0.5129926360052927,
+        "balanced_accuracy": 0.513157894736842,
+        "confusion_matrix": [
+          [
+            101,
+            89
+          ],
+          [
+            96,
+            94
+          ]
+        ],
+        "recall": {
+          "No": 0.531578947368421,
+          "Si": 0.49473684210526314
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "No",
+          "Si"
+        ]
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.5526315789473685,
+        "f1_macro": 0.5476190476190477,
+        "balanced_accuracy": 0.5498558118899733,
+        "confusion_matrix": [
+          [
+            85,
+            99
+          ],
+          [
+            71,
+            125
+          ]
+        ],
+        "recall": {
+          "No": 0.46195652173913043,
+          "Si": 0.6377551020408163
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false
+        },
+        "classes": [
+          "No",
+          "Si"
+        ]
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5026315789473684,
+        "f1_macro": 0.48667367111949744,
+        "balanced_accuracy": 0.4879697927643133,
+        "confusion_matrix": [
+          [
+            62,
+            84
+          ],
+          [
+            105,
+            129
+          ]
+        ],
+        "recall": {
+          "No": 0.4246575342465753,
+          "Si": 0.5512820512820513
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false
+        },
+        "classes": [
+          "No",
+          "Si"
+        ]
+      }
+    ],
+    "accuracy": 0.5228070175438596,
+    "f1_macro": 0.5157617849146127
+  },
+  {
+    "id": "btts_new",
+    "mode": "btts",
+    "variant": "new",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5052631578947369,
+        "f1_macro": 0.5038888888888889,
+        "balanced_accuracy": 0.5052631578947369,
+        "confusion_matrix": [
+          [
+            86,
+            104
+          ],
+          [
+            84,
+            106
+          ]
+        ],
+        "recall": {
+          "No": 0.45263157894736844,
+          "Si": 0.5578947368421052
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "No",
+          "Si"
+        ]
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.49736842105263157,
+        "f1_macro": 0.4951834463571553,
+        "balanced_accuracy": 0.4957852706299911,
+        "confusion_matrix": [
+          [
+            82,
+            102
+          ],
+          [
+            89,
+            107
+          ]
+        ],
+        "recall": {
+          "No": 0.44565217391304346,
+          "Si": 0.5459183673469388
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "No",
+          "Si"
+        ]
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5815789473684211,
+        "f1_macro": 0.5393939393939394,
+        "balanced_accuracy": 0.5404812082894275,
+        "confusion_matrix": [
+          [
+            53,
+            93
+          ],
+          [
+            66,
+            168
+          ]
+        ],
+        "recall": {
+          "No": 0.363013698630137,
+          "Si": 0.717948717948718
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "robust",
+          "interaction": false
+        },
+        "classes": [
+          "No",
+          "Si"
+        ]
+      }
+    ],
+    "accuracy": 0.5280701754385965,
+    "f1_macro": 0.5128220915466613
+  }
+]

@@ -1,0 +1,1872 @@
+{
+  "generated_at_utc": "2026-11-30T02:46:58.079527+00:00",
+  "scope": "Experimental copy only; 2025 not read.",
+  "rows": 2280,
+  "polars_rows": 2280,
+  "e0_prior_reported_reference": {
+    "source": "reports/temporal_evaluation.json",
+    "accuracy": 0.5184,
+    "macro_f1": 0.4189,
+    "log_loss": 1.0234
+  },
+  "team_stats_coverage_note": "2019 has known missing team statistics. Missing pre-match values remain null and are imputed inside each training fold only.",
+  "raw_team_stat_field_coverage": {
+    "expected_goals": {
+      "observed": 0,
+      "records": 4376
+    },
+    "shots": {
+      "observed": 4098,
+      "records": 4376
+    },
+    "shots_on_target": {
+      "observed": 4376,
+      "records": 4376
+    },
+    "possession_pct": {
+      "observed": 4376,
+      "records": 4376
+    },
+    "pass_accuracy_pct": {
+      "observed": 0,
+      "records": 4376
+    },
+    "big_chances": {
+      "observed": 0,
+      "records": 4376
+    },
+    "saves": {
+      "observed": 0,
+      "records": 4376
+    },
+    "tackles": {
+      "observed": 0,
+      "records": 4376
+    },
+    "interceptions": {
+      "observed": 0,
+      "records": 4376
+    },
+    "yellow_cards": {
+      "observed": 4376,
+      "records": 4376
+    },
+    "red_cards": {
+      "observed": 4376,
+      "records": 4376
+    }
+  },
+  "advanced_features_selected_from_pre2024_training": [
+    "home_pts_ult5",
+    "home_gf_ult5",
+    "home_ga_ult5",
+    "home_gd_ult5",
+    "away_pts_ult5",
+    "away_gf_ult5",
+    "away_ga_ult5",
+    "away_gd_ult5",
+    "diff_pts_ult5",
+    "diff_gd_ult5",
+    "home_cum_ppg",
+    "away_cum_ppg",
+    "diff_cum_ppg",
+    "home_home_ppg_ult5",
+    "away_away_ppg_ult5",
+    "diff_venue_ppg_ult5",
+    "home_home_gd_ult5",
+    "away_away_gd_ult5",
+    "diff_venue_gd_ult5",
+    "h2h_home_games_tracked",
+    "h2h_home_ppg_ult5",
+    "h2h_home_gd_ult5",
+    "home_elo_pre",
+    "away_elo_pre",
+    "elo_diff_pre",
+    "home_rest_days",
+    "away_rest_days",
+    "diff_rest_days",
+    "home_shots_r5",
+    "away_shots_r5",
+    "diff_shots_r5",
+    "home_shots_on_target_r5",
+    "away_shots_on_target_r5",
+    "diff_shots_on_target_r5",
+    "home_possession_r5",
+    "away_possession_r5",
+    "diff_possession_r5",
+    "home_yellow_cards_r5",
+    "away_yellow_cards_r5",
+    "diff_yellow_cards_r5",
+    "home_red_cards_r5",
+    "away_red_cards_r5",
+    "diff_red_cards_r5"
+  ],
+  "experiments": [
+    {
+      "experiment": "E1_current_2022_2023_to_2024",
+      "algorithm": "baseline",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4079,
+      "precision_macro": 0.136,
+      "recall_macro": 0.3333,
+      "f1_macro": 0.1931,
+      "f1_weighted": 0.2364,
+      "log_loss": 21.3416,
+      "confusion_matrix": [
+        [
+          0,
+          93,
+          0
+        ],
+        [
+          0,
+          155,
+          0
+        ],
+        [
+          0,
+          132,
+          0
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.4079,
+          "recall": 1.0,
+          "f1": 0.5794
+        },
+        "Visita": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "seconds": 0.076,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E1_current_2022_2023_to_2024",
+      "algorithm": "logistic",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4921,
+      "precision_macro": 0.3677,
+      "recall_macro": 0.4261,
+      "f1_macro": 0.3742,
+      "f1_weighted": 0.4254,
+      "log_loss": 1.0265,
+      "confusion_matrix": [
+        [
+          1,
+          63,
+          29
+        ],
+        [
+          3,
+          126,
+          26
+        ],
+        [
+          8,
+          64,
+          60
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0833,
+          "recall": 0.0108,
+          "f1": 0.019
+        },
+        "Local": {
+          "precision": 0.498,
+          "recall": 0.8129,
+          "f1": 0.6176
+        },
+        "Visita": {
+          "precision": 0.5217,
+          "recall": 0.4545,
+          "f1": 0.4858
+        }
+      },
+      "seconds": 0.039,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E1_current_2022_2023_to_2024",
+      "algorithm": "logistic_balanced",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4658,
+      "precision_macro": 0.441,
+      "recall_macro": 0.439,
+      "f1_macro": 0.4393,
+      "f1_weighted": 0.4658,
+      "log_loss": 1.0297,
+      "confusion_matrix": [
+        [
+          25,
+          38,
+          30
+        ],
+        [
+          34,
+          92,
+          29
+        ],
+        [
+          38,
+          34,
+          60
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.2577,
+          "recall": 0.2688,
+          "f1": 0.2632
+        },
+        "Local": {
+          "precision": 0.561,
+          "recall": 0.5935,
+          "f1": 0.5768
+        },
+        "Visita": {
+          "precision": 0.5042,
+          "recall": 0.4545,
+          "f1": 0.4781
+        }
+      },
+      "seconds": 0.035,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E1_current_2022_2023_to_2024",
+      "algorithm": "gaussian_nb",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4974,
+      "precision_macro": 0.3978,
+      "recall_macro": 0.4434,
+      "f1_macro": 0.3998,
+      "f1_weighted": 0.4464,
+      "log_loss": 2.5999,
+      "confusion_matrix": [
+        [
+          3,
+          44,
+          46
+        ],
+        [
+          11,
+          99,
+          45
+        ],
+        [
+          4,
+          41,
+          87
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.1667,
+          "recall": 0.0323,
+          "f1": 0.0541
+        },
+        "Local": {
+          "precision": 0.538,
+          "recall": 0.6387,
+          "f1": 0.5841
+        },
+        "Visita": {
+          "precision": 0.4888,
+          "recall": 0.6591,
+          "f1": 0.5613
+        }
+      },
+      "seconds": 0.028,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E1_current_2022_2023_to_2024",
+      "algorithm": "decision_tree",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4526,
+      "precision_macro": 0.4071,
+      "recall_macro": 0.4131,
+      "f1_macro": 0.4049,
+      "f1_weighted": 0.4365,
+      "log_loss": 1.4639,
+      "confusion_matrix": [
+        [
+          15,
+          50,
+          28
+        ],
+        [
+          20,
+          99,
+          36
+        ],
+        [
+          28,
+          46,
+          58
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.2381,
+          "recall": 0.1613,
+          "f1": 0.1923
+        },
+        "Local": {
+          "precision": 0.5077,
+          "recall": 0.6387,
+          "f1": 0.5657
+        },
+        "Visita": {
+          "precision": 0.4754,
+          "recall": 0.4394,
+          "f1": 0.4567
+        }
+      },
+      "seconds": 0.036,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E1_current_2022_2023_to_2024",
+      "algorithm": "knn",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4737,
+      "precision_macro": 0.4662,
+      "recall_macro": 0.4338,
+      "f1_macro": 0.4278,
+      "f1_weighted": 0.4559,
+      "log_loss": 5.1099,
+      "confusion_matrix": [
+        [
+          20,
+          60,
+          13
+        ],
+        [
+          29,
+          112,
+          14
+        ],
+        [
+          23,
+          61,
+          48
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.2778,
+          "recall": 0.2151,
+          "f1": 0.2424
+        },
+        "Local": {
+          "precision": 0.4807,
+          "recall": 0.7226,
+          "f1": 0.5773
+        },
+        "Visita": {
+          "precision": 0.64,
+          "recall": 0.3636,
+          "f1": 0.4638
+        }
+      },
+      "seconds": 0.084,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E2_extended_2019_2023_to_2024",
+      "algorithm": "baseline",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4079,
+      "precision_macro": 0.136,
+      "recall_macro": 0.3333,
+      "f1_macro": 0.1931,
+      "f1_weighted": 0.2364,
+      "log_loss": 21.3416,
+      "confusion_matrix": [
+        [
+          0,
+          93,
+          0
+        ],
+        [
+          0,
+          155,
+          0
+        ],
+        [
+          0,
+          132,
+          0
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.4079,
+          "recall": 1.0,
+          "f1": 0.5794
+        },
+        "Visita": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "seconds": 0.021,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E2_extended_2019_2023_to_2024",
+      "algorithm": "logistic",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.5237,
+      "precision_macro": 0.359,
+      "recall_macro": 0.4538,
+      "f1_macro": 0.3919,
+      "f1_weighted": 0.4464,
+      "log_loss": 0.9974,
+      "confusion_matrix": [
+        [
+          0,
+          66,
+          27
+        ],
+        [
+          1,
+          130,
+          24
+        ],
+        [
+          0,
+          63,
+          69
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.5019,
+          "recall": 0.8387,
+          "f1": 0.628
+        },
+        "Visita": {
+          "precision": 0.575,
+          "recall": 0.5227,
+          "f1": 0.5476
+        }
+      },
+      "seconds": 0.042,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E2_extended_2019_2023_to_2024",
+      "algorithm": "logistic_balanced",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4921,
+      "precision_macro": 0.4734,
+      "recall_macro": 0.4652,
+      "f1_macro": 0.4667,
+      "f1_weighted": 0.4941,
+      "log_loss": 1.0092,
+      "confusion_matrix": [
+        [
+          28,
+          40,
+          25
+        ],
+        [
+          36,
+          98,
+          21
+        ],
+        [
+          41,
+          30,
+          61
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.2667,
+          "recall": 0.3011,
+          "f1": 0.2828
+        },
+        "Local": {
+          "precision": 0.5833,
+          "recall": 0.6323,
+          "f1": 0.6068
+        },
+        "Visita": {
+          "precision": 0.5701,
+          "recall": 0.4621,
+          "f1": 0.5105
+        }
+      },
+      "seconds": 0.042,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E2_extended_2019_2023_to_2024",
+      "algorithm": "gaussian_nb",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.5026,
+      "precision_macro": 0.445,
+      "recall_macro": 0.4586,
+      "f1_macro": 0.4444,
+      "f1_weighted": 0.4805,
+      "log_loss": 2.4946,
+      "confusion_matrix": [
+        [
+          13,
+          42,
+          38
+        ],
+        [
+          24,
+          100,
+          31
+        ],
+        [
+          14,
+          40,
+          78
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.2549,
+          "recall": 0.1398,
+          "f1": 0.1806
+        },
+        "Local": {
+          "precision": 0.5495,
+          "recall": 0.6452,
+          "f1": 0.5935
+        },
+        "Visita": {
+          "precision": 0.5306,
+          "recall": 0.5909,
+          "f1": 0.5591
+        }
+      },
+      "seconds": 0.029,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E2_extended_2019_2023_to_2024",
+      "algorithm": "decision_tree",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4789,
+      "precision_macro": 0.3994,
+      "recall_macro": 0.4289,
+      "f1_macro": 0.3998,
+      "f1_weighted": 0.4418,
+      "log_loss": 1.1886,
+      "confusion_matrix": [
+        [
+          6,
+          47,
+          40
+        ],
+        [
+          11,
+          99,
+          45
+        ],
+        [
+          14,
+          41,
+          77
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.1935,
+          "recall": 0.0645,
+          "f1": 0.0968
+        },
+        "Local": {
+          "precision": 0.5294,
+          "recall": 0.6387,
+          "f1": 0.5789
+        },
+        "Visita": {
+          "precision": 0.4753,
+          "recall": 0.5833,
+          "f1": 0.5238
+        }
+      },
+      "seconds": 0.037,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E2_extended_2019_2023_to_2024",
+      "algorithm": "knn",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.4711,
+      "precision_macro": 0.4628,
+      "recall_macro": 0.4441,
+      "f1_macro": 0.4411,
+      "f1_weighted": 0.4621,
+      "log_loss": 5.7623,
+      "confusion_matrix": [
+        [
+          29,
+          49,
+          15
+        ],
+        [
+          32,
+          103,
+          20
+        ],
+        [
+          31,
+          54,
+          47
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.3152,
+          "recall": 0.3118,
+          "f1": 0.3135
+        },
+        "Local": {
+          "precision": 0.5,
+          "recall": 0.6645,
+          "f1": 0.5706
+        },
+        "Visita": {
+          "precision": 0.5732,
+          "recall": 0.3561,
+          "f1": 0.4393
+        }
+      },
+      "seconds": 0.038,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E3_team_rolling_r5",
+      "algorithm": "baseline",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.4079,
+      "precision_macro": 0.136,
+      "recall_macro": 0.3333,
+      "f1_macro": 0.1931,
+      "f1_weighted": 0.2364,
+      "log_loss": 21.3416,
+      "confusion_matrix": [
+        [
+          0,
+          93,
+          0
+        ],
+        [
+          0,
+          155,
+          0
+        ],
+        [
+          0,
+          132,
+          0
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.4079,
+          "recall": 1.0,
+          "f1": 0.5794
+        },
+        "Visita": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "seconds": 0.021,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E3_team_rolling_r5",
+      "algorithm": "logistic",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5105,
+      "precision_macro": 0.3559,
+      "recall_macro": 0.4408,
+      "f1_macro": 0.3823,
+      "f1_weighted": 0.4364,
+      "log_loss": 1.0016,
+      "confusion_matrix": [
+        [
+          0,
+          65,
+          28
+        ],
+        [
+          4,
+          131,
+          20
+        ],
+        [
+          3,
+          66,
+          63
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.5,
+          "recall": 0.8452,
+          "f1": 0.6283
+        },
+        "Visita": {
+          "precision": 0.5676,
+          "recall": 0.4773,
+          "f1": 0.5185
+        }
+      },
+      "seconds": 0.065,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E3_team_rolling_r5",
+      "algorithm": "logistic_balanced",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.4816,
+      "precision_macro": 0.4684,
+      "recall_macro": 0.4586,
+      "f1_macro": 0.4592,
+      "f1_weighted": 0.4841,
+      "log_loss": 1.0136,
+      "confusion_matrix": [
+        [
+          31,
+          37,
+          25
+        ],
+        [
+          38,
+          97,
+          20
+        ],
+        [
+          44,
+          33,
+          55
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.2743,
+          "recall": 0.3333,
+          "f1": 0.301
+        },
+        "Local": {
+          "precision": 0.5808,
+          "recall": 0.6258,
+          "f1": 0.6025
+        },
+        "Visita": {
+          "precision": 0.55,
+          "recall": 0.4167,
+          "f1": 0.4741
+        }
+      },
+      "seconds": 0.072,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E3_team_rolling_r5",
+      "algorithm": "gaussian_nb",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.4789,
+      "precision_macro": 0.4456,
+      "recall_macro": 0.4504,
+      "f1_macro": 0.4474,
+      "f1_weighted": 0.4747,
+      "log_loss": 2.9314,
+      "confusion_matrix": [
+        [
+          21,
+          38,
+          34
+        ],
+        [
+          38,
+          84,
+          33
+        ],
+        [
+          24,
+          31,
+          77
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.253,
+          "recall": 0.2258,
+          "f1": 0.2386
+        },
+        "Local": {
+          "precision": 0.549,
+          "recall": 0.5419,
+          "f1": 0.5455
+        },
+        "Visita": {
+          "precision": 0.5347,
+          "recall": 0.5833,
+          "f1": 0.558
+        }
+      },
+      "seconds": 0.034,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E3_team_rolling_r5",
+      "algorithm": "decision_tree",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5026,
+      "precision_macro": 0.4266,
+      "recall_macro": 0.4486,
+      "f1_macro": 0.4116,
+      "f1_weighted": 0.456,
+      "log_loss": 2.2135,
+      "confusion_matrix": [
+        [
+          5,
+          47,
+          41
+        ],
+        [
+          7,
+          104,
+          44
+        ],
+        [
+          8,
+          42,
+          82
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.25,
+          "recall": 0.0538,
+          "f1": 0.0885
+        },
+        "Local": {
+          "precision": 0.5389,
+          "recall": 0.671,
+          "f1": 0.5977
+        },
+        "Visita": {
+          "precision": 0.491,
+          "recall": 0.6212,
+          "f1": 0.5485
+        }
+      },
+      "seconds": 0.043,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E3_team_rolling_r5",
+      "algorithm": "knn",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.4526,
+      "precision_macro": 0.4409,
+      "recall_macro": 0.4233,
+      "f1_macro": 0.4182,
+      "f1_weighted": 0.4389,
+      "log_loss": 5.0462,
+      "confusion_matrix": [
+        [
+          26,
+          50,
+          17
+        ],
+        [
+          31,
+          103,
+          21
+        ],
+        [
+          25,
+          64,
+          43
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.3171,
+          "recall": 0.2796,
+          "f1": 0.2971
+        },
+        "Local": {
+          "precision": 0.4747,
+          "recall": 0.6645,
+          "f1": 0.5538
+        },
+        "Visita": {
+          "precision": 0.5309,
+          "recall": 0.3258,
+          "f1": 0.4038
+        }
+      },
+      "seconds": 0.043,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E4_weighted_r3",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5316,
+      "precision_macro": 0.5601,
+      "recall_macro": 0.4689,
+      "f1_macro": 0.4302,
+      "f1_weighted": 0.4744,
+      "log_loss": 0.9974,
+      "confusion_matrix": [
+        [
+          6,
+          61,
+          26
+        ],
+        [
+          2,
+          127,
+          26
+        ],
+        [
+          2,
+          61,
+          69
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.6,
+          "recall": 0.0645,
+          "f1": 0.1165
+        },
+        "Local": {
+          "precision": 0.51,
+          "recall": 0.8194,
+          "f1": 0.6287
+        },
+        "Visita": {
+          "precision": 0.5702,
+          "recall": 0.5227,
+          "f1": 0.5455
+        }
+      },
+      "seconds": 0.079,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E4_weighted_r10",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5237,
+      "precision_macro": 0.5076,
+      "recall_macro": 0.4592,
+      "f1_macro": 0.415,
+      "f1_weighted": 0.4621,
+      "log_loss": 0.9976,
+      "confusion_matrix": [
+        [
+          4,
+          64,
+          25
+        ],
+        [
+          3,
+          127,
+          25
+        ],
+        [
+          2,
+          62,
+          68
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.4444,
+          "recall": 0.043,
+          "f1": 0.0784
+        },
+        "Local": {
+          "precision": 0.502,
+          "recall": 0.8194,
+          "f1": 0.6225
+        },
+        "Visita": {
+          "precision": 0.5763,
+          "recall": 0.5152,
+          "f1": 0.544
+        }
+      },
+      "seconds": 0.095,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E4_weighted_r20",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5237,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4581,
+      "f1_macro": 0.4096,
+      "f1_weighted": 0.4586,
+      "log_loss": 0.9946,
+      "confusion_matrix": [
+        [
+          3,
+          63,
+          27
+        ],
+        [
+          2,
+          127,
+          26
+        ],
+        [
+          2,
+          61,
+          69
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.4286,
+          "recall": 0.0323,
+          "f1": 0.06
+        },
+        "Local": {
+          "precision": 0.506,
+          "recall": 0.8194,
+          "f1": 0.6256
+        },
+        "Visita": {
+          "precision": 0.5656,
+          "recall": 0.5227,
+          "f1": 0.5433
+        }
+      },
+      "seconds": 0.084,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E5_logistic_C0.1",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5158,
+      "precision_macro": 0.3534,
+      "recall_macro": 0.4455,
+      "f1_macro": 0.3838,
+      "f1_weighted": 0.4382,
+      "log_loss": 0.9987,
+      "confusion_matrix": [
+        [
+          0,
+          64,
+          29
+        ],
+        [
+          1,
+          132,
+          22
+        ],
+        [
+          2,
+          66,
+          64
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.5038,
+          "recall": 0.8516,
+          "f1": 0.6331
+        },
+        "Visita": {
+          "precision": 0.5565,
+          "recall": 0.4848,
+          "f1": 0.5182
+        }
+      },
+      "seconds": 0.05,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E5_logistic_C1",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5105,
+      "precision_macro": 0.3559,
+      "recall_macro": 0.4408,
+      "f1_macro": 0.3823,
+      "f1_weighted": 0.4364,
+      "log_loss": 1.0016,
+      "confusion_matrix": [
+        [
+          0,
+          65,
+          28
+        ],
+        [
+          4,
+          131,
+          20
+        ],
+        [
+          3,
+          66,
+          63
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.5,
+          "recall": 0.8452,
+          "f1": 0.6283
+        },
+        "Visita": {
+          "precision": 0.5676,
+          "recall": 0.4773,
+          "f1": 0.5185
+        }
+      },
+      "seconds": 0.066,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "E5_logistic_C10",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5079,
+      "precision_macro": 0.3539,
+      "recall_macro": 0.4383,
+      "f1_macro": 0.3797,
+      "f1_weighted": 0.4337,
+      "log_loss": 1.0028,
+      "confusion_matrix": [
+        [
+          0,
+          65,
+          28
+        ],
+        [
+          4,
+          131,
+          20
+        ],
+        [
+          3,
+          67,
+          62
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.4981,
+          "recall": 0.8452,
+          "f1": 0.6268
+        },
+        "Visita": {
+          "precision": 0.5636,
+          "recall": 0.4697,
+          "f1": 0.5124
+        }
+      },
+      "seconds": 0.059,
+      "prediction_coverage": 1.0
+    }
+  ],
+  "expanding_temporal_stability": [
+    {
+      "experiment": "expanding_basic_to_2021",
+      "algorithm": "LogisticRegression",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.5342,
+      "precision_macro": 0.4156,
+      "recall_macro": 0.4659,
+      "f1_macro": 0.4105,
+      "f1_weighted": 0.4725,
+      "log_loss": 1.0136,
+      "confusion_matrix": [
+        [
+          1,
+          41,
+          46
+        ],
+        [
+          2,
+          111,
+          50
+        ],
+        [
+          3,
+          35,
+          91
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.1667,
+          "recall": 0.0114,
+          "f1": 0.0213
+        },
+        "Local": {
+          "precision": 0.5936,
+          "recall": 0.681,
+          "f1": 0.6343
+        },
+        "Visita": {
+          "precision": 0.4866,
+          "recall": 0.7054,
+          "f1": 0.5759
+        }
+      },
+      "seconds": 0.034,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_team_r5_to_2021",
+      "algorithm": "LogisticRegression",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5263,
+      "precision_macro": 0.459,
+      "recall_macro": 0.4649,
+      "f1_macro": 0.4171,
+      "f1_weighted": 0.4737,
+      "log_loss": 1.061,
+      "confusion_matrix": [
+        [
+          3,
+          34,
+          51
+        ],
+        [
+          4,
+          103,
+          56
+        ],
+        [
+          3,
+          32,
+          94
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.3,
+          "recall": 0.0341,
+          "f1": 0.0612
+        },
+        "Local": {
+          "precision": 0.6095,
+          "recall": 0.6319,
+          "f1": 0.6205
+        },
+        "Visita": {
+          "precision": 0.4677,
+          "recall": 0.7287,
+          "f1": 0.5697
+        }
+      },
+      "seconds": 0.04,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_weighted_r3_to_2021",
+      "algorithm": "LogisticRegression",
+      "train_rows": 760,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5079,
+      "precision_macro": 0.3948,
+      "recall_macro": 0.446,
+      "f1_macro": 0.392,
+      "f1_weighted": 0.4506,
+      "log_loss": 1.0627,
+      "confusion_matrix": [
+        [
+          1,
+          35,
+          52
+        ],
+        [
+          4,
+          100,
+          59
+        ],
+        [
+          2,
+          35,
+          92
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.1429,
+          "recall": 0.0114,
+          "f1": 0.0211
+        },
+        "Local": {
+          "precision": 0.5882,
+          "recall": 0.6135,
+          "f1": 0.6006
+        },
+        "Visita": {
+          "precision": 0.4532,
+          "recall": 0.7132,
+          "f1": 0.5542
+        }
+      },
+      "seconds": 0.038,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_basic_to_2022",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1140,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.5,
+      "precision_macro": 0.3466,
+      "recall_macro": 0.4073,
+      "f1_macro": 0.3678,
+      "f1_weighted": 0.446,
+      "log_loss": 1.0055,
+      "confusion_matrix": [
+        [
+          1,
+          48,
+          38
+        ],
+        [
+          8,
+          140,
+          36
+        ],
+        [
+          9,
+          51,
+          49
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0556,
+          "recall": 0.0115,
+          "f1": 0.019
+        },
+        "Local": {
+          "precision": 0.5858,
+          "recall": 0.7609,
+          "f1": 0.6619
+        },
+        "Visita": {
+          "precision": 0.3984,
+          "recall": 0.4495,
+          "f1": 0.4224
+        }
+      },
+      "seconds": 0.035,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_team_r5_to_2022",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1140,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.4711,
+      "precision_macro": 0.3696,
+      "recall_macro": 0.3967,
+      "f1_macro": 0.3729,
+      "f1_weighted": 0.4387,
+      "log_loss": 1.0324,
+      "confusion_matrix": [
+        [
+          5,
+          44,
+          38
+        ],
+        [
+          15,
+          124,
+          45
+        ],
+        [
+          12,
+          47,
+          50
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.1562,
+          "recall": 0.0575,
+          "f1": 0.084
+        },
+        "Local": {
+          "precision": 0.5767,
+          "recall": 0.6739,
+          "f1": 0.6216
+        },
+        "Visita": {
+          "precision": 0.3759,
+          "recall": 0.4587,
+          "f1": 0.4132
+        }
+      },
+      "seconds": 0.052,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_weighted_r3_to_2022",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1140,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.4789,
+      "precision_macro": 0.3475,
+      "recall_macro": 0.3923,
+      "f1_macro": 0.3626,
+      "f1_weighted": 0.4347,
+      "log_loss": 1.048,
+      "confusion_matrix": [
+        [
+          2,
+          52,
+          33
+        ],
+        [
+          17,
+          133,
+          34
+        ],
+        [
+          10,
+          52,
+          47
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.069,
+          "recall": 0.023,
+          "f1": 0.0345
+        },
+        "Local": {
+          "precision": 0.5612,
+          "recall": 0.7228,
+          "f1": 0.6318
+        },
+        "Visita": {
+          "precision": 0.4123,
+          "recall": 0.4312,
+          "f1": 0.4215
+        }
+      },
+      "seconds": 0.054,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_basic_to_2023",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1520,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.5789,
+      "precision_macro": 0.3839,
+      "recall_macro": 0.4786,
+      "f1_macro": 0.4241,
+      "f1_weighted": 0.5065,
+      "log_loss": 0.9271,
+      "confusion_matrix": [
+        [
+          0,
+          52,
+          30
+        ],
+        [
+          1,
+          146,
+          28
+        ],
+        [
+          0,
+          49,
+          74
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.5911,
+          "recall": 0.8343,
+          "f1": 0.6919
+        },
+        "Visita": {
+          "precision": 0.5606,
+          "recall": 0.6016,
+          "f1": 0.5804
+        }
+      },
+      "seconds": 0.039,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_team_r5_to_2023",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1520,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5947,
+      "precision_macro": 0.6155,
+      "recall_macro": 0.4987,
+      "f1_macro": 0.4612,
+      "f1_weighted": 0.5343,
+      "log_loss": 0.9197,
+      "confusion_matrix": [
+        [
+          4,
+          50,
+          28
+        ],
+        [
+          1,
+          148,
+          26
+        ],
+        [
+          1,
+          48,
+          74
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.6667,
+          "recall": 0.0488,
+          "f1": 0.0909
+        },
+        "Local": {
+          "precision": 0.6016,
+          "recall": 0.8457,
+          "f1": 0.7031
+        },
+        "Visita": {
+          "precision": 0.5781,
+          "recall": 0.6016,
+          "f1": 0.5896
+        }
+      },
+      "seconds": 0.058,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_weighted_r3_to_2023",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1520,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5895,
+      "precision_macro": 0.5874,
+      "recall_macro": 0.4935,
+      "f1_macro": 0.4511,
+      "f1_weighted": 0.5272,
+      "log_loss": 0.9203,
+      "confusion_matrix": [
+        [
+          3,
+          46,
+          33
+        ],
+        [
+          1,
+          146,
+          28
+        ],
+        [
+          1,
+          47,
+          75
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.6,
+          "recall": 0.0366,
+          "f1": 0.069
+        },
+        "Local": {
+          "precision": 0.6109,
+          "recall": 0.8343,
+          "f1": 0.7053
+        },
+        "Visita": {
+          "precision": 0.5515,
+          "recall": 0.6098,
+          "f1": 0.5792
+        }
+      },
+      "seconds": 0.058,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_basic_to_2024",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 28,
+      "accuracy": 0.5237,
+      "precision_macro": 0.359,
+      "recall_macro": 0.4538,
+      "f1_macro": 0.3919,
+      "f1_weighted": 0.4464,
+      "log_loss": 0.9974,
+      "confusion_matrix": [
+        [
+          0,
+          66,
+          27
+        ],
+        [
+          1,
+          130,
+          24
+        ],
+        [
+          0,
+          63,
+          69
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.5019,
+          "recall": 0.8387,
+          "f1": 0.628
+        },
+        "Visita": {
+          "precision": 0.575,
+          "recall": 0.5227,
+          "f1": 0.5476
+        }
+      },
+      "seconds": 0.036,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_team_r5_to_2024",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5105,
+      "precision_macro": 0.3559,
+      "recall_macro": 0.4408,
+      "f1_macro": 0.3823,
+      "f1_weighted": 0.4364,
+      "log_loss": 1.0016,
+      "confusion_matrix": [
+        [
+          0,
+          65,
+          28
+        ],
+        [
+          4,
+          131,
+          20
+        ],
+        [
+          3,
+          66,
+          63
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Local": {
+          "precision": 0.5,
+          "recall": 0.8452,
+          "f1": 0.6283
+        },
+        "Visita": {
+          "precision": 0.5676,
+          "recall": 0.4773,
+          "f1": 0.5185
+        }
+      },
+      "seconds": 0.067,
+      "prediction_coverage": 1.0
+    },
+    {
+      "experiment": "expanding_weighted_r3_to_2024",
+      "algorithm": "LogisticRegression",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5316,
+      "precision_macro": 0.5601,
+      "recall_macro": 0.4689,
+      "f1_macro": 0.4302,
+      "f1_weighted": 0.4744,
+      "log_loss": 0.9974,
+      "confusion_matrix": [
+        [
+          6,
+          61,
+          26
+        ],
+        [
+          2,
+          127,
+          26
+        ],
+        [
+          2,
+          61,
+          69
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.6,
+          "recall": 0.0645,
+          "f1": 0.1165
+        },
+        "Local": {
+          "precision": 0.51,
+          "recall": 0.8194,
+          "f1": 0.6287
+        },
+        "Visita": {
+          "precision": 0.5702,
+          "recall": 0.5227,
+          "f1": 0.5455
+        }
+      },
+      "seconds": 0.101,
+      "prediction_coverage": 1.0
+    }
+  ]
+}

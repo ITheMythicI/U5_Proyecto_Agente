@@ -1,0 +1,14 @@
+[
+  {
+    "device": "cpu",
+    "status": "ok",
+    "seconds": 0.5988,
+    "probabilities_valid": true
+  },
+  {
+    "device": "cuda",
+    "status": "ok",
+    "seconds": 0.741,
+    "probabilities_valid": true
+  }
+]

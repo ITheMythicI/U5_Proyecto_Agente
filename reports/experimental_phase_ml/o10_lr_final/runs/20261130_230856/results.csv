@@ -1,0 +1,16 @@
+id,mode,variant,strategy,accuracy,f1_macro
+1x2_o7_reference_conventional,1x2,o7_reference,conventional,0.506140350877193,0.4548874749313165
+1x2_o7_reference_corrected,1x2,o7_reference,corrected,0.506140350877193,0.4548874749313165
+1x2_o7_reference_temperature,1x2,o7_reference,temperature,0.506140350877193,0.4548874749313165
+1x2_o9_players_conventional,1x2,o9_players,conventional,0.5105263157894736,0.46784596883583457
+1x2_o9_players_corrected,1x2,o9_players,corrected,0.5105263157894736,0.4618568542505181
+1x2_o9_players_temperature,1x2,o9_players,temperature,0.5105263157894736,0.46784596883583457
+1x2_o9_combined_conventional,1x2,o9_combined,conventional,0.5096491228070176,0.46998475680645296
+1x2_o9_combined_corrected,1x2,o9_combined,corrected,0.5096491228070176,0.46998475680645296
+1x2_o9_combined_temperature,1x2,o9_combined,temperature,0.5096491228070176,0.46998475680645296
+over_under_o9_combined_conventional,over_under,o9_combined,conventional,0.5456140350877193,0.5180125179867644
+over_under_o9_combined_corrected,over_under,o9_combined,corrected,0.5491228070175439,0.5026503232319927
+over_under_o9_combined_temperature,over_under,o9_combined,temperature,0.5456140350877193,0.5180125179867644
+btts_o9_combined_conventional,btts,o9_combined,conventional,0.5087719298245613,0.48187913956671435
+btts_o9_combined_corrected,btts,o9_combined,corrected,0.5105263157894737,0.48141005889495886
+btts_o9_combined_temperature,btts,o9_combined,temperature,0.5087719298245613,0.48187913956671435

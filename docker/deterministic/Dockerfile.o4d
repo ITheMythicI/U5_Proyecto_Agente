@@ -1,0 +1,6 @@
+# Code-only offline update. The base is the already-authorized O3-D image;
+# no package manager or network operation is permitted here.
+FROM u5-deterministic-ml:local
+WORKDIR /opt/deterministic
+COPY deterministic_runner.py ./deterministic_runner.py
+ENTRYPOINT ["python", "/opt/deterministic/deterministic_runner.py"]

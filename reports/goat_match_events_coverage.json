@@ -1,0 +1,113 @@
+{
+  "generated_at_utc": "2026-11-30T10:20:21.741557+00:00",
+  "endpoint": "match_events",
+  "storage_root": "data\\raw\\extended\\match_events",
+  "total_records": 37483,
+  "checkpoint_incomplete_tasks": [],
+  "field_presence_count": {
+    "event_time": 37483,
+    "event_type": 37483,
+    "goal_type": 37483,
+    "id": 37483,
+    "is_own_goal": 37483,
+    "match_id": 37483,
+    "period": 37483,
+    "player": 37483,
+    "secondary_player": 37483,
+    "team_id": 37483
+  },
+  "null_count": {
+    "goal_type": 29548,
+    "secondary_player": 36191
+  },
+  "per_season": {
+    "2019": {
+      "expected_final_matches": 380,
+      "requested_batches": 16,
+      "records": 3569,
+      "unique_matches_covered": 288,
+      "coverage_pct": 75.79,
+      "duplicate_records": 0,
+      "missing_match_count": 92,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    },
+    "2020": {
+      "expected_final_matches": 380,
+      "requested_batches": 16,
+      "records": 4307,
+      "unique_matches_covered": 380,
+      "coverage_pct": 100.0,
+      "duplicate_records": 0,
+      "missing_match_count": 0,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    },
+    "2021": {
+      "expected_final_matches": 380,
+      "requested_batches": 16,
+      "records": 4619,
+      "unique_matches_covered": 380,
+      "coverage_pct": 100.0,
+      "duplicate_records": 0,
+      "missing_match_count": 0,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    },
+    "2022": {
+      "expected_final_matches": 380,
+      "requested_batches": 17,
+      "records": 5498,
+      "unique_matches_covered": 380,
+      "coverage_pct": 100.0,
+      "duplicate_records": 0,
+      "missing_match_count": 0,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    },
+    "2023": {
+      "expected_final_matches": 380,
+      "requested_batches": 17,
+      "records": 5955,
+      "unique_matches_covered": 380,
+      "coverage_pct": 100.0,
+      "duplicate_records": 0,
+      "missing_match_count": 0,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    },
+    "2024": {
+      "expected_final_matches": 380,
+      "requested_batches": 17,
+      "records": 5946,
+      "unique_matches_covered": 380,
+      "coverage_pct": 100.0,
+      "duplicate_records": 0,
+      "missing_match_count": 0,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    },
+    "2025": {
+      "expected_final_matches": 380,
+      "requested_batches": 17,
+      "records": 5668,
+      "unique_matches_covered": 380,
+      "coverage_pct": 100.0,
+      "duplicate_records": 0,
+      "missing_match_count": 0,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    },
+    "2026": {
+      "expected_final_matches": 120,
+      "requested_batches": 5,
+      "records": 1921,
+      "unique_matches_covered": 120,
+      "coverage_pct": 100.0,
+      "duplicate_records": 0,
+      "missing_match_count": 0,
+      "incomplete_task_count": 0,
+      "incomplete_tasks": []
+    }
+  }
+}

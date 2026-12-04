@@ -1,0 +1,80 @@
+{
+  "status": "success",
+  "results": {
+    "2019": {
+      "status": "COMPLETED",
+      "next_cursor": null,
+      "pages_downloaded": 4,
+      "total_records": 380,
+      "page_files": [
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2019_page_1.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2019_page_2.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2019_page_3.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2019_page_4.json"
+      ],
+      "consolidated_file": "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2019.json",
+      "unique_matches": 380,
+      "completed_at": "2026-11-29T18:08:09.085573"
+    },
+    "2020": {
+      "status": "COMPLETED",
+      "next_cursor": null,
+      "pages_downloaded": 4,
+      "total_records": 380,
+      "page_files": [
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2020_page_1.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2020_page_2.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2020_page_3.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2020_page_4.json"
+      ],
+      "consolidated_file": "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2020.json",
+      "unique_matches": 380,
+      "completed_at": "2026-11-29T18:10:13.182460"
+    },
+    "2021": {
+      "status": "COMPLETED",
+      "next_cursor": null,
+      "pages_downloaded": 4,
+      "total_records": 380,
+      "page_files": [
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2021_page_1.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2021_page_2.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2021_page_3.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2021_page_4.json"
+      ],
+      "consolidated_file": "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2021.json",
+      "unique_matches": 380,
+      "completed_at": "2026-11-29T18:11:30.983517"
+    },
+    "2025": {
+      "status": "COMPLETED",
+      "next_cursor": null,
+      "pages_downloaded": 4,
+      "total_records": 380,
+      "page_files": [
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2025_page_1.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2025_page_2.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2025_page_3.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2025_page_4.json"
+      ],
+      "consolidated_file": "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2025.json",
+      "unique_matches": 380,
+      "completed_at": "2026-11-29T18:12:22.208230"
+    },
+    "2026": {
+      "status": "COMPLETED",
+      "next_cursor": null,
+      "pages_downloaded": 4,
+      "total_records": 380,
+      "page_files": [
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2026_page_1.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2026_page_2.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2026_page_3.json",
+        "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2026_page_4.json"
+      ],
+      "consolidated_file": "C:\\Users\\ricar\\Documents\\MACHINE\\proy\\U5_Proyecto_Agente\\data\\raw\\matches_2026.json",
+      "unique_matches": 380,
+      "completed_at": "2026-11-29T18:13:11.355756"
+    }
+  }
+}

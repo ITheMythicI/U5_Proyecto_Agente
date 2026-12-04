@@ -1,0 +1,131 @@
+{
+  "state": "COMPLETED",
+  "started_at_utc": "2026-11-30T14:38:48.028226+00:00",
+  "budget": {
+    "max_configurations": 26,
+    "max_seconds": 2100
+  },
+  "input_families": {
+    "F0": {
+      "sha256": "ace05c937d6310d0fc34eff1f84ceddc9b1b270fb24fd1053a29456b9f344a5c",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F1": {
+      "sha256": "97ade0594a73361e392cd6e7d24af73f8d08ced211fb759e9d548af76297e146",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F2": {
+      "sha256": "6b3e015f41b7139100d2a186abd29108105bc94ffb2bfc44b55e19b64a7eff2c",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F3": {
+      "sha256": "144defc25211d5167923668df9a926a3e8f61383b62b429f9e067ace50e711a3",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F4": {
+      "sha256": "8a6277a3ce9df0f0824c358c1215d4a9f3bae34f01effc8795d0991f2bcffb2b",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F5": {
+      "sha256": "c12754590c66a679a31ed268d6a9e1ec6cfcab607b0de1e1a97e92a28bed21e7",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F6": {
+      "sha256": "8786913cb117900ab8864138652ad250882b5a203e1b176afaa31db4d80d7b22",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F7": {
+      "sha256": "bdf78d1f1c5b225bc50dad003bf9af17674ccdeeb2646de3544e6e97a059d5ad",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "F8": {
+      "sha256": "97ade0594a73361e392cd6e7d24af73f8d08ced211fb759e9d548af76297e146",
+      "rows": 1900,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    }
+  },
+  "completed": 26,
+  "effective_outer_models": 78,
+  "effective_model_fits": 492,
+  "available_algorithms": [
+    "LogisticRegression",
+    "RandomForest",
+    "LightGBM",
+    "GaussianNB",
+    "DecisionTree",
+    "KNN"
+  ],
+  "excluded_algorithms": {
+    "ExtraTrees": "not an original project algorithm",
+    "HistGradientBoosting": "not an original project algorithm",
+    "XGBoost": "not present in the approved O4-D image",
+    "FLAML": "not used because a time-bounded restricted original-algorithm space is not implemented"
+  },
+  "error": null,
+  "last_completed": "O5FAST-26",
+  "finished_at_utc": "2026-11-30T15:04:04.977721+00:00",
+  "elapsed_seconds": 1516.9495687470044,
+  "target_70_reached": false
+}

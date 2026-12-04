@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-30T05:32:26.176921+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "sklearn": "1.9.1",
+    "flaml": "2.8.0",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": null
+  },
+  "models": [
+    {
+      "path": "models\\baseline_most_frequent.joblib",
+      "bytes": 1455,
+      "sha256": "d1049b77724090b3bd2f05769f5546332c0063425000293d173cd885c5bfcead"
+    },
+    {
+      "path": "models\\decision_tree.joblib",
+      "bytes": 5777,
+      "sha256": "d3118ff028e67f6b8370cfc91c9684adbd746d8a03d45224741aa298b513e617"
+    },
+    {
+      "path": "models\\experimental\\phase_ml\\pml_lgbm_e4.joblib",
+      "bytes": 389559,
+      "sha256": "461bee0dd5f52d936253307721a15c0bf59030e39dd9a9d2d456652e03d380b5"
+    },
+    {
+      "path": "models\\experimental\\phase_ml\\pml_lgbm_e4_p1.joblib",
+      "bytes": 395272,
+      "sha256": "2adfd8383595937da13a3d084ecd0e6e8ab890558dc330d815203ad9a0e45321"
+    },
+    {
+      "path": "models\\experimental\\phase_ml\\pml_rf_e4.joblib",
+      "bytes": 772190,
+      "sha256": "97a5ec842ef308f9f9adc0d823da10252dc7f0b422e8c7cfe6d81ad3d737082b"
+    },
+    {
+      "path": "models\\experimental\\phase_ml\\pml_rf_e4_p1.joblib",
+      "bytes": 771647,
+      "sha256": "6c153a889ee7ba2a7361c9c2832a3313f32d464c589d6d89864700c8d9fa1fed"
+    },
+    {
+      "path": "models\\experimental\\phase_ml\\pml_xgb_e4.joblib",
+      "bytes": 543111,
+      "sha256": "a68805832a3ac9c532be68d8b5d6bca499fc66993dad5181b7b6a28dd7c0138e"
+    },
+    {
+      "path": "models\\experimental\\phase_ml\\pml_xgb_e4_p1.joblib",
+      "bytes": 525937,
+      "sha256": "eb9e84f0180f1e5ec93a9b3f243b301e1e0fa67bd58a77b09a07d40c538a0e84"
+    },
+    {
+      "path": "models\\flaml_automl_best.joblib",
+      "bytes": 124856,
+      "sha256": "1ade8ad1d76287fde0ec6c2fe79a6875123bb8b623c59a412c3549bf6b22818d"
+    },
+    {
+      "path": "models\\gaussian_nb.joblib",
+      "bytes": 4041,
+      "sha256": "62a81b47120f2ce64436cee08b2fc1a3906f9ce276e0df29ec13fc6a11e07298"
+    },
+    {
+      "path": "models\\kmeans_cluster_model.joblib",
+      "bytes": 1143,
+      "sha256": "4b13dfbb390d905a91ca58c9aa76e8129163efe9ff50b45576dec32ae07af72b"
+    },
+    {
+      "path": "models\\knn.joblib",
+      "bytes": 179134,
+      "sha256": "b91b77b03c6eea6db55e23d516cd527baa8a2b15a39a13fa415ea1f551ffc767"
+    },
+    {
+      "path": "models\\lightgbm_weighted.joblib",
+      "bytes": 519739,
+      "sha256": "e751bf86334b81a85371e7dd5bfbf376b3338a9b5a59ea93e1064ca4f0390d09"
+    },
+    {
+      "path": "models\\logistic_regression_balanced.joblib",
+      "bytes": 3537,
+      "sha256": "72306b8d34eb2f565692ca3f0fbf88a51d236aa3f1f4330f56f37545f9fd9e6d"
+    },
+    {
+      "path": "models\\logistic_regression_standard.joblib",
+      "bytes": 3521,
+      "sha256": "ebb5f2b7a645976047262a787422cfc8a1f0a82a1534b6c962255cb5d86744f3"
+    },
+    {
+      "path": "models\\pca_2d_model.joblib",
+      "bytes": 1143,
+      "sha256": "50126d5d0606d74af9ca795e01fe515e9c882cf996a1f73a18ac8b259440a5f0"
+    },
+    {
+      "path": "models\\random_forest_unweighted.joblib",
+      "bytes": 1544321,
+      "sha256": "1db78972e6b3f8651c148079a959be03a9a6e5af09e1b50bde30e077be70880a"
+    },
+    {
+      "path": "models\\random_forest_weighted.joblib",
+      "bytes": 1558561,
+      "sha256": "9d47f658bb4f3f21d16a8b66cd09538e7fcfefe3a38d55ee1a2ddcdcaba667f8"
+    },
+    {
+      "path": "models\\supervised_metrics_summary.json",
+      "bytes": 5024,
+      "sha256": "9affd06ecf4e2db9f31db4303d4924b79edb91cd9587c9867276ac64e525c389"
+    },
+    {
+      "path": "models\\unsupervised_metrics.json",
+      "bytes": 2764,
+      "sha256": "994530a9626de305be3f261c7d7070ff204686f5a2357338717a1998ec533fdb"
+    },
+    {
+      "path": "models\\unsupervised_scaler.joblib",
+      "bytes": 1071,
+      "sha256": "0d42f9571b7958e5f3283dc18f215be13724ca8d6f0b4c0ebe83c222922ad44a"
+    },
+    {
+      "path": "models\\xgboost.joblib",
+      "bytes": 511620,
+      "sha256": "ff5cc47801969001a868966fd9bc47007db33f6a609394698d7c121795267abf"
+    }
+  ]
+}

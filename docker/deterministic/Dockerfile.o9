@@ -1,0 +1,4 @@
+FROM u5-deterministic-ml:o4d
+WORKDIR /opt/o9
+COPY o7_runner.py o9_runner.py ./
+ENTRYPOINT ["python", "/opt/o9/o9_runner.py"]

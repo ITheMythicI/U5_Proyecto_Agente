@@ -1,0 +1,5 @@
+# No package installation: this derives only from the locally validated O4-D image.
+FROM u5-deterministic-ml:o4d
+WORKDIR /opt/o5fast
+COPY o5_fast_runner.py ./o5_fast_runner.py
+ENTRYPOINT ["python", "/opt/o5fast/o5_fast_runner.py"]

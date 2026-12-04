@@ -1,0 +1,67 @@
+feature,family,coverage_2019_2023,causal_rule
+home_fwd_goals_per90_r5,O12 position rolling,0.9894736842105263,position match aggregates enter team histories only after that date group
+home_fwd_shots_total_per90_r5,O12 position rolling,0.9894736842105263,position match aggregates enter team histories only after that date group
+home_mid_assists_per90_r5,O12 position rolling,0.9931578947368421,position match aggregates enter team histories only after that date group
+home_mid_goals_per90_r5,O12 position rolling,0.9931578947368421,position match aggregates enter team histories only after that date group
+home_def_tackles_per90_r5,O12 position rolling,0.0,position match aggregates enter team histories only after that date group
+home_def_clearances_per90_r5,O12 position rolling,0.0,position match aggregates enter team histories only after that date group
+home_gk_saves_per90_r5,O12 position rolling,0.9926315789473684,position match aggregates enter team histories only after that date group
+home_gk_minutes_played_per90_r5,O12 position rolling,0.9926315789473684,position match aggregates enter team histories only after that date group
+away_fwd_goals_per90_r5,O12 position rolling,0.991578947368421,position match aggregates enter team histories only after that date group
+away_fwd_shots_total_per90_r5,O12 position rolling,0.991578947368421,position match aggregates enter team histories only after that date group
+away_mid_assists_per90_r5,O12 position rolling,0.9931578947368421,position match aggregates enter team histories only after that date group
+away_mid_goals_per90_r5,O12 position rolling,0.9931578947368421,position match aggregates enter team histories only after that date group
+away_def_tackles_per90_r5,O12 position rolling,0.0,position match aggregates enter team histories only after that date group
+away_def_clearances_per90_r5,O12 position rolling,0.0,position match aggregates enter team histories only after that date group
+away_gk_saves_per90_r5,O12 position rolling,0.991578947368421,position match aggregates enter team histories only after that date group
+away_gk_minutes_played_per90_r5,O12 position rolling,0.991578947368421,position match aggregates enter team histories only after that date group
+home_elo_pre,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_elo_pre,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_pts_ult5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_pts_ult5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_gf_r3,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_gf_r3,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_ga_r3,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_ga_r3,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_gf_r10,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_gf_r10,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_draw_r3,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_draw_r3,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_over_r10,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_over_r10,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_players_minutes_played_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_players_goals_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_players_assists_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_players_shots_total_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_players_shots_on_target_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_top_scorer_share_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_top_creator_share_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_habitual_players_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_players_minutes_played_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_players_goals_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_players_assists_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_players_shots_total_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_players_shots_on_target_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_top_scorer_share_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_top_creator_share_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+away_habitual_players_r5,O11 player reference,,historical team/player values before target match; source builder must be verified before independent evaluation
+home_gf_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+away_gf_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+home_ga_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+away_ga_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+home_points_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+away_points_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+home_opp_elo_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+away_opp_elo_r5,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+home_gf_ema,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+away_gf_ema,selected O8 over_under,,pre-target historical values; verify with frozen builder before independent evaluation
+absolute_elo_gap,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+absolute_form_gap,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+attack_defence_gap,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+draw_similarity,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+home_shot_accuracy_pre,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+away_shot_accuracy_pre,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+home_goal_efficiency_pre,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+away_goal_efficiency_pre,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+home_gf_trend_3_10,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation
+away_gf_trend_3_10,selected O8 btts,,pre-target historical values; verify with frozen builder before independent evaluation

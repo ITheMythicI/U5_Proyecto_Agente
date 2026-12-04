@@ -1,0 +1,1132 @@
+{
+  "status": "verified",
+  "labels": [
+    "Empate",
+    "Local",
+    "Visita"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "O6-01",
+      "algorithm": "LogisticRegression",
+      "family": "F0",
+      "matches": 1140,
+      "correct": 605,
+      "errors": 535,
+      "accuracy": 0.5307017543859649,
+      "f1_macro": 0.4198331095197941,
+      "balanced_accuracy": 0.4563205093150275,
+      "log_loss": 1.0043628124177624,
+      "per_class": {
+        "Empate": {
+          "precision": 0.25,
+          "recall": 0.04669260700389105,
+          "f1-score": 0.07868852459016394,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.5952380952380952,
+          "recall": 0.7183908045977011,
+          "f1-score": 0.6510416666666666,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.47186147186147187,
+          "recall": 0.6038781163434903,
+          "f1-score": 0.5297691373025516,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          12,
+          128,
+          117
+        ],
+        [
+          20,
+          375,
+          127
+        ],
+        [
+          16,
+          127,
+          218
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5263157894736842,
+          "f1_macro": 0.41713446240124386
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4710526315789474,
+          "f1_macro": 0.37293687955100846
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5947368421052631,
+          "f1_macro": 0.46121280371926243
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-02",
+      "algorithm": "LogisticRegression",
+      "family": "F0",
+      "matches": 1140,
+      "correct": 539,
+      "errors": 601,
+      "accuracy": 0.4728070175438597,
+      "f1_macro": 0.4375137045949078,
+      "balanced_accuracy": 0.441134856509431,
+      "log_loss": 1.0394506466984046,
+      "per_class": {
+        "Empate": {
+          "precision": 0.22180451127819548,
+          "recall": 0.22957198443579765,
+          "f1-score": 0.22562141491395793,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6301369863013698,
+          "recall": 0.5287356321839081,
+          "f1-score": 0.575,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.46788990825688076,
+          "recall": 0.5650969529085873,
+          "f1-score": 0.5119196988707654,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          59,
+          89,
+          109
+        ],
+        [
+          123,
+          276,
+          123
+        ],
+        [
+          84,
+          73,
+          204
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.49473684210526314,
+          "f1_macro": 0.42431947860628033
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.40789473684210525,
+          "f1_macro": 0.38900387715651585
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5157894736842106,
+          "f1_macro": 0.47974518180611375
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-03",
+      "algorithm": "RandomForest",
+      "family": "F0",
+      "matches": 1140,
+      "correct": 627,
+      "errors": 513,
+      "accuracy": 0.55,
+      "f1_macro": 0.4075735969959835,
+      "balanced_accuracy": 0.46759391926074506,
+      "log_loss": 0.9750025301500235,
+      "per_class": {
+        "Empate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.5933232169954477,
+          "recall": 0.7490421455938697,
+          "f1-score": 0.6621507197290432,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.49064449064449067,
+          "recall": 0.6537396121883656,
+          "f1-score": 0.5605700712589073,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          143,
+          114
+        ],
+        [
+          0,
+          391,
+          131
+        ],
+        [
+          0,
+          125,
+          236
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5342105263157895,
+          "f1_macro": 0.40170460117503365
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.5342105263157895,
+          "f1_macro": 0.38942695722356735
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5815789473684211,
+          "f1_macro": 0.42825487269931717
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-05",
+      "algorithm": "GaussianNB",
+      "family": "F0",
+      "matches": 1140,
+      "correct": 584,
+      "errors": 556,
+      "accuracy": 0.512280701754386,
+      "f1_macro": 0.46135398094481145,
+      "balanced_accuracy": 0.4683940636242652,
+      "log_loss": 3.1775714922905687,
+      "per_class": {
+        "Empate": {
+          "precision": 0.27225130890052357,
+          "recall": 0.20233463035019456,
+          "f1-score": 0.23214285714285715,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6203522504892368,
+          "recall": 0.60727969348659,
+          "f1-score": 0.6137463697967086,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.4908675799086758,
+          "recall": 0.5955678670360111,
+          "f1-score": 0.5381727158948686,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          52,
+          106,
+          99
+        ],
+        [
+          81,
+          317,
+          124
+        ],
+        [
+          58,
+          88,
+          215
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5236842105263158,
+          "f1_macro": 0.46194134737707565
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.5,
+          "f1_macro": 0.45825382313180335
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5131578947368421,
+          "f1_macro": 0.46082804922119003
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-06",
+      "algorithm": "DecisionTree",
+      "family": "F0",
+      "matches": 1140,
+      "correct": 567,
+      "errors": 573,
+      "accuracy": 0.49736842105263157,
+      "f1_macro": 0.40819949066887395,
+      "balanced_accuracy": 0.430380385458803,
+      "log_loss": 2.7613848866495427,
+      "per_class": {
+        "Empate": {
+          "precision": 0.30985915492957744,
+          "recall": 0.08560311284046693,
+          "f1-score": 0.13414634146341464,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.5668789808917197,
+          "recall": 0.6819923371647509,
+          "f1-score": 0.6191304347826087,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.42857142857142855,
+          "recall": 0.5235457063711911,
+          "f1-score": 0.4713216957605985,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          22,
+          132,
+          103
+        ],
+        [
+          17,
+          356,
+          149
+        ],
+        [
+          32,
+          140,
+          189
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5052631578947369,
+          "f1_macro": 0.43515934644034876
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.5,
+          "f1_macro": 0.41046921433127476
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.4868421052631579,
+          "f1_macro": 0.37514895631686035
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-07",
+      "algorithm": "KNN",
+      "family": "F0",
+      "matches": 1140,
+      "correct": 512,
+      "errors": 628,
+      "accuracy": 0.44912280701754387,
+      "f1_macro": 0.4076486904766165,
+      "balanced_accuracy": 0.40771283360335414,
+      "log_loss": 5.155636581546972,
+      "per_class": {
+        "Empate": {
+          "precision": 0.25190839694656486,
+          "recall": 0.25680933852140075,
+          "f1-score": 0.2543352601156069,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.5516637478108581,
+          "recall": 0.603448275862069,
+          "f1-score": 0.576395242451967,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.42671009771986973,
+          "recall": 0.3628808864265928,
+          "f1-score": 0.39221556886227543,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          66,
+          113,
+          78
+        ],
+        [
+          109,
+          315,
+          98
+        ],
+        [
+          87,
+          143,
+          131
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.3894736842105263,
+          "f1_macro": 0.35560872229612567
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4789473684210526,
+          "f1_macro": 0.42732915843416536
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.4789473684210526,
+          "f1_macro": 0.43989597325570085
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-08",
+      "algorithm": "LogisticRegression",
+      "family": "F1",
+      "matches": 1140,
+      "correct": 557,
+      "errors": 583,
+      "accuracy": 0.4885964912280702,
+      "f1_macro": 0.4387930533385021,
+      "balanced_accuracy": 0.45166979925538914,
+      "log_loss": 1.029818140778705,
+      "per_class": {
+        "Empate": {
+          "precision": 0.23684210526315788,
+          "recall": 0.17509727626459143,
+          "f1-score": 0.20134228187919462,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6384439359267735,
+          "recall": 0.5344827586206896,
+          "f1-score": 0.5818561001042752,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.45419103313840153,
+          "recall": 0.6454293628808865,
+          "f1-score": 0.5331807780320366,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          45,
+          85,
+          127
+        ],
+        [
+          90,
+          279,
+          153
+        ],
+        [
+          55,
+          73,
+          233
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.47368421052631576,
+          "f1_macro": 0.4160247432306256
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4605263157894737,
+          "f1_macro": 0.4323728716225917
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.531578947368421,
+          "f1_macro": 0.4587596427458685
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-09",
+      "algorithm": "LogisticRegression",
+      "family": "F2",
+      "matches": 1140,
+      "correct": 553,
+      "errors": 587,
+      "accuracy": 0.4850877192982456,
+      "f1_macro": 0.4356588114328052,
+      "balanced_accuracy": 0.4433308278405142,
+      "log_loss": 1.0168969132660615,
+      "per_class": {
+        "Empate": {
+          "precision": 0.2009132420091324,
+          "recall": 0.17120622568093385,
+          "f1-score": 0.18487394957983194,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.630901287553648,
+          "recall": 0.5632183908045977,
+          "f1-score": 0.5951417004048583,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.4725274725274725,
+          "recall": 0.5955678670360111,
+          "f1-score": 0.5269607843137255,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          97,
+          116
+        ],
+        [
+          104,
+          294,
+          124
+        ],
+        [
+          71,
+          75,
+          215
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.48947368421052634,
+          "f1_macro": 0.4116717006017982
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4394736842105263,
+          "f1_macro": 0.4103196085766892
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5263157894736842,
+          "f1_macro": 0.47360596516505155
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-10",
+      "algorithm": "LogisticRegression",
+      "family": "F5",
+      "matches": 1140,
+      "correct": 553,
+      "errors": 587,
+      "accuracy": 0.4850877192982456,
+      "f1_macro": 0.4356588114328052,
+      "balanced_accuracy": 0.4433308278405142,
+      "log_loss": 1.0168969132660615,
+      "per_class": {
+        "Empate": {
+          "precision": 0.2009132420091324,
+          "recall": 0.17120622568093385,
+          "f1-score": 0.18487394957983194,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.630901287553648,
+          "recall": 0.5632183908045977,
+          "f1-score": 0.5951417004048583,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.4725274725274725,
+          "recall": 0.5955678670360111,
+          "f1-score": 0.5269607843137255,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          97,
+          116
+        ],
+        [
+          104,
+          294,
+          124
+        ],
+        [
+          71,
+          75,
+          215
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.48947368421052634,
+          "f1_macro": 0.4116717006017982
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4394736842105263,
+          "f1_macro": 0.4103196085766892
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5263157894736842,
+          "f1_macro": 0.47360596516505155
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-11",
+      "algorithm": "LogisticRegression",
+      "family": "F7",
+      "matches": 1140,
+      "correct": 569,
+      "errors": 571,
+      "accuracy": 0.49912280701754386,
+      "f1_macro": 0.45218101676449396,
+      "balanced_accuracy": 0.4530126283252895,
+      "log_loss": 1.022800741866429,
+      "per_class": {
+        "Empate": {
+          "precision": 0.216,
+          "recall": 0.21011673151750973,
+          "f1-score": 0.21301775147928995,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.626204238921002,
+          "recall": 0.6226053639846744,
+          "f1-score": 0.6243996157540826,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.5121293800539084,
+          "recall": 0.5263157894736842,
+          "f1-score": 0.5191256830601093,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          54,
+          111,
+          92
+        ],
+        [
+          108,
+          325,
+          89
+        ],
+        [
+          88,
+          83,
+          190
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5447368421052632,
+          "f1_macro": 0.4112926547137074
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4236842105263158,
+          "f1_macro": 0.3957398402899059
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5289473684210526,
+          "f1_macro": 0.4994652406417112
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-13",
+      "algorithm": "RandomForest",
+      "family": "F1",
+      "matches": 1140,
+      "correct": 594,
+      "errors": 546,
+      "accuracy": 0.5210526315789473,
+      "f1_macro": 0.4608210409183832,
+      "balanced_accuracy": 0.4731256058021052,
+      "log_loss": 0.9955549411536343,
+      "per_class": {
+        "Empate": {
+          "precision": 0.2606060606060606,
+          "recall": 0.16731517509727625,
+          "f1-score": 0.2037914691943128,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6356435643564357,
+          "recall": 0.6149425287356322,
+          "f1-score": 0.6251217137293087,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.48936170212765956,
+          "recall": 0.6371191135734072,
+          "f1-score": 0.5535499398315282,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          104,
+          110
+        ],
+        [
+          71,
+          321,
+          130
+        ],
+        [
+          51,
+          80,
+          230
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5026315789473684,
+          "f1_macro": 0.4353783180824811
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.5078947368421053,
+          "f1_macro": 0.45783268568701646
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5526315789473685,
+          "f1_macro": 0.4851914229678398
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-14",
+      "algorithm": "RandomForest",
+      "family": "F2",
+      "matches": 1140,
+      "correct": 602,
+      "errors": 538,
+      "accuracy": 0.5280701754385965,
+      "f1_macro": 0.46945592020816673,
+      "balanced_accuracy": 0.4785896202227093,
+      "log_loss": 0.991233286642988,
+      "per_class": {
+        "Empate": {
+          "precision": 0.26256983240223464,
+          "recall": 0.1828793774319066,
+          "f1-score": 0.21559633027522937,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6403846153846153,
+          "recall": 0.6379310344827587,
+          "f1-score": 0.6391554702495201,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.5034013605442177,
+          "recall": 0.6149584487534626,
+          "f1-score": 0.5536159600997507,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          47,
+          105,
+          105
+        ],
+        [
+          75,
+          333,
+          114
+        ],
+        [
+          57,
+          82,
+          222
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5236842105263158,
+          "f1_macro": 0.47632222849614153
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4868421052631579,
+          "f1_macro": 0.4359428938701479
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5736842105263158,
+          "f1_macro": 0.4902455712149589
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-15",
+      "algorithm": "RandomForest",
+      "family": "F5",
+      "matches": 1140,
+      "correct": 602,
+      "errors": 538,
+      "accuracy": 0.5280701754385965,
+      "f1_macro": 0.46945592020816673,
+      "balanced_accuracy": 0.4785896202227093,
+      "log_loss": 0.9912332866429883,
+      "per_class": {
+        "Empate": {
+          "precision": 0.26256983240223464,
+          "recall": 0.1828793774319066,
+          "f1-score": 0.21559633027522937,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6403846153846153,
+          "recall": 0.6379310344827587,
+          "f1-score": 0.6391554702495201,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.5034013605442177,
+          "recall": 0.6149584487534626,
+          "f1-score": 0.5536159600997507,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          47,
+          105,
+          105
+        ],
+        [
+          75,
+          333,
+          114
+        ],
+        [
+          57,
+          82,
+          222
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5236842105263158,
+          "f1_macro": 0.47632222849614153
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.4868421052631579,
+          "f1_macro": 0.4359428938701479
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5736842105263158,
+          "f1_macro": 0.4902455712149589
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-16",
+      "algorithm": "RandomForest",
+      "family": "F7",
+      "matches": 1140,
+      "correct": 598,
+      "errors": 542,
+      "accuracy": 0.5245614035087719,
+      "f1_macro": 0.4571089358204808,
+      "balanced_accuracy": 0.47258357496589104,
+      "log_loss": 0.9910407502941984,
+      "per_class": {
+        "Empate": {
+          "precision": 0.25517241379310346,
+          "recall": 0.14396887159533073,
+          "f1-score": 0.18407960199004975,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6259541984732825,
+          "recall": 0.6283524904214559,
+          "f1-score": 0.627151051625239,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.49469214437367304,
+          "recall": 0.6454293628808865,
+          "f1-score": 0.5600961538461539,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          37,
+          111,
+          109
+        ],
+        [
+          65,
+          328,
+          129
+        ],
+        [
+          43,
+          85,
+          233
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.5210526315789473,
+          "f1_macro": 0.4399892328793104
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.48157894736842105,
+          "f1_macro": 0.43134914625874377
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5710526315789474,
+          "f1_macro": 0.492457107987411
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-21",
+      "algorithm": "GaussianNB",
+      "family": "F1",
+      "matches": 1140,
+      "correct": 586,
+      "errors": 554,
+      "accuracy": 0.5140350877192983,
+      "f1_macro": 0.4598882818746724,
+      "balanced_accuracy": 0.46741106963096435,
+      "log_loss": 3.113092395615717,
+      "per_class": {
+        "Empate": {
+          "precision": 0.26063829787234044,
+          "recall": 0.19066147859922178,
+          "f1-score": 0.2202247191011236,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6247582205029013,
+          "recall": 0.6187739463601533,
+          "f1-score": 0.6217516843118384,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.49195402298850577,
+          "recall": 0.592797783933518,
+          "f1-score": 0.5376884422110553,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          49,
+          107,
+          101
+        ],
+        [
+          79,
+          323,
+          120
+        ],
+        [
+          60,
+          87,
+          214
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.531578947368421,
+          "f1_macro": 0.48041778684218656
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.46842105263157896,
+          "f1_macro": 0.43423305516328775
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5421052631578948,
+          "f1_macro": 0.4504682592723635
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-23",
+      "algorithm": "DecisionTree",
+      "family": "F1",
+      "matches": 1140,
+      "correct": 550,
+      "errors": 590,
+      "accuracy": 0.4824561403508772,
+      "f1_macro": 0.46351361057243406,
+      "balanced_accuracy": 0.46632692536440973,
+      "log_loss": 1.3273762227178991,
+      "per_class": {
+        "Empate": {
+          "precision": 0.2915451895043732,
+          "recall": 0.38910505836575876,
+          "f1-score": 0.3333333333333333,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.6441860465116279,
+          "recall": 0.5306513409961686,
+          "f1-score": 0.5819327731092437,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.4713896457765668,
+          "recall": 0.4792243767313019,
+          "f1-score": 0.47527472527472525,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          100,
+          82,
+          75
+        ],
+        [
+          126,
+          277,
+          119
+        ],
+        [
+          117,
+          71,
+          173
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.45,
+          "f1_macro": 0.4458404781099217
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.49736842105263157,
+          "f1_macro": 0.44371545607218327
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.5,
+          "f1_macro": 0.4827815927560173
+        }
+      ]
+    },
+    {
+      "candidate_id": "O6-25",
+      "algorithm": "KNN",
+      "family": "F1",
+      "matches": 1140,
+      "correct": 567,
+      "errors": 573,
+      "accuracy": 0.49736842105263157,
+      "f1_macro": 0.421635529182699,
+      "balanced_accuracy": 0.43315550680299597,
+      "log_loss": 1.6285224683472321,
+      "per_class": {
+        "Empate": {
+          "precision": 0.2905982905982906,
+          "recall": 0.13229571984435798,
+          "f1-score": 0.18181818181818182,
+          "support": 257.0
+        },
+        "Local": {
+          "precision": 0.562111801242236,
+          "recall": 0.6934865900383141,
+          "f1-score": 0.6209262435677531,
+          "support": 522.0
+        },
+        "Visita": {
+          "precision": 0.45118733509234826,
+          "recall": 0.47368421052631576,
+          "f1-score": 0.46216216216216216,
+          "support": 361.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          34,
+          135,
+          88
+        ],
+        [
+          40,
+          362,
+          120
+        ],
+        [
+          43,
+          147,
+          171
+        ]
+      ],
+      "folds": [
+        {
+          "season": 2021,
+          "accuracy": 0.44473684210526315,
+          "f1_macro": 0.39369162065056457
+        },
+        {
+          "season": 2022,
+          "accuracy": 0.5157894736842106,
+          "f1_macro": 0.4323457203437117
+        },
+        {
+          "season": 2023,
+          "accuracy": 0.531578947368421,
+          "f1_macro": 0.4336213963913145
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[CmdletBinding()] param([switch]$RebuildImage)
+$ErrorActionPreference='Stop'; $root=(Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+$dir=Join-Path $root 'reports\experimental_phase_ml\o4d_validation'; $stamp=Get-Date -Format 'yyyyMMdd_HHmmss'; $report=Join-Path $dir "validation_$stamp.json"
+$fixture=Join-Path $env:TEMP "u5_o4d_fixture_$stamp"; $output=Join-Path $env:TEMP "u5_o4d_output_$stamp"
+$baseImage='u5-deterministic-ml:local'; $image='u5-deterministic-ml:o4d'
+$operational=@('models\baseline_most_frequent.joblib','models\decision_tree.joblib','models\gaussian_nb.joblib','models\knn.joblib','models\logistic_regression_balanced.joblib','models\logistic_regression_standard.joblib')
+New-Item -ItemType Directory -Force -Path $dir,$fixture,$output | Out-Null
+function Checked([string]$stage,[scriptblock]$command) { & $command; if($LASTEXITCODE -ne 0) { throw "Fallo en '$stage' (código $LASTEXITCODE)." } }
+function Hashes([string[]]$paths) { $r=@{}; foreach($relative in $paths) { $p=Join-Path $root $relative; if(Test-Path $p) {$r[$relative]=(Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash} }; $r }
+function Write-Utf8NoBom([string]$path,[string]$text) { [IO.File]::WriteAllText($path,$text,(New-Object Text.UTF8Encoding($false))) }
+try {
+ Push-Location $root
+ if(-not $RebuildImage) { throw 'Use -RebuildImage; impide validar la imagen O3-D antigua.' }
+ Checked 'rama git' { git branch --show-current | Out-Null }; if((git branch --show-current).Trim() -ne 'rick') { throw 'La rama activa debe ser rick.' }
+ Checked 'docker version' { docker version | Out-Null }; Checked 'contexto docker' { docker context show | Out-Null }; Checked 'imagen base local' { docker image inspect $baseImage | Out-Null }
+ $before=Hashes $operational
+ Checked 'reconstrucción offline O4-D' { docker build --pull=false --network=none -f docker/deterministic/Dockerfile.o4d -t $image docker/deterministic }
+ Checked 'imagen O4-D nueva' { docker image inspect $image | Out-Null }
+ Checked 'pytest' { .\venv\Scripts\python.exe -m pytest tests\test_orchestration_o2.py tests\test_docker_isolation_o3.py tests\test_deterministic_o3d.py tests\test_experimental_models.py tests\test_historical_runner_o4d.py -q }
+ $cases=@(@('D1_E4_internal','LogisticRegression'),@('D2_lineups','LightGBM'),@('D3_events','LightGBM'),@('D4_combined','LightGBM'),@('D5_tuning','RandomForest'),@('D5_tuning','LightGBM')); $phaseResults=@()
+ foreach($case in $cases) { Checked "fixture $($case[0])" { .\venv\Scripts\python.exe -m scripts.create_o4d_fixture --output $fixture --phase $case[0] --algorithm $case[1] }; Checked "runner $($case[0])/$($case[1])" { docker run --rm --pull=never --network none --read-only --cap-drop ALL --security-opt no-new-privileges --pids-limit 128 --memory 8g --cpus 6 --tmpfs /tmp:rw,noexec,nosuid,size=128m --mount "type=bind,src=$fixture,dst=/input,readonly" --mount "type=bind,src=$output,dst=/output" $image --input /input/fixture.parquet --manifest /input/fixture.manifest.json --output /output/result.json }; $resultPath=Join-Path $output 'result.json'; if(-not (Test-Path $resultPath)) { throw 'El runner no produjo result.json.' }; $result=Get-Content $resultPath -Raw | ConvertFrom-Json; if($result.phase -ne $case[0] -or $result.seasons -contains 2024) { throw 'Resultado histórico inválido.' }; $phaseResults += $result }
+ $bad=Get-Content (Join-Path $fixture 'fixture.manifest.json') -Raw | ConvertFrom-Json; $bad.seasons += 2024; $badPath=Join-Path $fixture 'reserved.manifest.json'; Write-Utf8NoBom $badPath ($bad|ConvertTo-Json -Depth 8)
+ $rejection=& { $ErrorActionPreference='Continue'; $PSNativeCommandUseErrorActionPreference=$false; & docker run --rm --pull=never --network none --read-only --cap-drop ALL --security-opt no-new-privileges --pids-limit 128 --memory 8g --cpus 6 --tmpfs /tmp:rw,noexec,nosuid,size=128m --mount "type=bind,src=$fixture,dst=/input,readonly" --mount "type=bind,src=$output,dst=/output" $image --input /input/fixture.parquet --manifest /input/reserved.manifest.json --output /output/reserved.json 2>&1 }; $rejectionCode=$LASTEXITCODE
+ if($rejectionCode -eq 0 -or (($rejection|Out-String) -notmatch 'reserved_or_invalid_season')) { throw 'La prueba negativa no fue rechazada específicamente por la política de temporadas reservadas.' }
+ Checked 'compuerta de descargas' { .\venv\Scripts\python.exe -m src.orchestration.orchestrator --deterministic-dry-run | Out-Null }
+ $after=Hashes $operational; if(($before|ConvertTo-Json -Compress) -ne ($after|ConvertTo-Json -Compress)) { throw 'Se modificó un modelo operativo.' }; $free=(Get-PSDrive C).Free; if($free -lt 12GB) { throw 'Espacio insuficiente.' }
+ $binding=@{image_id=(& docker image inspect $image --format '{{.Id}}');runner_sha256=(Get-FileHash docker\deterministic\deterministic_runner.py -Algorithm SHA256).Hash.ToLowerInvariant();service_sha256=(Get-FileHash src\orchestration\deterministic_service.py -Algorithm SHA256).Hash.ToLowerInvariant();snapshot_sha256=(Get-FileHash src\orchestration\historical_snapshot.py -Algorithm SHA256).Hash.ToLowerInvariant()}; $summary=[ordered]@{status='passed';stage='complete';at=(Get-Date).ToUniversalTime().ToString('o');branch='rick';base_image=$baseImage;image=$image;validation_binding=$binding;docker_pull='never';network='none';phase_results=$phaseResults;reserved_season_check=@{exit_code=$rejectionCode;reason='reserved_or_invalid_season';season=2024;passed=$true};operational_hashes=$after;disk_free_bytes=$free}; Write-Utf8NoBom $report ($summary|ConvertTo-Json -Depth 12); Write-Host "VALIDACION APROBADA: $report"
+} catch { $failure=[ordered]@{status='failed';stage=$_.Exception.Message;at=(Get-Date).ToUniversalTime().ToString('o')}; Write-Utf8NoBom $report ($failure|ConvertTo-Json); Write-Error "VALIDACION FALLIDA: $report :: $($_.Exception.Message)"; exit 1
+} finally { Pop-Location; Remove-Item -LiteralPath $fixture,$output -Recurse -Force -ErrorAction SilentlyContinue }

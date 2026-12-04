@@ -1,0 +1,2280 @@
+{
+  "generated_at_utc": "2026-11-30T04:32:30.999535+00:00",
+  "scope": "Snapshot 2019-2024 only; no 2025/2026 read.",
+  "e4_frozen_reference": {
+    "accuracy": 0.5316,
+    "f1_macro": 0.4302,
+    "features": 43
+  },
+  "selection": {
+    "development_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "window": 5,
+    "decay": 0.85,
+    "variant": {
+      "label": "P1_window_5_decay_0.85",
+      "chronological_folds": [
+        {
+          "label": "P1_window_5_decay_0.85_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 93,
+          "accuracy": 0.5237,
+          "f1_macro": 0.41,
+          "f1_weighted": 0.4687,
+          "log_loss": 1.132,
+          "confusion_matrix": [
+            [
+              2,
+              32,
+              54
+            ],
+            [
+              5,
+              103,
+              55
+            ],
+            [
+              2,
+              33,
+              94
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2222,
+              "recall": 0.0227,
+              "f1-score": 0.0412
+            },
+            "Local": {
+              "precision": 0.6131,
+              "recall": 0.6319,
+              "f1-score": 0.6224
+            },
+            "Visita": {
+              "precision": 0.4631,
+              "recall": 0.7287,
+              "f1-score": 0.5663
+            }
+          },
+          "seconds": 0.073,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1_window_5_decay_0.85_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 93,
+          "accuracy": 0.4711,
+          "f1_macro": 0.3794,
+          "f1_weighted": 0.4447,
+          "log_loss": 1.0909,
+          "confusion_matrix": [
+            [
+              10,
+              49,
+              28
+            ],
+            [
+              24,
+              133,
+              27
+            ],
+            [
+              23,
+              50,
+              36
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1754,
+              "recall": 0.1149,
+              "f1-score": 0.1389
+            },
+            "Local": {
+              "precision": 0.5733,
+              "recall": 0.7228,
+              "f1-score": 0.6394
+            },
+            "Visita": {
+              "precision": 0.3956,
+              "recall": 0.3303,
+              "f1-score": 0.36
+            }
+          },
+          "seconds": 0.109,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1_window_5_decay_0.85_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 93,
+          "accuracy": 0.5579,
+          "f1_macro": 0.4546,
+          "f1_weighted": 0.5188,
+          "log_loss": 0.9295,
+          "confusion_matrix": [
+            [
+              8,
+              49,
+              25
+            ],
+            [
+              13,
+              141,
+              21
+            ],
+            [
+              9,
+              51,
+              63
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2667,
+              "recall": 0.0976,
+              "f1-score": 0.1429
+            },
+            "Local": {
+              "precision": 0.5851,
+              "recall": 0.8057,
+              "f1-score": 0.6779
+            },
+            "Visita": {
+              "precision": 0.578,
+              "recall": 0.5122,
+              "f1-score": 0.5431
+            }
+          },
+          "seconds": 0.162,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5176,
+      "std_accuracy": 0.0357,
+      "mean_f1_macro": 0.4147
+    },
+    "accepted_blocks": [
+      "P1-D_continuity_depth",
+      "P1-E_concentration"
+    ]
+  },
+  "p1_blocks": [
+    {
+      "label": "P1-A_production",
+      "chronological_folds": [
+        {
+          "label": "P1-A_production_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.5105,
+          "f1_macro": 0.4045,
+          "f1_weighted": 0.4597,
+          "log_loss": 1.0611,
+          "confusion_matrix": [
+            [
+              3,
+              38,
+              47
+            ],
+            [
+              5,
+              105,
+              53
+            ],
+            [
+              3,
+              40,
+              86
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2727,
+              "recall": 0.0341,
+              "f1-score": 0.0606
+            },
+            "Local": {
+              "precision": 0.5738,
+              "recall": 0.6442,
+              "f1-score": 0.6069
+            },
+            "Visita": {
+              "precision": 0.4624,
+              "recall": 0.6667,
+              "f1-score": 0.546
+            }
+          },
+          "seconds": 0.066,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-A_production_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.4921,
+          "f1_macro": 0.3759,
+          "f1_weighted": 0.4496,
+          "log_loss": 1.0505,
+          "confusion_matrix": [
+            [
+              3,
+              48,
+              36
+            ],
+            [
+              17,
+              137,
+              30
+            ],
+            [
+              12,
+              50,
+              47
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.0938,
+              "recall": 0.0345,
+              "f1-score": 0.0504
+            },
+            "Local": {
+              "precision": 0.583,
+              "recall": 0.7446,
+              "f1-score": 0.6539
+            },
+            "Visita": {
+              "precision": 0.4159,
+              "recall": 0.4312,
+              "f1-score": 0.4234
+            }
+          },
+          "seconds": 0.077,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-A_production_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.5711,
+          "f1_macro": 0.4479,
+          "f1_weighted": 0.5198,
+          "log_loss": 0.9266,
+          "confusion_matrix": [
+            [
+              4,
+              47,
+              31
+            ],
+            [
+              11,
+              141,
+              23
+            ],
+            [
+              2,
+              49,
+              72
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2353,
+              "recall": 0.0488,
+              "f1-score": 0.0808
+            },
+            "Local": {
+              "precision": 0.5949,
+              "recall": 0.8057,
+              "f1-score": 0.6845
+            },
+            "Visita": {
+              "precision": 0.5714,
+              "recall": 0.5854,
+              "f1-score": 0.5783
+            }
+          },
+          "seconds": 0.106,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5246,
+      "std_accuracy": 0.0338,
+      "mean_f1_macro": 0.4094
+    },
+    {
+      "label": "P1-B_load_fatigue",
+      "chronological_folds": [
+        {
+          "label": "P1-B_load_fatigue_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 54,
+          "accuracy": 0.5132,
+          "f1_macro": 0.395,
+          "f1_weighted": 0.4531,
+          "log_loss": 1.0671,
+          "confusion_matrix": [
+            [
+              1,
+              38,
+              49
+            ],
+            [
+              3,
+              99,
+              61
+            ],
+            [
+              1,
+              33,
+              95
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2,
+              "recall": 0.0114,
+              "f1-score": 0.0215
+            },
+            "Local": {
+              "precision": 0.5824,
+              "recall": 0.6074,
+              "f1-score": 0.5946
+            },
+            "Visita": {
+              "precision": 0.4634,
+              "recall": 0.7364,
+              "f1-score": 0.5689
+            }
+          },
+          "seconds": 0.106,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-B_load_fatigue_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 54,
+          "accuracy": 0.4789,
+          "f1_macro": 0.3842,
+          "f1_weighted": 0.4503,
+          "log_loss": 1.0663,
+          "confusion_matrix": [
+            [
+              9,
+              53,
+              25
+            ],
+            [
+              27,
+              136,
+              21
+            ],
+            [
+              22,
+              50,
+              37
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1552,
+              "recall": 0.1034,
+              "f1-score": 0.1241
+            },
+            "Local": {
+              "precision": 0.569,
+              "recall": 0.7391,
+              "f1-score": 0.643
+            },
+            "Visita": {
+              "precision": 0.4458,
+              "recall": 0.3394,
+              "f1-score": 0.3854
+            }
+          },
+          "seconds": 0.099,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-B_load_fatigue_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 54,
+          "accuracy": 0.5842,
+          "f1_macro": 0.4507,
+          "f1_weighted": 0.5251,
+          "log_loss": 0.9198,
+          "confusion_matrix": [
+            [
+              4,
+              46,
+              32
+            ],
+            [
+              2,
+              149,
+              24
+            ],
+            [
+              3,
+              51,
+              69
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.4444,
+              "recall": 0.0488,
+              "f1-score": 0.0879
+            },
+            "Local": {
+              "precision": 0.6057,
+              "recall": 0.8514,
+              "f1-score": 0.7078
+            },
+            "Visita": {
+              "precision": 0.552,
+              "recall": 0.561,
+              "f1-score": 0.5565
+            }
+          },
+          "seconds": 0.12,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5254,
+      "std_accuracy": 0.0439,
+      "mean_f1_macro": 0.41
+    },
+    {
+      "label": "P1-C_discipline",
+      "chronological_folds": [
+        {
+          "label": "P1-C_discipline_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.4921,
+          "f1_macro": 0.3823,
+          "f1_weighted": 0.4389,
+          "log_loss": 1.0885,
+          "confusion_matrix": [
+            [
+              1,
+              31,
+              56
+            ],
+            [
+              7,
+              92,
+              64
+            ],
+            [
+              3,
+              32,
+              94
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.0909,
+              "recall": 0.0114,
+              "f1-score": 0.0202
+            },
+            "Local": {
+              "precision": 0.5935,
+              "recall": 0.5644,
+              "f1-score": 0.5786
+            },
+            "Visita": {
+              "precision": 0.4393,
+              "recall": 0.7287,
+              "f1-score": 0.5481
+            }
+          },
+          "seconds": 0.038,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-C_discipline_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.4684,
+          "f1_macro": 0.3647,
+          "f1_weighted": 0.4367,
+          "log_loss": 1.0607,
+          "confusion_matrix": [
+            [
+              5,
+              49,
+              33
+            ],
+            [
+              24,
+              134,
+              26
+            ],
+            [
+              21,
+              49,
+              39
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1,
+              "recall": 0.0575,
+              "f1-score": 0.073
+            },
+            "Local": {
+              "precision": 0.5776,
+              "recall": 0.7283,
+              "f1-score": 0.6442
+            },
+            "Visita": {
+              "precision": 0.398,
+              "recall": 0.3578,
+              "f1-score": 0.3768
+            }
+          },
+          "seconds": 0.066,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-C_discipline_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.5842,
+          "f1_macro": 0.4609,
+          "f1_weighted": 0.5307,
+          "log_loss": 0.9193,
+          "confusion_matrix": [
+            [
+              5,
+              48,
+              29
+            ],
+            [
+              4,
+              143,
+              28
+            ],
+            [
+              2,
+              47,
+              74
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.4545,
+              "recall": 0.061,
+              "f1-score": 0.1075
+            },
+            "Local": {
+              "precision": 0.6008,
+              "recall": 0.8171,
+              "f1-score": 0.6925
+            },
+            "Visita": {
+              "precision": 0.5649,
+              "recall": 0.6016,
+              "f1-score": 0.5827
+            }
+          },
+          "seconds": 0.072,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5149,
+      "std_accuracy": 0.0499,
+      "mean_f1_macro": 0.4026
+    },
+    {
+      "label": "P1-D_continuity_depth",
+      "chronological_folds": [
+        {
+          "label": "P1-D_continuity_depth_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 49,
+          "accuracy": 0.5079,
+          "f1_macro": 0.3928,
+          "f1_weighted": 0.4525,
+          "log_loss": 1.0695,
+          "confusion_matrix": [
+            [
+              1,
+              34,
+              53
+            ],
+            [
+              4,
+              102,
+              57
+            ],
+            [
+              4,
+              35,
+              90
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1111,
+              "recall": 0.0114,
+              "f1-score": 0.0206
+            },
+            "Local": {
+              "precision": 0.5965,
+              "recall": 0.6258,
+              "f1-score": 0.6108
+            },
+            "Visita": {
+              "precision": 0.45,
+              "recall": 0.6977,
+              "f1-score": 0.5471
+            }
+          },
+          "seconds": 0.039,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-D_continuity_depth_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 49,
+          "accuracy": 0.4816,
+          "f1_macro": 0.3775,
+          "f1_weighted": 0.4449,
+          "log_loss": 1.0543,
+          "confusion_matrix": [
+            [
+              4,
+              50,
+              33
+            ],
+            [
+              19,
+              129,
+              36
+            ],
+            [
+              11,
+              48,
+              50
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1176,
+              "recall": 0.046,
+              "f1-score": 0.0661
+            },
+            "Local": {
+              "precision": 0.5683,
+              "recall": 0.7011,
+              "f1-score": 0.6277
+            },
+            "Visita": {
+              "precision": 0.4202,
+              "recall": 0.4587,
+              "f1-score": 0.4386
+            }
+          },
+          "seconds": 0.075,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-D_continuity_depth_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 49,
+          "accuracy": 0.5947,
+          "f1_macro": 0.4572,
+          "f1_weighted": 0.5331,
+          "log_loss": 0.9215,
+          "confusion_matrix": [
+            [
+              3,
+              47,
+              32
+            ],
+            [
+              2,
+              145,
+              28
+            ],
+            [
+              1,
+              44,
+              78
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.5,
+              "recall": 0.0366,
+              "f1-score": 0.0682
+            },
+            "Local": {
+              "precision": 0.6144,
+              "recall": 0.8286,
+              "f1-score": 0.7056
+            },
+            "Visita": {
+              "precision": 0.5652,
+              "recall": 0.6341,
+              "f1-score": 0.5977
+            }
+          },
+          "seconds": 0.109,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5281,
+      "std_accuracy": 0.0483,
+      "mean_f1_macro": 0.4092
+    },
+    {
+      "label": "P1-E_concentration",
+      "chronological_folds": [
+        {
+          "label": "P1-E_concentration_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.5237,
+          "f1_macro": 0.4198,
+          "f1_weighted": 0.4734,
+          "log_loss": 1.0893,
+          "confusion_matrix": [
+            [
+              4,
+              38,
+              46
+            ],
+            [
+              5,
+              104,
+              54
+            ],
+            [
+              2,
+              36,
+              91
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.3636,
+              "recall": 0.0455,
+              "f1-score": 0.0808
+            },
+            "Local": {
+              "precision": 0.5843,
+              "recall": 0.638,
+              "f1-score": 0.61
+            },
+            "Visita": {
+              "precision": 0.4764,
+              "recall": 0.7054,
+              "f1-score": 0.5687
+            }
+          },
+          "seconds": 0.071,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-E_concentration_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.4895,
+          "f1_macro": 0.3784,
+          "f1_weighted": 0.4499,
+          "log_loss": 1.0638,
+          "confusion_matrix": [
+            [
+              4,
+              49,
+              34
+            ],
+            [
+              15,
+              135,
+              34
+            ],
+            [
+              14,
+              48,
+              47
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1212,
+              "recall": 0.046,
+              "f1-score": 0.0667
+            },
+            "Local": {
+              "precision": 0.5819,
+              "recall": 0.7337,
+              "f1-score": 0.649
+            },
+            "Visita": {
+              "precision": 0.4087,
+              "recall": 0.4312,
+              "f1-score": 0.4196
+            }
+          },
+          "seconds": 0.091,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-E_concentration_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 55,
+          "accuracy": 0.5789,
+          "f1_macro": 0.4573,
+          "f1_weighted": 0.5275,
+          "log_loss": 0.9188,
+          "confusion_matrix": [
+            [
+              5,
+              45,
+              32
+            ],
+            [
+              5,
+              141,
+              29
+            ],
+            [
+              3,
+              46,
+              74
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.3846,
+              "recall": 0.061,
+              "f1-score": 0.1053
+            },
+            "Local": {
+              "precision": 0.6078,
+              "recall": 0.8057,
+              "f1-score": 0.6929
+            },
+            "Visita": {
+              "precision": 0.5481,
+              "recall": 0.6016,
+              "f1-score": 0.5736
+            }
+          },
+          "seconds": 0.076,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5307,
+      "std_accuracy": 0.0368,
+      "mean_f1_macro": 0.4185
+    }
+  ],
+  "p1_combined": {
+    "label": "P1-F_combined_approved_blocks",
+    "chronological_folds": [
+      {
+        "label": "P1-F_combined_approved_blocks_to_2021",
+        "train_rows": 760,
+        "validation_rows": 380,
+        "features": 61,
+        "accuracy": 0.5211,
+        "f1_macro": 0.4061,
+        "f1_weighted": 0.4638,
+        "log_loss": 1.093,
+        "confusion_matrix": [
+          [
+            2,
+            38,
+            48
+          ],
+          [
+            3,
+            105,
+            55
+          ],
+          [
+            1,
+            37,
+            91
+          ]
+        ],
+        "per_class": {
+          "Empate": {
+            "precision": 0.3333,
+            "recall": 0.0227,
+            "f1-score": 0.0426
+          },
+          "Local": {
+            "precision": 0.5833,
+            "recall": 0.6442,
+            "f1-score": 0.6122
+          },
+          "Visita": {
+            "precision": 0.4691,
+            "recall": 0.7054,
+            "f1-score": 0.5635
+          }
+        },
+        "seconds": 0.056,
+        "prediction_coverage": 1.0
+      },
+      {
+        "label": "P1-F_combined_approved_blocks_to_2022",
+        "train_rows": 1140,
+        "validation_rows": 380,
+        "features": 61,
+        "accuracy": 0.4842,
+        "f1_macro": 0.3836,
+        "f1_weighted": 0.4509,
+        "log_loss": 1.0711,
+        "confusion_matrix": [
+          [
+            7,
+            49,
+            31
+          ],
+          [
+            16,
+            134,
+            34
+          ],
+          [
+            17,
+            49,
+            43
+          ]
+        ],
+        "per_class": {
+          "Empate": {
+            "precision": 0.175,
+            "recall": 0.0805,
+            "f1-score": 0.1102
+          },
+          "Local": {
+            "precision": 0.5776,
+            "recall": 0.7283,
+            "f1-score": 0.6442
+          },
+          "Visita": {
+            "precision": 0.3981,
+            "recall": 0.3945,
+            "f1-score": 0.3963
+          }
+        },
+        "seconds": 0.066,
+        "prediction_coverage": 1.0
+      },
+      {
+        "label": "P1-F_combined_approved_blocks_to_2023",
+        "train_rows": 1520,
+        "validation_rows": 380,
+        "features": 61,
+        "accuracy": 0.5711,
+        "f1_macro": 0.4473,
+        "f1_weighted": 0.5191,
+        "log_loss": 0.9212,
+        "confusion_matrix": [
+          [
+            4,
+            47,
+            31
+          ],
+          [
+            8,
+            140,
+            27
+          ],
+          [
+            3,
+            47,
+            73
+          ]
+        ],
+        "per_class": {
+          "Empate": {
+            "precision": 0.2667,
+            "recall": 0.0488,
+            "f1-score": 0.0825
+          },
+          "Local": {
+            "precision": 0.5983,
+            "recall": 0.8,
+            "f1-score": 0.6846
+          },
+          "Visita": {
+            "precision": 0.5573,
+            "recall": 0.5935,
+            "f1-score": 0.5748
+          }
+        },
+        "seconds": 0.081,
+        "prediction_coverage": 1.0
+      }
+    ],
+    "mean_accuracy": 0.5255,
+    "std_accuracy": 0.0356,
+    "mean_f1_macro": 0.4123
+  },
+  "p1_g_hyperparameter_search": [
+    {
+      "label": "P1-G_logistic_C0.03",
+      "chronological_folds": [
+        {
+          "label": "P1-G_logistic_C0.03_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5237,
+          "f1_macro": 0.4144,
+          "f1_weighted": 0.4701,
+          "log_loss": 1.0386,
+          "confusion_matrix": [
+            [
+              3,
+              35,
+              50
+            ],
+            [
+              3,
+              102,
+              58
+            ],
+            [
+              2,
+              33,
+              94
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.375,
+              "recall": 0.0341,
+              "f1-score": 0.0625
+            },
+            "Local": {
+              "precision": 0.6,
+              "recall": 0.6258,
+              "f1-score": 0.6126
+            },
+            "Visita": {
+              "precision": 0.4653,
+              "recall": 0.7287,
+              "f1-score": 0.568
+            }
+          },
+          "seconds": 0.037,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_logistic_C0.03_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4947,
+          "f1_macro": 0.3864,
+          "f1_weighted": 0.4563,
+          "log_loss": 1.0238,
+          "confusion_matrix": [
+            [
+              5,
+              48,
+              34
+            ],
+            [
+              13,
+              135,
+              36
+            ],
+            [
+              14,
+              47,
+              48
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1562,
+              "recall": 0.0575,
+              "f1-score": 0.084
+            },
+            "Local": {
+              "precision": 0.587,
+              "recall": 0.7337,
+              "f1-score": 0.6522
+            },
+            "Visita": {
+              "precision": 0.4068,
+              "recall": 0.4404,
+              "f1-score": 0.4229
+            }
+          },
+          "seconds": 0.071,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_logistic_C0.03_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5789,
+          "f1_macro": 0.4431,
+          "f1_weighted": 0.5183,
+          "log_loss": 0.9189,
+          "confusion_matrix": [
+            [
+              3,
+              45,
+              34
+            ],
+            [
+              2,
+              144,
+              29
+            ],
+            [
+              1,
+              49,
+              73
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.5,
+              "recall": 0.0366,
+              "f1-score": 0.0682
+            },
+            "Local": {
+              "precision": 0.605,
+              "recall": 0.8229,
+              "f1-score": 0.6973
+            },
+            "Visita": {
+              "precision": 0.5368,
+              "recall": 0.5935,
+              "f1-score": 0.5637
+            }
+          },
+          "seconds": 0.059,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5324,
+      "std_accuracy": 0.0349,
+      "mean_f1_macro": 0.4146
+    },
+    {
+      "label": "P1-G_logistic_C0.3",
+      "chronological_folds": [
+        {
+          "label": "P1-G_logistic_C0.3_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5211,
+          "f1_macro": 0.4065,
+          "f1_weighted": 0.4642,
+          "log_loss": 1.0745,
+          "confusion_matrix": [
+            [
+              2,
+              39,
+              47
+            ],
+            [
+              3,
+              105,
+              55
+            ],
+            [
+              2,
+              36,
+              91
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2857,
+              "recall": 0.0227,
+              "f1-score": 0.0421
+            },
+            "Local": {
+              "precision": 0.5833,
+              "recall": 0.6442,
+              "f1-score": 0.6122
+            },
+            "Visita": {
+              "precision": 0.4715,
+              "recall": 0.7054,
+              "f1-score": 0.5652
+            }
+          },
+          "seconds": 0.045,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_logistic_C0.3_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4895,
+          "f1_macro": 0.389,
+          "f1_weighted": 0.4557,
+          "log_loss": 1.0571,
+          "confusion_matrix": [
+            [
+              7,
+              48,
+              32
+            ],
+            [
+              16,
+              134,
+              34
+            ],
+            [
+              15,
+              49,
+              45
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1842,
+              "recall": 0.0805,
+              "f1-score": 0.112
+            },
+            "Local": {
+              "precision": 0.5801,
+              "recall": 0.7283,
+              "f1-score": 0.6458
+            },
+            "Visita": {
+              "precision": 0.4054,
+              "recall": 0.4128,
+              "f1-score": 0.4091
+            }
+          },
+          "seconds": 0.062,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_logistic_C0.3_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5711,
+          "f1_macro": 0.4473,
+          "f1_weighted": 0.5191,
+          "log_loss": 0.9211,
+          "confusion_matrix": [
+            [
+              4,
+              47,
+              31
+            ],
+            [
+              8,
+              140,
+              27
+            ],
+            [
+              3,
+              47,
+              73
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2667,
+              "recall": 0.0488,
+              "f1-score": 0.0825
+            },
+            "Local": {
+              "precision": 0.5983,
+              "recall": 0.8,
+              "f1-score": 0.6846
+            },
+            "Visita": {
+              "precision": 0.5573,
+              "recall": 0.5935,
+              "f1-score": 0.5748
+            }
+          },
+          "seconds": 0.073,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.5272,
+      "std_accuracy": 0.0336,
+      "mean_f1_macro": 0.4143
+    },
+    {
+      "label": "P1-G_logistic_balanced",
+      "chronological_folds": [
+        {
+          "label": "P1-G_logistic_balanced_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4921,
+          "f1_macro": 0.4294,
+          "f1_weighted": 0.473,
+          "log_loss": 1.0881,
+          "confusion_matrix": [
+            [
+              11,
+              28,
+              49
+            ],
+            [
+              18,
+              94,
+              51
+            ],
+            [
+              17,
+              30,
+              82
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2391,
+              "recall": 0.125,
+              "f1-score": 0.1642
+            },
+            "Local": {
+              "precision": 0.6184,
+              "recall": 0.5767,
+              "f1-score": 0.5968
+            },
+            "Visita": {
+              "precision": 0.4505,
+              "recall": 0.6357,
+              "f1-score": 0.5273
+            }
+          },
+          "seconds": 0.072,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_logistic_balanced_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4105,
+          "f1_macro": 0.3804,
+          "f1_weighted": 0.4265,
+          "log_loss": 1.1129,
+          "confusion_matrix": [
+            [
+              21,
+              37,
+              29
+            ],
+            [
+              63,
+              96,
+              25
+            ],
+            [
+              44,
+              26,
+              39
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1641,
+              "recall": 0.2414,
+              "f1-score": 0.1953
+            },
+            "Local": {
+              "precision": 0.6038,
+              "recall": 0.5217,
+              "f1-score": 0.5598
+            },
+            "Visita": {
+              "precision": 0.4194,
+              "recall": 0.3578,
+              "f1-score": 0.3861
+            }
+          },
+          "seconds": 0.094,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_logistic_balanced_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5237,
+          "f1_macro": 0.4843,
+          "f1_weighted": 0.5284,
+          "log_loss": 0.9528,
+          "confusion_matrix": [
+            [
+              24,
+              30,
+              28
+            ],
+            [
+              39,
+              110,
+              26
+            ],
+            [
+              30,
+              28,
+              65
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2581,
+              "recall": 0.2927,
+              "f1-score": 0.2743
+            },
+            "Local": {
+              "precision": 0.6548,
+              "recall": 0.6286,
+              "f1-score": 0.6414
+            },
+            "Visita": {
+              "precision": 0.5462,
+              "recall": 0.5285,
+              "f1-score": 0.5372
+            }
+          },
+          "seconds": 0.12,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.4754,
+      "std_accuracy": 0.0477,
+      "mean_f1_macro": 0.4314
+    },
+    {
+      "label": "P1-G_gaussian_nb",
+      "chronological_folds": [
+        {
+          "label": "P1-G_gaussian_nb_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5105,
+          "f1_macro": 0.4242,
+          "f1_weighted": 0.47,
+          "log_loss": 4.3474,
+          "confusion_matrix": [
+            [
+              7,
+              39,
+              42
+            ],
+            [
+              5,
+              101,
+              57
+            ],
+            [
+              3,
+              40,
+              86
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.4667,
+              "recall": 0.0795,
+              "f1-score": 0.1359
+            },
+            "Local": {
+              "precision": 0.5611,
+              "recall": 0.6196,
+              "f1-score": 0.5889
+            },
+            "Visita": {
+              "precision": 0.4649,
+              "recall": 0.6667,
+              "f1-score": 0.5478
+            }
+          },
+          "seconds": 0.055,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_gaussian_nb_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4632,
+          "f1_macro": 0.4113,
+          "f1_weighted": 0.455,
+          "log_loss": 3.8125,
+          "confusion_matrix": [
+            [
+              14,
+              38,
+              35
+            ],
+            [
+              29,
+              100,
+              55
+            ],
+            [
+              17,
+              30,
+              62
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2333,
+              "recall": 0.1609,
+              "f1-score": 0.1905
+            },
+            "Local": {
+              "precision": 0.5952,
+              "recall": 0.5435,
+              "f1-score": 0.5682
+            },
+            "Visita": {
+              "precision": 0.4079,
+              "recall": 0.5688,
+              "f1-score": 0.4751
+            }
+          },
+          "seconds": 0.06,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_gaussian_nb_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5184,
+          "f1_macro": 0.4839,
+          "f1_weighted": 0.5206,
+          "log_loss": 3.0139,
+          "confusion_matrix": [
+            [
+              25,
+              31,
+              26
+            ],
+            [
+              32,
+              101,
+              42
+            ],
+            [
+              27,
+              25,
+              71
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2976,
+              "recall": 0.3049,
+              "f1-score": 0.3012
+            },
+            "Local": {
+              "precision": 0.6433,
+              "recall": 0.5771,
+              "f1-score": 0.6084
+            },
+            "Visita": {
+              "precision": 0.5108,
+              "recall": 0.5772,
+              "f1-score": 0.542
+            }
+          },
+          "seconds": 0.064,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.4974,
+      "std_accuracy": 0.0244,
+      "mean_f1_macro": 0.4398
+    },
+    {
+      "label": "P1-G_tree",
+      "chronological_folds": [
+        {
+          "label": "P1-G_tree_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5053,
+          "f1_macro": 0.4497,
+          "f1_weighted": 0.4901,
+          "log_loss": 2.2907,
+          "confusion_matrix": [
+            [
+              15,
+              38,
+              35
+            ],
+            [
+              16,
+              103,
+              44
+            ],
+            [
+              23,
+              32,
+              74
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2778,
+              "recall": 0.1705,
+              "f1-score": 0.2113
+            },
+            "Local": {
+              "precision": 0.5954,
+              "recall": 0.6319,
+              "f1-score": 0.6131
+            },
+            "Visita": {
+              "precision": 0.4837,
+              "recall": 0.5736,
+              "f1-score": 0.5248
+            }
+          },
+          "seconds": 0.065,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_tree_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4632,
+          "f1_macro": 0.3832,
+          "f1_weighted": 0.4355,
+          "log_loss": 1.2484,
+          "confusion_matrix": [
+            [
+              6,
+              32,
+              49
+            ],
+            [
+              19,
+              100,
+              65
+            ],
+            [
+              2,
+              37,
+              70
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2222,
+              "recall": 0.069,
+              "f1-score": 0.1053
+            },
+            "Local": {
+              "precision": 0.5917,
+              "recall": 0.5435,
+              "f1-score": 0.5666
+            },
+            "Visita": {
+              "precision": 0.3804,
+              "recall": 0.6422,
+              "f1-score": 0.4778
+            }
+          },
+          "seconds": 0.056,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_tree_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5079,
+          "f1_macro": 0.4133,
+          "f1_weighted": 0.4805,
+          "log_loss": 1.2765,
+          "confusion_matrix": [
+            [
+              6,
+              36,
+              40
+            ],
+            [
+              11,
+              122,
+              42
+            ],
+            [
+              20,
+              38,
+              65
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1622,
+              "recall": 0.0732,
+              "f1-score": 0.1008
+            },
+            "Local": {
+              "precision": 0.6224,
+              "recall": 0.6971,
+              "f1-score": 0.6577
+            },
+            "Visita": {
+              "precision": 0.4422,
+              "recall": 0.5285,
+              "f1-score": 0.4815
+            }
+          },
+          "seconds": 0.066,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.4921,
+      "std_accuracy": 0.0205,
+      "mean_f1_macro": 0.4154
+    },
+    {
+      "label": "P1-G_knn",
+      "chronological_folds": [
+        {
+          "label": "P1-G_knn_to_2021",
+          "train_rows": 760,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4447,
+          "f1_macro": 0.3937,
+          "f1_weighted": 0.4301,
+          "log_loss": 1.3745,
+          "confusion_matrix": [
+            [
+              12,
+              47,
+              29
+            ],
+            [
+              22,
+              90,
+              51
+            ],
+            [
+              21,
+              41,
+              67
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.2182,
+              "recall": 0.1364,
+              "f1-score": 0.1678
+            },
+            "Local": {
+              "precision": 0.5056,
+              "recall": 0.5521,
+              "f1-score": 0.5279
+            },
+            "Visita": {
+              "precision": 0.4558,
+              "recall": 0.5194,
+              "f1-score": 0.4855
+            }
+          },
+          "seconds": 0.105,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_knn_to_2022",
+          "train_rows": 1140,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.4684,
+          "f1_macro": 0.3829,
+          "f1_weighted": 0.4438,
+          "log_loss": 1.0566,
+          "confusion_matrix": [
+            [
+              9,
+              46,
+              32
+            ],
+            [
+              21,
+              125,
+              38
+            ],
+            [
+              16,
+              49,
+              44
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.1957,
+              "recall": 0.1034,
+              "f1-score": 0.1353
+            },
+            "Local": {
+              "precision": 0.5682,
+              "recall": 0.6793,
+              "f1-score": 0.6188
+            },
+            "Visita": {
+              "precision": 0.386,
+              "recall": 0.4037,
+              "f1-score": 0.3946
+            }
+          },
+          "seconds": 0.036,
+          "prediction_coverage": 1.0
+        },
+        {
+          "label": "P1-G_knn_to_2023",
+          "train_rows": 1520,
+          "validation_rows": 380,
+          "features": 61,
+          "accuracy": 0.5447,
+          "f1_macro": 0.4679,
+          "f1_weighted": 0.519,
+          "log_loss": 1.4216,
+          "confusion_matrix": [
+            [
+              14,
+              47,
+              21
+            ],
+            [
+              17,
+              133,
+              25
+            ],
+            [
+              10,
+              53,
+              60
+            ]
+          ],
+          "per_class": {
+            "Empate": {
+              "precision": 0.3415,
+              "recall": 0.1707,
+              "f1-score": 0.2276
+            },
+            "Local": {
+              "precision": 0.5708,
+              "recall": 0.76,
+              "f1-score": 0.652
+            },
+            "Visita": {
+              "precision": 0.566,
+              "recall": 0.4878,
+              "f1-score": 0.524
+            }
+          },
+          "seconds": 0.04,
+          "prediction_coverage": 1.0
+        }
+      ],
+      "mean_accuracy": 0.4859,
+      "std_accuracy": 0.0427,
+      "mean_f1_macro": 0.4148
+    }
+  ],
+  "frozen_2024": {
+    "E4": {
+      "label": "E4",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 43,
+      "accuracy": 0.5316,
+      "f1_macro": 0.4302,
+      "f1_weighted": 0.4744,
+      "log_loss": 0.9974,
+      "confusion_matrix": [
+        [
+          6,
+          61,
+          26
+        ],
+        [
+          2,
+          127,
+          26
+        ],
+        [
+          2,
+          61,
+          69
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.6,
+          "recall": 0.0645,
+          "f1-score": 0.1165
+        },
+        "Local": {
+          "precision": 0.51,
+          "recall": 0.8194,
+          "f1-score": 0.6287
+        },
+        "Visita": {
+          "precision": 0.5702,
+          "recall": 0.5227,
+          "f1-score": 0.5455
+        }
+      },
+      "seconds": 0.133,
+      "prediction_coverage": 1.0
+    },
+    "P1_selected": {
+      "label": "P1_selected_logistic_C0.03",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 61,
+      "accuracy": 0.5289,
+      "f1_macro": 0.432,
+      "f1_weighted": 0.4754,
+      "log_loss": 1.0026,
+      "confusion_matrix": [
+        [
+          7,
+          58,
+          28
+        ],
+        [
+          2,
+          127,
+          26
+        ],
+        [
+          6,
+          59,
+          67
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.4667,
+          "recall": 0.0753,
+          "f1-score": 0.1296
+        },
+        "Local": {
+          "precision": 0.5205,
+          "recall": 0.8194,
+          "f1-score": 0.6366
+        },
+        "Visita": {
+          "precision": 0.5537,
+          "recall": 0.5076,
+          "f1-score": 0.5296
+        }
+      },
+      "seconds": 0.083,
+      "prediction_coverage": 1.0
+    },
+    "P1-A_production": {
+      "label": "P1-A_production",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 55,
+      "accuracy": 0.5026,
+      "f1_macro": 0.3935,
+      "f1_weighted": 0.4412,
+      "log_loss": 1.0125,
+      "confusion_matrix": [
+        [
+          3,
+          64,
+          26
+        ],
+        [
+          5,
+          125,
+          25
+        ],
+        [
+          4,
+          65,
+          63
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.25,
+          "recall": 0.0323,
+          "f1-score": 0.0571
+        },
+        "Local": {
+          "precision": 0.4921,
+          "recall": 0.8065,
+          "f1-score": 0.6112
+        },
+        "Visita": {
+          "precision": 0.5526,
+          "recall": 0.4773,
+          "f1-score": 0.5122
+        }
+      },
+      "seconds": 0.129,
+      "prediction_coverage": 1.0
+    },
+    "P1-B_load_fatigue": {
+      "label": "P1-B_load_fatigue",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 54,
+      "accuracy": 0.5132,
+      "f1_macro": 0.4123,
+      "f1_weighted": 0.4557,
+      "log_loss": 1.0028,
+      "confusion_matrix": [
+        [
+          6,
+          63,
+          24
+        ],
+        [
+          3,
+          129,
+          23
+        ],
+        [
+          4,
+          68,
+          60
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.4615,
+          "recall": 0.0645,
+          "f1-score": 0.1132
+        },
+        "Local": {
+          "precision": 0.4962,
+          "recall": 0.8323,
+          "f1-score": 0.6217
+        },
+        "Visita": {
+          "precision": 0.5607,
+          "recall": 0.4545,
+          "f1-score": 0.5021
+        }
+      },
+      "seconds": 0.086,
+      "prediction_coverage": 1.0
+    },
+    "P1-C_discipline": {
+      "label": "P1-C_discipline",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 55,
+      "accuracy": 0.5474,
+      "f1_macro": 0.4385,
+      "f1_weighted": 0.4858,
+      "log_loss": 0.9986,
+      "confusion_matrix": [
+        [
+          5,
+          60,
+          28
+        ],
+        [
+          1,
+          129,
+          25
+        ],
+        [
+          2,
+          56,
+          74
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.625,
+          "recall": 0.0538,
+          "f1-score": 0.099
+        },
+        "Local": {
+          "precision": 0.5265,
+          "recall": 0.8323,
+          "f1-score": 0.645
+        },
+        "Visita": {
+          "precision": 0.5827,
+          "recall": 0.5606,
+          "f1-score": 0.5714
+        }
+      },
+      "seconds": 0.085,
+      "prediction_coverage": 1.0
+    },
+    "P1-D_continuity_depth": {
+      "label": "P1-D_continuity_depth",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 49,
+      "accuracy": 0.5132,
+      "f1_macro": 0.4034,
+      "f1_weighted": 0.4522,
+      "log_loss": 0.9971,
+      "confusion_matrix": [
+        [
+          3,
+          62,
+          28
+        ],
+        [
+          5,
+          125,
+          25
+        ],
+        [
+          5,
+          60,
+          67
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.2308,
+          "recall": 0.0323,
+          "f1-score": 0.0566
+        },
+        "Local": {
+          "precision": 0.5061,
+          "recall": 0.8065,
+          "f1-score": 0.6219
+        },
+        "Visita": {
+          "precision": 0.5583,
+          "recall": 0.5076,
+          "f1-score": 0.5317
+        }
+      },
+      "seconds": 0.089,
+      "prediction_coverage": 1.0
+    },
+    "P1-E_concentration": {
+      "label": "P1-E_concentration",
+      "train_rows": 1900,
+      "validation_rows": 380,
+      "features": 55,
+      "accuracy": 0.5316,
+      "f1_macro": 0.4345,
+      "f1_weighted": 0.4781,
+      "log_loss": 1.009,
+      "confusion_matrix": [
+        [
+          7,
+          59,
+          27
+        ],
+        [
+          4,
+          128,
+          23
+        ],
+        [
+          5,
+          60,
+          67
+        ]
+      ],
+      "per_class": {
+        "Empate": {
+          "precision": 0.4375,
+          "recall": 0.0753,
+          "f1-score": 0.1284
+        },
+        "Local": {
+          "precision": 0.5182,
+          "recall": 0.8258,
+          "f1-score": 0.6368
+        },
+        "Visita": {
+          "precision": 0.5726,
+          "recall": 0.5076,
+          "f1-score": 0.5382
+        }
+      },
+      "seconds": 0.126,
+      "prediction_coverage": 1.0
+    }
+  },
+  "p1_h_flaml": {
+    "status": "completed",
+    "estimators_requested": [
+      "lrl1",
+      "lrl2"
+    ],
+    "estimator": "lrl2",
+    "config": {
+      "C": 1.0
+    },
+    "time_budget_seconds": 12,
+    "seed": 42,
+    "features": 61,
+    "accuracy_2024": 0.5211,
+    "f1_macro_2024": 0.4304,
+    "log_loss_2024": 1.01
+  },
+  "feature_counts": {
+    "e4": 43,
+    "combined": 61,
+    "P1-A_production": 12,
+    "P1-B_load_fatigue": 11,
+    "P1-C_discipline": 12,
+    "P1-D_continuity_depth": 6,
+    "P1-E_concentration": 12
+  },
+  "guardrails": {
+    "no_api_calls": true,
+    "no_2025_or_2026": true,
+    "n_jobs": 1,
+    "operational_models_unchanged": true
+  }
+}

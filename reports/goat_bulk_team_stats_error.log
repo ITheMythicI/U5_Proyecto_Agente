@@ -1,0 +1,570 @@
+2026-11-29 18:31:45,139 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b001_37485_37509 (página 1, cursor None)
+2026-11-29 18:31:45,148 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b001_37485_37509 | Página 1 | cursor=None
+2026-11-29 18:31:45,149 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:31:46,305 [INFO] Finalizada paginación de team_match_stats_s2019_b001_37485_37509 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:31:46,329 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b002_37510_37534 (página 1, cursor None)
+2026-11-29 18:31:46,333 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b002_37510_37534 | Página 1 | cursor=None
+2026-11-29 18:31:46,333 [INFO] Rate limiter: esperando 11.31s...
+2026-11-29 18:31:57,648 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:31:58,256 [INFO] Finalizada paginación de team_match_stats_s2019_b002_37510_37534 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:31:58,279 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b003_37535_37559 (página 1, cursor None)
+2026-11-29 18:31:58,285 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b003_37535_37559 | Página 1 | cursor=None
+2026-11-29 18:31:58,285 [INFO] Rate limiter: esperando 11.88s...
+2026-11-29 18:32:10,162 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:32:10,862 [INFO] Finalizada paginación de team_match_stats_s2019_b003_37535_37559 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:32:10,884 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b004_37560_37584 (página 1, cursor None)
+2026-11-29 18:32:10,891 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b004_37560_37584 | Página 1 | cursor=None
+2026-11-29 18:32:10,892 [INFO] Rate limiter: esperando 11.77s...
+2026-11-29 18:32:22,661 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:32:23,468 [INFO] Finalizada paginación de team_match_stats_s2019_b004_37560_37584 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:32:23,499 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b005_37585_37609 (página 1, cursor None)
+2026-11-29 18:32:23,505 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b005_37585_37609 | Página 1 | cursor=None
+2026-11-29 18:32:23,505 [INFO] Rate limiter: esperando 11.66s...
+2026-11-29 18:32:35,164 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:32:36,050 [INFO] Finalizada paginación de team_match_stats_s2019_b005_37585_37609 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:32:36,067 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b006_37610_37634 (página 1, cursor None)
+2026-11-29 18:32:36,070 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b006_37610_37634 | Página 1 | cursor=None
+2026-11-29 18:32:36,071 [INFO] Rate limiter: esperando 11.59s...
+2026-11-29 18:32:47,665 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:32:48,282 [INFO] Finalizada paginación de team_match_stats_s2019_b006_37610_37634 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:32:48,296 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b007_37635_37659 (página 1, cursor None)
+2026-11-29 18:32:48,298 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b007_37635_37659 | Página 1 | cursor=None
+2026-11-29 18:32:48,298 [INFO] Rate limiter: esperando 11.88s...
+2026-11-29 18:33:00,175 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:33:00,653 [INFO] Finalizada paginación de team_match_stats_s2019_b007_37635_37659 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:33:00,670 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b008_37660_37684 (página 1, cursor None)
+2026-11-29 18:33:00,673 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b008_37660_37684 | Página 1 | cursor=None
+2026-11-29 18:33:00,673 [INFO] Rate limiter: esperando 12.00s...
+2026-11-29 18:33:12,675 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:33:13,524 [INFO] Finalizada paginación de team_match_stats_s2019_b008_37660_37684 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:33:13,544 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b009_37685_37709 (página 1, cursor None)
+2026-11-29 18:33:13,550 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b009_37685_37709 | Página 1 | cursor=None
+2026-11-29 18:33:13,550 [INFO] Rate limiter: esperando 11.62s...
+2026-11-29 18:33:25,177 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:33:25,402 [INFO] Finalizada paginación de team_match_stats_s2019_b009_37685_37709 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:33:25,446 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b010_37710_37734 (página 1, cursor None)
+2026-11-29 18:33:25,451 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b010_37710_37734 | Página 1 | cursor=None
+2026-11-29 18:33:25,453 [INFO] Rate limiter: esperando 12.22s...
+2026-11-29 18:33:37,672 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:33:37,931 [INFO] Finalizada paginación de team_match_stats_s2019_b010_37710_37734 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:33:37,944 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b011_37735_37759 (página 1, cursor None)
+2026-11-29 18:33:37,948 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b011_37735_37759 | Página 1 | cursor=None
+2026-11-29 18:33:37,948 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:33:50,183 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:33:50,363 [INFO] Finalizada paginación de team_match_stats_s2019_b011_37735_37759 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:33:50,389 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b012_37760_3726506 (página 1, cursor None)
+2026-11-29 18:33:50,397 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b012_37760_3726506 | Página 1 | cursor=None
+2026-11-29 18:33:50,398 [INFO] Rate limiter: esperando 12.28s...
+2026-11-29 18:34:02,681 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:34:03,198 [INFO] Finalizada paginación de team_match_stats_s2019_b012_37760_3726506 (cursor nulo). Total registros: 26, páginas: 1
+2026-11-29 18:34:03,231 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b013_3726507_3726531 (página 1, cursor None)
+2026-11-29 18:34:03,236 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b013_3726507_3726531 | Página 1 | cursor=None
+2026-11-29 18:34:03,237 [INFO] Rate limiter: esperando 11.94s...
+2026-11-29 18:34:15,175 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:34:16,246 [INFO] Finalizada paginación de team_match_stats_s2019_b013_3726507_3726531 (cursor nulo). Total registros: 0, páginas: 1
+2026-11-29 18:34:16,290 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b014_3726532_3726556 (página 1, cursor None)
+2026-11-29 18:34:16,297 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b014_3726532_3726556 | Página 1 | cursor=None
+2026-11-29 18:34:16,297 [INFO] Rate limiter: esperando 11.38s...
+2026-11-29 18:34:27,673 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:34:27,879 [INFO] Finalizada paginación de team_match_stats_s2019_b014_3726532_3726556 (cursor nulo). Total registros: 0, páginas: 1
+2026-11-29 18:34:27,917 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b015_3726557_3726581 (página 1, cursor None)
+2026-11-29 18:34:27,921 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b015_3726557_3726581 | Página 1 | cursor=None
+2026-11-29 18:34:27,921 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:34:40,173 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:34:40,346 [INFO] Finalizada paginación de team_match_stats_s2019_b015_3726557_3726581 (cursor nulo). Total registros: 0, páginas: 1
+2026-11-29 18:34:40,370 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2019_b016_3726582_3726586 (página 1, cursor None)
+2026-11-29 18:34:40,376 [INFO] GET /team_match_stats | Tarea team_match_stats_s2019_b016_3726582_3726586 | Página 1 | cursor=None
+2026-11-29 18:34:40,376 [INFO] Rate limiter: esperando 12.30s...
+2026-11-29 18:34:52,675 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:34:52,850 [INFO] Finalizada paginación de team_match_stats_s2019_b016_3726582_3726586 (cursor nulo). Total registros: 0, páginas: 1
+2026-11-29 18:34:52,865 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b001_3078_3102 (página 1, cursor None)
+2026-11-29 18:34:52,867 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b001_3078_3102 | Página 1 | cursor=None
+2026-11-29 18:34:52,868 [INFO] Rate limiter: esperando 12.31s...
+2026-11-29 18:35:05,181 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:35:05,588 [INFO] Finalizada paginación de team_match_stats_s2020_b001_3078_3102 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:35:05,606 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b002_3103_3127 (página 1, cursor None)
+2026-11-29 18:35:05,611 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b002_3103_3127 | Página 1 | cursor=None
+2026-11-29 18:35:05,611 [INFO] Rate limiter: esperando 12.06s...
+2026-11-29 18:35:17,675 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:35:18,727 [INFO] Finalizada paginación de team_match_stats_s2020_b002_3103_3127 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:35:18,745 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b003_3128_3152 (página 1, cursor None)
+2026-11-29 18:35:18,748 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b003_3128_3152 | Página 1 | cursor=None
+2026-11-29 18:35:18,748 [INFO] Rate limiter: esperando 11.44s...
+2026-11-29 18:35:30,187 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:35:30,386 [INFO] Finalizada paginación de team_match_stats_s2020_b003_3128_3152 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:35:30,407 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b004_3153_3177 (página 1, cursor None)
+2026-11-29 18:35:30,412 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b004_3153_3177 | Página 1 | cursor=None
+2026-11-29 18:35:30,412 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:35:42,679 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:35:42,985 [INFO] Finalizada paginación de team_match_stats_s2020_b004_3153_3177 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:35:43,009 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b005_3178_3202 (página 1, cursor None)
+2026-11-29 18:35:43,020 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b005_3178_3202 | Página 1 | cursor=None
+2026-11-29 18:35:43,020 [INFO] Rate limiter: esperando 12.16s...
+2026-11-29 18:35:55,179 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:35:55,505 [INFO] Finalizada paginación de team_match_stats_s2020_b005_3178_3202 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:35:55,524 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b006_3203_3227 (página 1, cursor None)
+2026-11-29 18:35:55,527 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b006_3203_3227 | Página 1 | cursor=None
+2026-11-29 18:35:55,527 [INFO] Rate limiter: esperando 12.16s...
+2026-11-29 18:36:07,684 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:36:08,227 [INFO] Finalizada paginación de team_match_stats_s2020_b006_3203_3227 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:36:08,241 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b007_3228_3252 (página 1, cursor None)
+2026-11-29 18:36:08,243 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b007_3228_3252 | Página 1 | cursor=None
+2026-11-29 18:36:08,243 [INFO] Rate limiter: esperando 11.94s...
+2026-11-29 18:36:20,182 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:36:20,597 [INFO] Finalizada paginación de team_match_stats_s2020_b007_3228_3252 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:36:20,614 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b008_3253_3277 (página 1, cursor None)
+2026-11-29 18:36:20,617 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b008_3253_3277 | Página 1 | cursor=None
+2026-11-29 18:36:20,617 [INFO] Rate limiter: esperando 12.06s...
+2026-11-29 18:36:32,680 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:36:32,878 [INFO] Finalizada paginación de team_match_stats_s2020_b008_3253_3277 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:36:32,891 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b009_3278_3302 (página 1, cursor None)
+2026-11-29 18:36:32,897 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b009_3278_3302 | Página 1 | cursor=None
+2026-11-29 18:36:32,897 [INFO] Rate limiter: esperando 12.30s...
+2026-11-29 18:36:45,196 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:36:45,382 [INFO] Finalizada paginación de team_match_stats_s2020_b009_3278_3302 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:36:45,412 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b010_3303_3327 (página 1, cursor None)
+2026-11-29 18:36:45,418 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b010_3303_3327 | Página 1 | cursor=None
+2026-11-29 18:36:45,418 [INFO] Rate limiter: esperando 12.28s...
+2026-11-29 18:36:57,701 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:36:57,996 [INFO] Finalizada paginación de team_match_stats_s2020_b010_3303_3327 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:36:58,019 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b011_3328_3352 (página 1, cursor None)
+2026-11-29 18:36:58,025 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b011_3328_3352 | Página 1 | cursor=None
+2026-11-29 18:36:58,025 [INFO] Rate limiter: esperando 12.17s...
+2026-11-29 18:37:10,198 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:37:10,886 [INFO] Finalizada paginación de team_match_stats_s2020_b011_3328_3352 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:37:10,918 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b012_3353_3377 (página 1, cursor None)
+2026-11-29 18:37:10,928 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b012_3353_3377 | Página 1 | cursor=None
+2026-11-29 18:37:10,928 [INFO] Rate limiter: esperando 11.78s...
+2026-11-29 18:37:22,711 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:37:22,974 [INFO] Finalizada paginación de team_match_stats_s2020_b012_3353_3377 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:37:23,000 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b013_3378_3402 (página 1, cursor None)
+2026-11-29 18:37:23,006 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b013_3378_3402 | Página 1 | cursor=None
+2026-11-29 18:37:23,007 [INFO] Rate limiter: esperando 12.20s...
+2026-11-29 18:37:35,212 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:37:35,496 [INFO] Finalizada paginación de team_match_stats_s2020_b013_3378_3402 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:37:35,514 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b014_3403_3427 (página 1, cursor None)
+2026-11-29 18:37:35,521 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b014_3403_3427 | Página 1 | cursor=None
+2026-11-29 18:37:35,521 [INFO] Rate limiter: esperando 12.19s...
+2026-11-29 18:37:47,711 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:37:47,990 [INFO] Finalizada paginación de team_match_stats_s2020_b014_3403_3427 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:37:48,009 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b015_3428_3452 (página 1, cursor None)
+2026-11-29 18:37:48,014 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b015_3428_3452 | Página 1 | cursor=None
+2026-11-29 18:37:48,014 [INFO] Rate limiter: esperando 12.19s...
+2026-11-29 18:38:00,204 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:38:00,433 [INFO] Finalizada paginación de team_match_stats_s2020_b015_3428_3452 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:38:00,461 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2020_b016_3453_3457 (página 1, cursor None)
+2026-11-29 18:38:00,468 [INFO] GET /team_match_stats | Tarea team_match_stats_s2020_b016_3453_3457 | Página 1 | cursor=None
+2026-11-29 18:38:00,468 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:38:12,705 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:38:12,921 [INFO] Finalizada paginación de team_match_stats_s2020_b016_3453_3457 (cursor nulo). Total registros: 10, páginas: 1
+2026-11-29 18:38:12,939 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b001_4649_4673 (página 1, cursor None)
+2026-11-29 18:38:12,943 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b001_4649_4673 | Página 1 | cursor=None
+2026-11-29 18:38:12,943 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:38:25,211 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:38:25,404 [INFO] Finalizada paginación de team_match_stats_s2021_b001_4649_4673 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:38:25,422 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b002_4674_4698 (página 1, cursor None)
+2026-11-29 18:38:25,425 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b002_4674_4698 | Página 1 | cursor=None
+2026-11-29 18:38:25,426 [INFO] Rate limiter: esperando 12.28s...
+2026-11-29 18:38:37,708 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:38:38,023 [INFO] Finalizada paginación de team_match_stats_s2021_b002_4674_4698 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:38:38,048 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b003_4699_4723 (página 1, cursor None)
+2026-11-29 18:38:38,052 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b003_4699_4723 | Página 1 | cursor=None
+2026-11-29 18:38:38,053 [INFO] Rate limiter: esperando 12.16s...
+2026-11-29 18:38:50,211 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:38:50,418 [INFO] Finalizada paginación de team_match_stats_s2021_b003_4699_4723 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:38:50,444 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b004_4724_4748 (página 1, cursor None)
+2026-11-29 18:38:50,451 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b004_4724_4748 | Página 1 | cursor=None
+2026-11-29 18:38:50,451 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:39:02,719 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:39:03,160 [INFO] Finalizada paginación de team_match_stats_s2021_b004_4724_4748 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:39:03,181 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b005_4749_4773 (página 1, cursor None)
+2026-11-29 18:39:03,187 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b005_4749_4773 | Página 1 | cursor=None
+2026-11-29 18:39:03,187 [INFO] Rate limiter: esperando 12.03s...
+2026-11-29 18:39:15,219 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:39:15,452 [INFO] Finalizada paginación de team_match_stats_s2021_b005_4749_4773 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:39:15,489 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b006_4774_4798 (página 1, cursor None)
+2026-11-29 18:39:15,492 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b006_4774_4798 | Página 1 | cursor=None
+2026-11-29 18:39:15,492 [INFO] Rate limiter: esperando 12.22s...
+2026-11-29 18:39:27,713 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:39:27,916 [INFO] Finalizada paginación de team_match_stats_s2021_b006_4774_4798 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:39:27,947 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b007_4799_4823 (página 1, cursor None)
+2026-11-29 18:39:27,952 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b007_4799_4823 | Página 1 | cursor=None
+2026-11-29 18:39:27,953 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:39:40,220 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:39:40,439 [INFO] Finalizada paginación de team_match_stats_s2021_b007_4799_4823 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:39:40,467 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b008_4824_4848 (página 1, cursor None)
+2026-11-29 18:39:40,475 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b008_4824_4848 | Página 1 | cursor=None
+2026-11-29 18:39:40,475 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:39:52,711 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:39:52,900 [INFO] Finalizada paginación de team_match_stats_s2021_b008_4824_4848 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:39:52,937 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b009_4849_4873 (página 1, cursor None)
+2026-11-29 18:39:52,944 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b009_4849_4873 | Página 1 | cursor=None
+2026-11-29 18:39:52,944 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:40:05,212 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:40:07,449 [INFO] Finalizada paginación de team_match_stats_s2021_b009_4849_4873 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:40:07,473 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b010_4874_4898 (página 1, cursor None)
+2026-11-29 18:40:07,478 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b010_4874_4898 | Página 1 | cursor=None
+2026-11-29 18:40:07,478 [INFO] Rate limiter: esperando 10.23s...
+2026-11-29 18:40:17,714 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:40:18,386 [INFO] Finalizada paginación de team_match_stats_s2021_b010_4874_4898 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:40:18,410 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b011_4899_4923 (página 1, cursor None)
+2026-11-29 18:40:18,415 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b011_4899_4923 | Página 1 | cursor=None
+2026-11-29 18:40:18,415 [INFO] Rate limiter: esperando 11.80s...
+2026-11-29 18:40:30,214 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:40:30,408 [INFO] Finalizada paginación de team_match_stats_s2021_b011_4899_4923 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:40:30,430 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b012_4924_4948 (página 1, cursor None)
+2026-11-29 18:40:30,435 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b012_4924_4948 | Página 1 | cursor=None
+2026-11-29 18:40:30,435 [INFO] Rate limiter: esperando 12.28s...
+2026-11-29 18:40:42,718 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:40:42,967 [INFO] Finalizada paginación de team_match_stats_s2021_b012_4924_4948 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:40:42,985 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b013_4949_4973 (página 1, cursor None)
+2026-11-29 18:40:42,992 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b013_4949_4973 | Página 1 | cursor=None
+2026-11-29 18:40:42,993 [INFO] Rate limiter: esperando 12.22s...
+2026-11-29 18:40:55,213 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:40:55,411 [INFO] Finalizada paginación de team_match_stats_s2021_b013_4949_4973 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:40:55,429 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b014_4974_4998 (página 1, cursor None)
+2026-11-29 18:40:55,434 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b014_4974_4998 | Página 1 | cursor=None
+2026-11-29 18:40:55,434 [INFO] Rate limiter: esperando 12.28s...
+2026-11-29 18:41:07,716 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:41:08,107 [INFO] Finalizada paginación de team_match_stats_s2021_b014_4974_4998 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:41:08,134 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b015_4999_5023 (página 1, cursor None)
+2026-11-29 18:41:08,140 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b015_4999_5023 | Página 1 | cursor=None
+2026-11-29 18:41:08,141 [INFO] Rate limiter: esperando 12.08s...
+2026-11-29 18:41:20,221 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:41:20,405 [INFO] Finalizada paginación de team_match_stats_s2021_b015_4999_5023 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:41:20,435 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2021_b016_5024_5028 (página 1, cursor None)
+2026-11-29 18:41:20,442 [INFO] GET /team_match_stats | Tarea team_match_stats_s2021_b016_5024_5028 | Página 1 | cursor=None
+2026-11-29 18:41:20,443 [INFO] Rate limiter: esperando 12.28s...
+2026-11-29 18:41:32,726 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:41:32,891 [INFO] Finalizada paginación de team_match_stats_s2021_b016_5024_5028 (cursor nulo). Total registros: 10, páginas: 1
+2026-11-29 18:41:32,910 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b001_6220_6244 (página 1, cursor None)
+2026-11-29 18:41:32,914 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b001_6220_6244 | Página 1 | cursor=None
+2026-11-29 18:41:32,915 [INFO] Rate limiter: esperando 12.31s...
+2026-11-29 18:41:45,230 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:41:45,455 [INFO] Finalizada paginación de team_match_stats_s2022_b001_6220_6244 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:41:45,475 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b002_6245_6269 (página 1, cursor None)
+2026-11-29 18:41:45,479 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b002_6245_6269 | Página 1 | cursor=None
+2026-11-29 18:41:45,479 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:41:57,732 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:41:57,953 [INFO] Finalizada paginación de team_match_stats_s2022_b002_6245_6269 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:41:57,969 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b003_6270_6294 (página 1, cursor None)
+2026-11-29 18:41:57,974 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b003_6270_6294 | Página 1 | cursor=None
+2026-11-29 18:41:57,974 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:42:10,242 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:42:10,613 [INFO] Finalizada paginación de team_match_stats_s2022_b003_6270_6294 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:42:10,638 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b004_6295_6319 (página 1, cursor None)
+2026-11-29 18:42:10,643 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b004_6295_6319 | Página 1 | cursor=None
+2026-11-29 18:42:10,643 [INFO] Rate limiter: esperando 12.09s...
+2026-11-29 18:42:22,739 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:42:22,927 [INFO] Finalizada paginación de team_match_stats_s2022_b004_6295_6319 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:42:22,946 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b005_6320_6344 (página 1, cursor None)
+2026-11-29 18:42:22,949 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b005_6320_6344 | Página 1 | cursor=None
+2026-11-29 18:42:22,950 [INFO] Rate limiter: esperando 12.30s...
+2026-11-29 18:42:35,248 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:42:35,453 [INFO] Finalizada paginación de team_match_stats_s2022_b005_6320_6344 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:42:35,472 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b006_6345_6369 (página 1, cursor None)
+2026-11-29 18:42:35,476 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b006_6345_6369 | Página 1 | cursor=None
+2026-11-29 18:42:35,476 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:42:47,745 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:42:47,992 [INFO] Finalizada paginación de team_match_stats_s2022_b006_6345_6369 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:42:48,052 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b007_6370_6394 (página 1, cursor None)
+2026-11-29 18:42:48,065 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b007_6370_6394 | Página 1 | cursor=None
+2026-11-29 18:42:48,066 [INFO] Rate limiter: esperando 12.17s...
+2026-11-29 18:43:00,240 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:43:00,492 [INFO] Finalizada paginación de team_match_stats_s2022_b007_6370_6394 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:43:00,516 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b008_6395_6419 (página 1, cursor None)
+2026-11-29 18:43:00,521 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b008_6395_6419 | Página 1 | cursor=None
+2026-11-29 18:43:00,521 [INFO] Rate limiter: esperando 12.22s...
+2026-11-29 18:43:12,742 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:43:13,035 [INFO] Finalizada paginación de team_match_stats_s2022_b008_6395_6419 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:43:13,060 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b009_6420_6444 (página 1, cursor None)
+2026-11-29 18:43:13,067 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b009_6420_6444 | Página 1 | cursor=None
+2026-11-29 18:43:13,068 [INFO] Rate limiter: esperando 12.17s...
+2026-11-29 18:43:25,241 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:43:25,468 [INFO] Finalizada paginación de team_match_stats_s2022_b009_6420_6444 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:43:25,497 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b010_6445_6469 (página 1, cursor None)
+2026-11-29 18:43:25,510 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b010_6445_6469 | Página 1 | cursor=None
+2026-11-29 18:43:25,510 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:43:37,746 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:43:38,049 [INFO] Finalizada paginación de team_match_stats_s2022_b010_6445_6469 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:43:38,065 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b011_6470_6494 (página 1, cursor None)
+2026-11-29 18:43:38,069 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b011_6470_6494 | Página 1 | cursor=None
+2026-11-29 18:43:38,069 [INFO] Rate limiter: esperando 12.17s...
+2026-11-29 18:43:50,242 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:43:50,655 [INFO] Finalizada paginación de team_match_stats_s2022_b011_6470_6494 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:43:50,679 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b012_6495_6519 (página 1, cursor None)
+2026-11-29 18:43:50,686 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b012_6495_6519 | Página 1 | cursor=None
+2026-11-29 18:43:50,686 [INFO] Rate limiter: esperando 12.06s...
+2026-11-29 18:44:02,751 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:44:03,269 [INFO] Finalizada paginación de team_match_stats_s2022_b012_6495_6519 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:44:03,293 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b013_6520_6544 (página 1, cursor None)
+2026-11-29 18:44:03,298 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b013_6520_6544 | Página 1 | cursor=None
+2026-11-29 18:44:03,299 [INFO] Rate limiter: esperando 11.95s...
+2026-11-29 18:44:15,255 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:44:15,482 [INFO] Finalizada paginación de team_match_stats_s2022_b013_6520_6544 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:44:15,498 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b014_6545_6569 (página 1, cursor None)
+2026-11-29 18:44:15,502 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b014_6545_6569 | Página 1 | cursor=None
+2026-11-29 18:44:15,502 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:44:27,753 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:44:27,971 [INFO] Finalizada paginación de team_match_stats_s2022_b014_6545_6569 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:44:27,985 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b015_6570_6594 (página 1, cursor None)
+2026-11-29 18:44:27,989 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b015_6570_6594 | Página 1 | cursor=None
+2026-11-29 18:44:27,990 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:44:40,257 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:44:40,529 [INFO] Finalizada paginación de team_match_stats_s2022_b015_6570_6594 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:44:40,550 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2022_b016_6595_6599 (página 1, cursor None)
+2026-11-29 18:44:40,558 [INFO] GET /team_match_stats | Tarea team_match_stats_s2022_b016_6595_6599 | Página 1 | cursor=None
+2026-11-29 18:44:40,558 [INFO] Rate limiter: esperando 12.19s...
+2026-11-29 18:44:52,748 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:44:52,915 [INFO] Finalizada paginación de team_match_stats_s2022_b016_6595_6599 (cursor nulo). Total registros: 10, páginas: 1
+2026-11-29 18:44:52,946 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b001_7771_7795 (página 1, cursor None)
+2026-11-29 18:44:52,955 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b001_7771_7795 | Página 1 | cursor=None
+2026-11-29 18:44:52,955 [INFO] Rate limiter: esperando 12.30s...
+2026-11-29 18:45:05,254 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:45:08,552 [INFO] Finalizada paginación de team_match_stats_s2023_b001_7771_7795 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:45:08,589 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b002_7796_7820 (página 1, cursor None)
+2026-11-29 18:45:08,598 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b002_7796_7820 | Página 1 | cursor=None
+2026-11-29 18:45:08,599 [INFO] Rate limiter: esperando 9.16s...
+2026-11-29 18:45:17,757 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:45:19,421 [INFO] Finalizada paginación de team_match_stats_s2023_b002_7796_7820 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:45:19,444 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b003_7821_7845 (página 1, cursor None)
+2026-11-29 18:45:19,450 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b003_7821_7845 | Página 1 | cursor=None
+2026-11-29 18:45:19,450 [INFO] Rate limiter: esperando 10.80s...
+2026-11-29 18:45:30,248 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:45:30,886 [INFO] Finalizada paginación de team_match_stats_s2023_b003_7821_7845 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:45:30,907 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b004_7846_7870 (página 1, cursor None)
+2026-11-29 18:45:30,919 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b004_7846_7870 | Página 1 | cursor=None
+2026-11-29 18:45:30,919 [INFO] Rate limiter: esperando 11.83s...
+2026-11-29 18:45:42,750 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:45:43,201 [INFO] Finalizada paginación de team_match_stats_s2023_b004_7846_7870 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:45:43,228 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b005_7871_7895 (página 1, cursor None)
+2026-11-29 18:45:43,232 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b005_7871_7895 | Página 1 | cursor=None
+2026-11-29 18:45:43,232 [INFO] Rate limiter: esperando 12.02s...
+2026-11-29 18:45:55,250 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:45:55,540 [INFO] Finalizada paginación de team_match_stats_s2023_b005_7871_7895 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:45:55,570 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b006_7896_7920 (página 1, cursor None)
+2026-11-29 18:45:55,578 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b006_7896_7920 | Página 1 | cursor=None
+2026-11-29 18:45:55,578 [INFO] Rate limiter: esperando 12.17s...
+2026-11-29 18:46:07,752 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:46:08,316 [INFO] Finalizada paginación de team_match_stats_s2023_b006_7896_7920 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:46:08,339 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b007_7921_7945 (página 1, cursor None)
+2026-11-29 18:46:08,347 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b007_7921_7945 | Página 1 | cursor=None
+2026-11-29 18:46:08,347 [INFO] Rate limiter: esperando 11.91s...
+2026-11-29 18:46:20,256 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:46:20,668 [INFO] Finalizada paginación de team_match_stats_s2023_b007_7921_7945 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:46:20,702 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b008_7946_7970 (página 1, cursor None)
+2026-11-29 18:46:20,714 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b008_7946_7970 | Página 1 | cursor=None
+2026-11-29 18:46:20,714 [INFO] Rate limiter: esperando 12.05s...
+2026-11-29 18:46:32,763 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:46:32,965 [INFO] Finalizada paginación de team_match_stats_s2023_b008_7946_7970 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:46:32,979 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b009_7971_7995 (página 1, cursor None)
+2026-11-29 18:46:32,984 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b009_7971_7995 | Página 1 | cursor=None
+2026-11-29 18:46:32,984 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:46:45,252 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:46:45,690 [INFO] Finalizada paginación de team_match_stats_s2023_b009_7971_7995 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:46:45,705 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b010_7996_8020 (página 1, cursor None)
+2026-11-29 18:46:45,708 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b010_7996_8020 | Página 1 | cursor=None
+2026-11-29 18:46:45,709 [INFO] Rate limiter: esperando 12.05s...
+2026-11-29 18:46:57,757 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:46:57,982 [INFO] Finalizada paginación de team_match_stats_s2023_b010_7996_8020 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:46:58,009 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b011_8021_8045 (página 1, cursor None)
+2026-11-29 18:46:58,017 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b011_8021_8045 | Página 1 | cursor=None
+2026-11-29 18:46:58,017 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:47:10,253 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:47:11,281 [INFO] Finalizada paginación de team_match_stats_s2023_b011_8021_8045 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:47:11,304 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b012_8046_8070 (página 1, cursor None)
+2026-11-29 18:47:11,315 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b012_8046_8070 | Página 1 | cursor=None
+2026-11-29 18:47:11,315 [INFO] Rate limiter: esperando 11.44s...
+2026-11-29 18:47:22,754 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:47:22,923 [INFO] Finalizada paginación de team_match_stats_s2023_b012_8046_8070 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:47:22,939 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b013_8071_8095 (página 1, cursor None)
+2026-11-29 18:47:22,944 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b013_8071_8095 | Página 1 | cursor=None
+2026-11-29 18:47:22,944 [INFO] Rate limiter: esperando 12.31s...
+2026-11-29 18:47:35,258 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:47:35,490 [INFO] Finalizada paginación de team_match_stats_s2023_b013_8071_8095 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:47:35,511 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b014_8096_8120 (página 1, cursor None)
+2026-11-29 18:47:35,516 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b014_8096_8120 | Página 1 | cursor=None
+2026-11-29 18:47:35,516 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:47:47,767 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:47:47,982 [INFO] Finalizada paginación de team_match_stats_s2023_b014_8096_8120 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:47:47,997 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b015_8121_8145 (página 1, cursor None)
+2026-11-29 18:47:48,002 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b015_8121_8145 | Página 1 | cursor=None
+2026-11-29 18:47:48,002 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:48:00,269 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:48:00,480 [INFO] Finalizada paginación de team_match_stats_s2023_b015_8121_8145 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:48:00,495 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2023_b016_8146_8150 (página 1, cursor None)
+2026-11-29 18:48:00,501 [INFO] GET /team_match_stats | Tarea team_match_stats_s2023_b016_8146_8150 | Página 1 | cursor=None
+2026-11-29 18:48:00,501 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:48:12,768 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:48:12,992 [INFO] Finalizada paginación de team_match_stats_s2023_b016_8146_8150 (cursor nulo). Total registros: 10, páginas: 1
+2026-11-29 18:48:13,011 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b001_1_25 (página 1, cursor None)
+2026-11-29 18:48:13,015 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b001_1_25 | Página 1 | cursor=None
+2026-11-29 18:48:13,016 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:48:25,267 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:48:25,492 [INFO] Finalizada paginación de team_match_stats_s2024_b001_1_25 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:48:25,513 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b002_26_50 (página 1, cursor None)
+2026-11-29 18:48:25,518 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b002_26_50 | Página 1 | cursor=None
+2026-11-29 18:48:25,518 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:48:37,769 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:48:38,060 [INFO] Finalizada paginación de team_match_stats_s2024_b002_26_50 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:48:38,074 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b003_51_75 (página 1, cursor None)
+2026-11-29 18:48:38,079 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b003_51_75 | Página 1 | cursor=None
+2026-11-29 18:48:38,079 [INFO] Rate limiter: esperando 12.19s...
+2026-11-29 18:48:50,269 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:48:50,444 [INFO] Finalizada paginación de team_match_stats_s2024_b003_51_75 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:48:50,461 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b004_76_100 (página 1, cursor None)
+2026-11-29 18:48:50,466 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b004_76_100 | Página 1 | cursor=None
+2026-11-29 18:48:50,466 [INFO] Rate limiter: esperando 12.30s...
+2026-11-29 18:49:02,764 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:49:02,979 [INFO] Finalizada paginación de team_match_stats_s2024_b004_76_100 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:49:02,994 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b005_101_125 (página 1, cursor None)
+2026-11-29 18:49:02,999 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b005_101_125 | Página 1 | cursor=None
+2026-11-29 18:49:02,999 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:49:15,267 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:49:15,482 [INFO] Finalizada paginación de team_match_stats_s2024_b005_101_125 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:49:15,499 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b006_126_150 (página 1, cursor None)
+2026-11-29 18:49:15,502 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b006_126_150 | Página 1 | cursor=None
+2026-11-29 18:49:15,502 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:49:27,770 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:49:27,967 [INFO] Finalizada paginación de team_match_stats_s2024_b006_126_150 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:49:27,987 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b007_151_175 (página 1, cursor None)
+2026-11-29 18:49:27,992 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b007_151_175 | Página 1 | cursor=None
+2026-11-29 18:49:27,992 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:49:40,259 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:49:40,516 [INFO] Finalizada paginación de team_match_stats_s2024_b007_151_175 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:49:40,531 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b008_176_200 (página 1, cursor None)
+2026-11-29 18:49:40,536 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b008_176_200 | Página 1 | cursor=None
+2026-11-29 18:49:40,536 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:49:52,773 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:49:52,991 [INFO] Finalizada paginación de team_match_stats_s2024_b008_176_200 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:49:53,040 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b009_201_225 (página 1, cursor None)
+2026-11-29 18:49:53,050 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b009_201_225 | Página 1 | cursor=None
+2026-11-29 18:49:53,050 [INFO] Rate limiter: esperando 12.22s...
+2026-11-29 18:50:05,271 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:50:07,022 [INFO] Finalizada paginación de team_match_stats_s2024_b009_201_225 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:50:07,044 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b010_226_250 (página 1, cursor None)
+2026-11-29 18:50:07,049 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b010_226_250 | Página 1 | cursor=None
+2026-11-29 18:50:07,049 [INFO] Rate limiter: esperando 10.72s...
+2026-11-29 18:50:17,770 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:50:18,107 [INFO] Finalizada paginación de team_match_stats_s2024_b010_226_250 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:50:18,123 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b011_251_275 (página 1, cursor None)
+2026-11-29 18:50:18,129 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b011_251_275 | Página 1 | cursor=None
+2026-11-29 18:50:18,129 [INFO] Rate limiter: esperando 12.14s...
+2026-11-29 18:50:30,272 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:50:30,754 [INFO] Finalizada paginación de team_match_stats_s2024_b011_251_275 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:50:30,775 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b012_276_300 (página 1, cursor None)
+2026-11-29 18:50:30,780 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b012_276_300 | Página 1 | cursor=None
+2026-11-29 18:50:30,781 [INFO] Rate limiter: esperando 11.98s...
+2026-11-29 18:50:42,768 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:50:43,010 [INFO] Finalizada paginación de team_match_stats_s2024_b012_276_300 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:50:43,025 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b013_301_325 (página 1, cursor None)
+2026-11-29 18:50:43,030 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b013_301_325 | Página 1 | cursor=None
+2026-11-29 18:50:43,030 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:50:55,266 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:50:55,919 [INFO] Finalizada paginación de team_match_stats_s2024_b013_301_325 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:50:55,937 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b014_326_350 (página 1, cursor None)
+2026-11-29 18:50:55,941 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b014_326_350 | Página 1 | cursor=None
+2026-11-29 18:50:55,941 [INFO] Rate limiter: esperando 11.83s...
+2026-11-29 18:51:07,772 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:51:08,195 [INFO] Finalizada paginación de team_match_stats_s2024_b014_326_350 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:51:08,229 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b015_351_375 (página 1, cursor None)
+2026-11-29 18:51:08,234 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b015_351_375 | Página 1 | cursor=None
+2026-11-29 18:51:08,235 [INFO] Rate limiter: esperando 12.03s...
+2026-11-29 18:51:20,268 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:51:20,699 [INFO] Finalizada paginación de team_match_stats_s2024_b015_351_375 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:51:20,744 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2024_b016_376_380 (página 1, cursor None)
+2026-11-29 18:51:20,754 [INFO] GET /team_match_stats | Tarea team_match_stats_s2024_b016_376_380 | Página 1 | cursor=None
+2026-11-29 18:51:20,754 [INFO] Rate limiter: esperando 12.02s...
+2026-11-29 18:51:32,772 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:51:32,957 [INFO] Finalizada paginación de team_match_stats_s2024_b016_376_380 (cursor nulo). Total registros: 10, páginas: 1
+2026-11-29 18:51:33,002 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b001_1562_1586 (página 1, cursor None)
+2026-11-29 18:51:33,013 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b001_1562_1586 | Página 1 | cursor=None
+2026-11-29 18:51:33,013 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:51:45,265 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:51:45,508 [INFO] Finalizada paginación de team_match_stats_s2025_b001_1562_1586 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:51:45,536 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b002_1587_1611 (página 1, cursor None)
+2026-11-29 18:51:45,544 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b002_1587_1611 | Página 1 | cursor=None
+2026-11-29 18:51:45,545 [INFO] Rate limiter: esperando 12.22s...
+2026-11-29 18:51:57,765 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:51:58,165 [INFO] Finalizada paginación de team_match_stats_s2025_b002_1587_1611 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:51:58,185 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b003_1612_1636 (página 1, cursor None)
+2026-11-29 18:51:58,191 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b003_1612_1636 | Página 1 | cursor=None
+2026-11-29 18:51:58,191 [INFO] Rate limiter: esperando 12.08s...
+2026-11-29 18:52:10,271 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:52:10,677 [INFO] Finalizada paginación de team_match_stats_s2025_b003_1612_1636 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:52:10,693 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b004_1637_1661 (página 1, cursor None)
+2026-11-29 18:52:10,699 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b004_1637_1661 | Página 1 | cursor=None
+2026-11-29 18:52:10,699 [INFO] Rate limiter: esperando 12.08s...
+2026-11-29 18:52:22,780 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:52:22,957 [INFO] Finalizada paginación de team_match_stats_s2025_b004_1637_1661 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:52:22,972 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b005_1662_1686 (página 1, cursor None)
+2026-11-29 18:52:22,977 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b005_1662_1686 | Página 1 | cursor=None
+2026-11-29 18:52:22,977 [INFO] Rate limiter: esperando 12.30s...
+2026-11-29 18:52:35,275 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:52:35,559 [INFO] Finalizada paginación de team_match_stats_s2025_b005_1662_1686 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:52:35,589 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b006_1687_1711 (página 1, cursor None)
+2026-11-29 18:52:35,597 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b006_1687_1711 | Página 1 | cursor=None
+2026-11-29 18:52:35,597 [INFO] Rate limiter: esperando 12.17s...
+2026-11-29 18:52:47,771 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:52:47,966 [INFO] Finalizada paginación de team_match_stats_s2025_b006_1687_1711 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:52:47,992 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b007_1712_1736 (página 1, cursor None)
+2026-11-29 18:52:47,998 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b007_1712_1736 | Página 1 | cursor=None
+2026-11-29 18:52:47,998 [INFO] Rate limiter: esperando 12.28s...
+2026-11-29 18:53:00,282 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:53:00,525 [INFO] Finalizada paginación de team_match_stats_s2025_b007_1712_1736 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:53:00,561 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b008_1737_1761 (página 1, cursor None)
+2026-11-29 18:53:00,573 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b008_1737_1761 | Página 1 | cursor=None
+2026-11-29 18:53:00,573 [INFO] Rate limiter: esperando 12.20s...
+2026-11-29 18:53:12,778 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:53:13,021 [INFO] Finalizada paginación de team_match_stats_s2025_b008_1737_1761 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:53:13,064 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b009_1762_1786 (página 1, cursor None)
+2026-11-29 18:53:13,075 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b009_1762_1786 | Página 1 | cursor=None
+2026-11-29 18:53:13,075 [INFO] Rate limiter: esperando 12.20s...
+2026-11-29 18:53:25,281 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:53:25,473 [INFO] Finalizada paginación de team_match_stats_s2025_b009_1762_1786 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:53:25,498 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b010_1787_1811 (página 1, cursor None)
+2026-11-29 18:53:25,504 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b010_1787_1811 | Página 1 | cursor=None
+2026-11-29 18:53:25,505 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:53:37,772 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:53:37,972 [INFO] Finalizada paginación de team_match_stats_s2025_b010_1787_1811 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:53:38,000 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b011_1812_1836 (página 1, cursor None)
+2026-11-29 18:53:38,007 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b011_1812_1836 | Página 1 | cursor=None
+2026-11-29 18:53:38,007 [INFO] Rate limiter: esperando 12.27s...
+2026-11-29 18:53:50,274 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:53:50,533 [INFO] Finalizada paginación de team_match_stats_s2025_b011_1812_1836 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:53:50,553 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b012_1837_1861 (página 1, cursor None)
+2026-11-29 18:53:50,558 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b012_1837_1861 | Página 1 | cursor=None
+2026-11-29 18:53:50,558 [INFO] Rate limiter: esperando 12.22s...
+2026-11-29 18:54:02,779 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:54:04,220 [INFO] Finalizada paginación de team_match_stats_s2025_b012_1837_1861 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:54:04,246 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b013_1862_1886 (página 1, cursor None)
+2026-11-29 18:54:04,254 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b013_1862_1886 | Página 1 | cursor=None
+2026-11-29 18:54:04,255 [INFO] Rate limiter: esperando 11.02s...
+2026-11-29 18:54:15,272 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:54:15,467 [INFO] Finalizada paginación de team_match_stats_s2025_b013_1862_1886 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:54:15,508 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b014_1887_1911 (página 1, cursor None)
+2026-11-29 18:54:15,526 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b014_1887_1911 | Página 1 | cursor=None
+2026-11-29 18:54:15,527 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:54:27,778 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:54:28,016 [INFO] Finalizada paginación de team_match_stats_s2025_b014_1887_1911 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:54:28,038 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b015_1912_1936 (página 1, cursor None)
+2026-11-29 18:54:28,044 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b015_1912_1936 | Página 1 | cursor=None
+2026-11-29 18:54:28,045 [INFO] Rate limiter: esperando 12.23s...
+2026-11-29 18:54:40,281 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:54:40,497 [INFO] Finalizada paginación de team_match_stats_s2025_b015_1912_1936 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:54:40,527 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2025_b016_1937_1941 (página 1, cursor None)
+2026-11-29 18:54:40,534 [INFO] GET /team_match_stats | Tarea team_match_stats_s2025_b016_1937_1941 | Página 1 | cursor=None
+2026-11-29 18:54:40,534 [INFO] Rate limiter: esperando 12.25s...
+2026-11-29 18:54:52,785 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:54:52,959 [INFO] Finalizada paginación de team_match_stats_s2025_b016_1937_1941 (cursor nulo). Total registros: 10, páginas: 1
+2026-11-29 18:54:52,981 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2026_b001_3818188_3818212 (página 1, cursor None)
+2026-11-29 18:54:52,986 [INFO] GET /team_match_stats | Tarea team_match_stats_s2026_b001_3818188_3818212 | Página 1 | cursor=None
+2026-11-29 18:54:52,987 [INFO] Rate limiter: esperando 12.30s...
+2026-11-29 18:55:05,285 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:55:06,339 [INFO] Finalizada paginación de team_match_stats_s2026_b001_3818188_3818212 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:55:06,366 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2026_b002_3818213_3818237 (página 1, cursor None)
+2026-11-29 18:55:06,374 [INFO] GET /team_match_stats | Tarea team_match_stats_s2026_b002_3818213_3818237 | Página 1 | cursor=None
+2026-11-29 18:55:06,375 [INFO] Rate limiter: esperando 11.41s...
+2026-11-29 18:55:17,783 [INFO] GET /team_match_stats | Intento 1/5
+2026-11-29 18:55:18,017 [INFO] Finalizada paginación de team_match_stats_s2026_b002_3818213_3818237 (cursor nulo). Total registros: 50, páginas: 1
+2026-11-29 18:55:18,069 [INFO] Iniciando/Reanudando ingesta de team_match_stats_s2026_b003_3818238_3818262 (página 1, cursor None)

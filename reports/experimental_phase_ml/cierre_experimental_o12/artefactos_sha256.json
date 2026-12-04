@@ -1,0 +1,18 @@
+{
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\adquisicion_cobertura.csv": "3c81f2f342536d016156ebc151a23c6847f4d160066e2dc739241ea7d9b419b6",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\auditoria_o12.json": "93226a3f2e1e8f61f9863f5033ae83ac1d94f90abe546a5a4c193824dbe07621",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\baselines_verificados.json": "46032879c659295cba9c247bfc8493010629a1c5b2fce1cc44c9bfb7e6ec558b",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\curvas_temporales.csv": "372cef50f87249077f81525bc86ed0be9ddbd8516613d4357293600422c05c60",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\diccionario_variables.csv": "e0a5ffa5677f9b7237097ad86db405ef12219c413e25378fd8698abfdaf07bb8",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\ejemplo_didactico.md": "af143861e3f0a594261b2148eacb8ad2500280e433eb9cd1e75a24bd22aa9490",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\ejemplos_reales.csv": "811223780aab1aa09ff5717f83ca15901e4fe33e0b0354435723d70ba964359e",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\finalistas_congelados.json": "d873db99be6e61873c1c7033bd3cac60a76f20a6ceb6f37e2a6600f4cb482e0f",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\finalistas_verificados.json": "1662d797943c817ecc40faef4ad719050420884e44a4cfeeb38502f92fb3a173",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\fuentes_sha256.json": "a5383d357a5c10cec838a0df5e3bc98b5d563c51331b3ee80bb1a971d92ec7a6",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\historial_experimentos.csv": "5d9d49659c95e0e98496e98c1a53af90697fae1e12e0a8f52e59db5fff2d4898",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\informe.md": "98365c762b9fa03120ca1b193cbcd481e1354f1dc40ac30814c2d3575802be56",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\integridad_operativa.json": "77739ff4433b575749cee98d722babc185bfff49b540052cb0338c76ac8d1d61",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\procedimiento_evaluacion_independiente.md": "32167f6c03a066369bc30b0ceb2b06707176fbdba8ba30ccc86702d7a296f23a",
+  "reports\\experimental_phase_ml\\cierre_experimental_o12\\referencias_verificadas.json": "f5a4665826157b2e9119780b6a2c5a68ebadda5839346c38625bd689e1473a44",
+  "scripts\\close_o12_experiment.py": "975210ba371db3ecf1b465c0c4cbfbad635905acb3166ef8b86950a60be0e2d3"
+}

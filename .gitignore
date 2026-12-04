@@ -1,0 +1,42 @@
+# Credenciales y configuración privada
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Entornos, cachés y salidas temporales
+venv/
+.venv/
+.venv-*/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.spark_tmp/
+tmp/
+*.tmp
+*.crc
+_SUCCESS
+*.duckdb.wal
+*.duckdb.tmp
+*.lock
+build/
+dist/
+*.egg-info/
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Se restauran desde el paquete de GitHub Releases
+data/
+models/
+*.zip
+*.sha256
+!publication/*.sha256

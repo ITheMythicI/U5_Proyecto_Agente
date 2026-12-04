@@ -1,0 +1,13 @@
+match_id,season,match_date,actual,predicted,correct,home_score,away_score,p_empate,p_local,p_visita,mode,source_stage,match_name,p_over,p_under,p_no,p_si
+4652,2021,2021-08-14 11:30:00+00:00,Local,Local,True,5,1,0.31137577692495666,0.38201362325064037,0.3066105998244031,1x2,O11,Leeds United at Manchester United,,,,
+4654,2021,2021-08-14 14:00:00+00:00,Local,Local,True,3,0,0.27660833641100435,0.5252397916460491,0.19815187194294667,1x2,O11,Crystal Palace at Chelsea,,,,
+4649,2021,2021-08-13 19:00:00+00:00,Local,Visita,False,2,0,0.36584546585268773,0.25236845757303444,0.3817860765742779,1x2,O11,Arsenal at Brentford,,,,
+4653,2021,2021-08-14 14:00:00+00:00,Visita,Empate,False,1,2,0.3462628633627869,0.31839505991996137,0.3353420767172517,1x2,O11,Brighton & Hove Albion at Burnley,,,,
+4652,2021,2021-08-14 11:30:00+00:00,Over,Over,True,5,1,,,,over_under,O8,Leeds United at Manchester United,0.5896954073545545,0.4103045926454455,,
+4657,2021,2021-08-14 14:00:00+00:00,Over,Over,True,3,2,,,,over_under,O8,Aston Villa at Watford,0.5047575906798094,0.49524240932019054,,
+4649,2021,2021-08-13 19:00:00+00:00,Under,Over,False,2,0,,,,over_under,O8,Arsenal at Brentford,0.5473696991488515,0.4526303008511486,,
+4653,2021,2021-08-14 14:00:00+00:00,Over,Under,False,1,2,,,,over_under,O8,Brighton & Hove Albion at Burnley,0.48671933275799095,0.513280667242009,,
+4652,2021,2021-08-14 11:30:00+00:00,Si,Si,True,5,1,,,,btts,O8,Leeds United at Manchester United,,,0.45563710628839793,0.5443628937116021
+4654,2021,2021-08-14 14:00:00+00:00,No,No,True,3,0,,,,btts,O8,Crystal Palace at Chelsea,,,0.5236878793364994,0.47631212066350065
+4649,2021,2021-08-13 19:00:00+00:00,No,Si,False,2,0,,,,btts,O8,Arsenal at Brentford,,,0.4549303407152647,0.5450696592847353
+4653,2021,2021-08-14 14:00:00+00:00,Si,No,False,1,2,,,,btts,O8,Brighton & Hove Albion at Burnley,,,0.5311432859428695,0.4688567140571305

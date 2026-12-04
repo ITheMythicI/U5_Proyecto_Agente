@@ -1,0 +1,286 @@
+[
+  {
+    "candidate_id": "O6-03",
+    "algorithm": "RandomForest",
+    "family": "F0",
+    "features": [
+      "home_pts_ult5",
+      "home_gf_ult5",
+      "home_ga_ult5",
+      "home_gd_ult5",
+      "away_pts_ult5",
+      "away_gf_ult5",
+      "away_ga_ult5",
+      "away_gd_ult5",
+      "diff_pts_ult5",
+      "diff_gd_ult5",
+      "home_cum_ppg",
+      "away_cum_ppg",
+      "diff_cum_ppg",
+      "home_home_ppg_ult5",
+      "away_away_ppg_ult5",
+      "diff_venue_ppg_ult5",
+      "home_home_gd_ult5",
+      "away_away_gd_ult5",
+      "diff_venue_gd_ult5",
+      "h2h_home_games_tracked",
+      "h2h_home_ppg_ult5",
+      "h2h_home_gd_ult5",
+      "home_elo_pre",
+      "away_elo_pre",
+      "elo_diff_pre",
+      "home_rest_days",
+      "away_rest_days",
+      "diff_rest_days",
+      "home_shots_r5",
+      "away_shots_r5",
+      "diff_shots_r5",
+      "home_shots_on_target_r5",
+      "away_shots_on_target_r5",
+      "diff_shots_on_target_r5",
+      "home_possession_r5",
+      "away_possession_r5",
+      "diff_possession_r5",
+      "home_yellow_cards_r5",
+      "away_yellow_cards_r5",
+      "diff_yellow_cards_r5",
+      "home_red_cards_r5",
+      "away_red_cards_r5",
+      "diff_red_cards_r5"
+    ],
+    "outer_fold_parameters": [
+      {
+        "year": 2021,
+        "selected_by_inner_history": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 4,
+          "max_features": "sqrt",
+          "class_weight": null
+        }
+      },
+      {
+        "year": 2022,
+        "selected_by_inner_history": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 4,
+          "max_features": "sqrt",
+          "class_weight": null
+        }
+      },
+      {
+        "year": 2023,
+        "selected_by_inner_history": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 4,
+          "max_features": "sqrt",
+          "class_weight": null
+        }
+      }
+    ]
+  },
+  {
+    "candidate_id": "O6-01",
+    "algorithm": "LogisticRegression",
+    "family": "F0",
+    "features": [
+      "home_pts_ult5",
+      "home_gf_ult5",
+      "home_ga_ult5",
+      "home_gd_ult5",
+      "away_pts_ult5",
+      "away_gf_ult5",
+      "away_ga_ult5",
+      "away_gd_ult5",
+      "diff_pts_ult5",
+      "diff_gd_ult5",
+      "home_cum_ppg",
+      "away_cum_ppg",
+      "diff_cum_ppg",
+      "home_home_ppg_ult5",
+      "away_away_ppg_ult5",
+      "diff_venue_ppg_ult5",
+      "home_home_gd_ult5",
+      "away_away_gd_ult5",
+      "diff_venue_gd_ult5",
+      "h2h_home_games_tracked",
+      "h2h_home_ppg_ult5",
+      "h2h_home_gd_ult5",
+      "home_elo_pre",
+      "away_elo_pre",
+      "elo_diff_pre",
+      "home_rest_days",
+      "away_rest_days",
+      "diff_rest_days",
+      "home_shots_r5",
+      "away_shots_r5",
+      "diff_shots_r5",
+      "home_shots_on_target_r5",
+      "away_shots_on_target_r5",
+      "diff_shots_on_target_r5",
+      "home_possession_r5",
+      "away_possession_r5",
+      "diff_possession_r5",
+      "home_yellow_cards_r5",
+      "away_yellow_cards_r5",
+      "diff_yellow_cards_r5",
+      "home_red_cards_r5",
+      "away_red_cards_r5",
+      "diff_red_cards_r5"
+    ],
+    "outer_fold_parameters": [
+      {
+        "year": 2021,
+        "selected_by_inner_history": {
+          "C": 1.0,
+          "class_weight": null
+        }
+      },
+      {
+        "year": 2022,
+        "selected_by_inner_history": {
+          "C": 1.0,
+          "class_weight": null
+        }
+      },
+      {
+        "year": 2023,
+        "selected_by_inner_history": {
+          "C": 1.0,
+          "class_weight": null
+        }
+      }
+    ]
+  },
+  {
+    "candidate_id": "O6-14",
+    "algorithm": "RandomForest",
+    "family": "F2",
+    "features": [
+      "home_pts_ult5",
+      "home_gf_ult5",
+      "home_ga_ult5",
+      "home_gd_ult5",
+      "away_pts_ult5",
+      "away_gf_ult5",
+      "away_ga_ult5",
+      "away_gd_ult5",
+      "diff_pts_ult5",
+      "diff_gd_ult5",
+      "home_cum_ppg",
+      "away_cum_ppg",
+      "diff_cum_ppg",
+      "home_home_ppg_ult5",
+      "away_away_ppg_ult5",
+      "diff_venue_ppg_ult5",
+      "home_home_gd_ult5",
+      "away_away_gd_ult5",
+      "diff_venue_gd_ult5",
+      "h2h_home_games_tracked",
+      "h2h_home_ppg_ult5",
+      "h2h_home_gd_ult5",
+      "home_elo_pre",
+      "away_elo_pre",
+      "elo_diff_pre",
+      "home_rest_days",
+      "away_rest_days",
+      "diff_rest_days",
+      "home_shots_r5",
+      "away_shots_r5",
+      "diff_shots_r5",
+      "home_shots_on_target_r5",
+      "away_shots_on_target_r5",
+      "diff_shots_on_target_r5",
+      "home_possession_r5",
+      "away_possession_r5",
+      "diff_possession_r5",
+      "home_yellow_cards_r5",
+      "away_yellow_cards_r5",
+      "diff_yellow_cards_r5",
+      "home_red_cards_r5",
+      "away_red_cards_r5",
+      "diff_red_cards_r5",
+      "home_players_minutes_played_r5",
+      "home_players_goals_r5",
+      "home_players_assists_r5",
+      "home_players_shots_total_r5",
+      "home_players_shots_on_target_r5",
+      "home_players_yellow_cards_r5",
+      "home_players_red_cards_r5",
+      "home_players_fouls_committed_r5",
+      "home_players_fouls_suffered_r5",
+      "home_players_appearances_r5",
+      "home_top_scorer_share_r5",
+      "home_top_creator_share_r5",
+      "home_goals_contributors_r5",
+      "home_assists_contributors_r5",
+      "home_habitual_players_r5",
+      "away_players_minutes_played_r5",
+      "away_players_goals_r5",
+      "away_players_assists_r5",
+      "away_players_shots_total_r5",
+      "away_players_shots_on_target_r5",
+      "away_players_yellow_cards_r5",
+      "away_players_red_cards_r5",
+      "away_players_fouls_committed_r5",
+      "away_players_fouls_suffered_r5",
+      "away_players_appearances_r5",
+      "away_top_scorer_share_r5",
+      "away_top_creator_share_r5",
+      "away_goals_contributors_r5",
+      "away_assists_contributors_r5",
+      "away_habitual_players_r5",
+      "diff_players_minutes_played_r5",
+      "diff_players_goals_r5",
+      "diff_players_assists_r5",
+      "diff_players_shots_total_r5",
+      "diff_players_shots_on_target_r5",
+      "diff_players_yellow_cards_r5",
+      "diff_players_red_cards_r5",
+      "diff_players_fouls_committed_r5",
+      "diff_players_fouls_suffered_r5",
+      "diff_top_scorer_share_r5",
+      "diff_top_creator_share_r5",
+      "diff_goals_contributors_r5",
+      "diff_assists_contributors_r5",
+      "diff_habitual_players_r5"
+    ],
+    "outer_fold_parameters": [
+      {
+        "year": 2021,
+        "selected_by_inner_history": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 12,
+          "max_features": 0.7,
+          "class_weight": "balanced",
+          "select_k": 30
+        }
+      },
+      {
+        "year": 2022,
+        "selected_by_inner_history": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 12,
+          "max_features": 0.7,
+          "class_weight": "balanced",
+          "select_k": 30
+        }
+      },
+      {
+        "year": 2023,
+        "selected_by_inner_history": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 12,
+          "max_features": 0.7,
+          "class_weight": "balanced",
+          "select_k": 30
+        }
+      }
+    ]
+  }
+]

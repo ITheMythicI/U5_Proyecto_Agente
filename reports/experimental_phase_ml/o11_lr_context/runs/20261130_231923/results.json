@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "1x2_o7_reference",
+    "mode": "1x2",
+    "variant": "o7_reference",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5131578947368421,
+        "f1_macro": 0.4756142192213253,
+        "balanced_accuracy": 0.47754078090074664,
+        "confusion_matrix": [
+          [
+            22,
+            38,
+            28
+          ],
+          [
+            32,
+            98,
+            33
+          ],
+          [
+            24,
+            30,
+            75
+          ]
+        ],
+        "recall": {
+          "Empate": 0.25,
+          "Local": 0.6012269938650306,
+          "Visita": 0.5813953488372093
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          18
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.49736842105263157,
+        "f1_macro": 0.4571620498409454,
+        "balanced_accuracy": 0.46707724119591587,
+        "confusion_matrix": [
+          [
+            21,
+            30,
+            36
+          ],
+          [
+            36,
+            102,
+            46
+          ],
+          [
+            20,
+            23,
+            66
+          ]
+        ],
+        "recall": {
+          "Empate": 0.2413793103448276,
+          "Local": 0.5543478260869565,
+          "Visita": 0.6055045871559633
+        },
+        "parameters": {
+          "C": 0.3,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          19
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.531578947368421,
+        "f1_macro": 0.46285886571168344,
+        "balanced_accuracy": 0.47269066976384044,
+        "confusion_matrix": [
+          [
+            12,
+            33,
+            37
+          ],
+          [
+            28,
+            113,
+            34
+          ],
+          [
+            20,
+            26,
+            77
+          ]
+        ],
+        "recall": {
+          "Empate": 0.14634146341463414,
+          "Local": 0.6457142857142857,
+          "Visita": 0.6260162601626016
+        },
+        "parameters": {
+          "C": 0.3,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          19
+        ],
+        "max_iter": 5000,
+        "converged": true
+      }
+    ],
+    "accuracy": 0.5140350877192983,
+    "f1_macro": 0.4652117115913181
+  },
+  {
+    "id": "1x2_o9_players",
+    "mode": "1x2",
+    "variant": "o9_players",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_players_minutes_played_r5",
+      "home_players_goals_r5",
+      "home_players_assists_r5",
+      "home_players_shots_total_r5",
+      "home_players_shots_on_target_r5",
+      "home_top_scorer_share_r5",
+      "home_top_creator_share_r5",
+      "home_habitual_players_r5",
+      "away_players_minutes_played_r5",
+      "away_players_goals_r5",
+      "away_players_assists_r5",
+      "away_players_shots_total_r5",
+      "away_players_shots_on_target_r5",
+      "away_top_scorer_share_r5",
+      "away_top_creator_share_r5",
+      "away_habitual_players_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5236842105263158,
+        "f1_macro": 0.49858456590712263,
+        "balanced_accuracy": 0.49804688344422976,
+        "confusion_matrix": [
+          [
+            30,
+            37,
+            21
+          ],
+          [
+            35,
+            97,
+            31
+          ],
+          [
+            28,
+            29,
+            72
+          ]
+        ],
+        "recall": {
+          "Empate": 0.3409090909090909,
+          "Local": 0.5950920245398773,
+          "Visita": 0.5581395348837209
+        },
+        "parameters": {
+          "C": 0.1,
+          "penalty": "l1",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          55
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.49473684210526314,
+        "f1_macro": 0.45323431908035744,
+        "balanced_accuracy": 0.45855990200618346,
+        "confusion_matrix": [
+          [
+            22,
+            30,
+            35
+          ],
+          [
+            33,
+            107,
+            44
+          ],
+          [
+            25,
+            25,
+            59
+          ]
+        ],
+        "recall": {
+          "Empate": 0.25287356321839083,
+          "Local": 0.5815217391304348,
+          "Visita": 0.5412844036697247
+        },
+        "parameters": {
+          "C": 0.1,
+          "penalty": "l1",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          37
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5263157894736842,
+        "f1_macro": 0.46884237616127705,
+        "balanced_accuracy": 0.47027487417731323,
+        "confusion_matrix": [
+          [
+            16,
+            38,
+            28
+          ],
+          [
+            32,
+            116,
+            27
+          ],
+          [
+            27,
+            28,
+            68
+          ]
+        ],
+        "recall": {
+          "Empate": 0.1951219512195122,
+          "Local": 0.6628571428571428,
+          "Visita": 0.5528455284552846
+        },
+        "parameters": {
+          "C": 0.1,
+          "penalty": "l1",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          31
+        ],
+        "max_iter": 5000,
+        "converged": true
+      }
+    ],
+    "accuracy": 0.5149122807017544,
+    "f1_macro": 0.47355375371625236
+  },
+  {
+    "id": "1x2_o11_context",
+    "mode": "1x2",
+    "variant": "o11_context",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_gf_r5",
+      "away_gf_r5",
+      "home_ga_r5",
+      "away_ga_r5",
+      "home_points_r5",
+      "away_points_r5",
+      "home_opp_elo_r5",
+      "away_opp_elo_r5",
+      "home_gf_ema",
+      "away_gf_ema",
+      "absolute_elo_gap",
+      "absolute_form_gap",
+      "attack_defence_gap",
+      "draw_similarity",
+      "home_rank_pre",
+      "away_rank_pre",
+      "rank_gap_pre",
+      "points_gap_pre",
+      "home_leader_gap_pre",
+      "away_leader_gap_pre",
+      "home_season_games_pre",
+      "away_season_games_pre",
+      "home_clean_sheet_r5",
+      "home_no_goal_r5",
+      "away_clean_sheet_r5",
+      "away_no_goal_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5,
+        "f1_macro": 0.4677466336623494,
+        "balanced_accuracy": 0.4697236309449179,
+        "confusion_matrix": [
+          [
+            24,
+            33,
+            31
+          ],
+          [
+            28,
+            93,
+            42
+          ],
+          [
+            27,
+            29,
+            73
+          ]
+        ],
+        "recall": {
+          "Empate": 0.2727272727272727,
+          "Local": 0.5705521472392638,
+          "Visita": 0.5658914728682171
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          31
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.46842105263157896,
+        "f1_macro": 0.4154533635308499,
+        "balanced_accuracy": 0.4277247843967924,
+        "confusion_matrix": [
+          [
+            12,
+            35,
+            40
+          ],
+          [
+            40,
+            101,
+            43
+          ],
+          [
+            23,
+            21,
+            65
+          ]
+        ],
+        "recall": {
+          "Empate": 0.13793103448275862,
+          "Local": 0.5489130434782609,
+          "Visita": 0.5963302752293578
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          30
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5184210526315789,
+        "f1_macro": 0.43096438758185274,
+        "balanced_accuracy": 0.44859465737514514,
+        "confusion_matrix": [
+          [
+            6,
+            42,
+            34
+          ],
+          [
+            23,
+            116,
+            36
+          ],
+          [
+            19,
+            29,
+            75
+          ]
+        ],
+        "recall": {
+          "Empate": 0.07317073170731707,
+          "Local": 0.6628571428571428,
+          "Visita": 0.6097560975609756
+        },
+        "parameters": {
+          "C": 0.1,
+          "penalty": "l1",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          68
+        ],
+        "max_iter": 5000,
+        "converged": true
+      }
+    ],
+    "accuracy": 0.49561403508771934,
+    "f1_macro": 0.43805479492501737
+  },
+  {
+    "id": "1x2_o11_players_context",
+    "mode": "1x2",
+    "variant": "o11_players_context",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_gf_r5",
+      "away_gf_r5",
+      "home_ga_r5",
+      "away_ga_r5",
+      "home_points_r5",
+      "away_points_r5",
+      "home_opp_elo_r5",
+      "away_opp_elo_r5",
+      "home_gf_ema",
+      "away_gf_ema",
+      "absolute_elo_gap",
+      "absolute_form_gap",
+      "attack_defence_gap",
+      "draw_similarity",
+      "home_players_minutes_played_r5",
+      "home_players_goals_r5",
+      "home_players_assists_r5",
+      "home_players_shots_total_r5",
+      "home_players_shots_on_target_r5",
+      "home_top_scorer_share_r5",
+      "home_top_creator_share_r5",
+      "home_habitual_players_r5",
+      "away_players_minutes_played_r5",
+      "away_players_goals_r5",
+      "away_players_assists_r5",
+      "away_players_shots_total_r5",
+      "away_players_shots_on_target_r5",
+      "away_top_scorer_share_r5",
+      "away_top_creator_share_r5",
+      "away_habitual_players_r5",
+      "home_rank_pre",
+      "away_rank_pre",
+      "rank_gap_pre",
+      "points_gap_pre",
+      "home_leader_gap_pre",
+      "away_leader_gap_pre",
+      "home_season_games_pre",
+      "away_season_games_pre",
+      "home_clean_sheet_r5",
+      "home_no_goal_r5",
+      "away_clean_sheet_r5",
+      "away_no_goal_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.49736842105263157,
+        "f1_macro": 0.48321685279536136,
+        "balanced_accuracy": 0.4853593720051132,
+        "confusion_matrix": [
+          [
+            36,
+            29,
+            23
+          ],
+          [
+            42,
+            86,
+            35
+          ],
+          [
+            34,
+            28,
+            67
+          ]
+        ],
+        "recall": {
+          "Empate": 0.4090909090909091,
+          "Local": 0.5276073619631901,
+          "Visita": 0.5193798449612403
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          44
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.4789473684210526,
+        "f1_macro": 0.44097518586798473,
+        "balanced_accuracy": 0.44442400359453305,
+        "confusion_matrix": [
+          [
+            21,
+            32,
+            34
+          ],
+          [
+            45,
+            103,
+            36
+          ],
+          [
+            26,
+            25,
+            58
+          ]
+        ],
+        "recall": {
+          "Empate": 0.2413793103448276,
+          "Local": 0.5597826086956522,
+          "Visita": 0.5321100917431193
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          47
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.49736842105263157,
+        "f1_macro": 0.4371450094161959,
+        "balanced_accuracy": 0.43962059620596206,
+        "confusion_matrix": [
+          [
+            13,
+            39,
+            30
+          ],
+          [
+            30,
+            112,
+            33
+          ],
+          [
+            31,
+            28,
+            64
+          ]
+        ],
+        "recall": {
+          "Empate": 0.15853658536585366,
+          "Local": 0.64,
+          "Visita": 0.5203252032520326
+        },
+        "parameters": {
+          "C": 0.1,
+          "penalty": "l1",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Empate",
+          "Local",
+          "Visita"
+        ],
+        "n_iter": [
+          80
+        ],
+        "max_iter": 5000,
+        "converged": true
+      }
+    ],
+    "accuracy": 0.4912280701754386,
+    "f1_macro": 0.453779016026514
+  },
+  {
+    "id": "over_under_o11_context",
+    "mode": "over_under",
+    "variant": "o11_context",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_gf_r5",
+      "away_gf_r5",
+      "home_ga_r5",
+      "away_ga_r5",
+      "home_points_r5",
+      "away_points_r5",
+      "home_opp_elo_r5",
+      "away_opp_elo_r5",
+      "home_gf_ema",
+      "away_gf_ema",
+      "absolute_elo_gap",
+      "absolute_form_gap",
+      "attack_defence_gap",
+      "draw_similarity",
+      "home_rank_pre",
+      "away_rank_pre",
+      "rank_gap_pre",
+      "points_gap_pre",
+      "home_leader_gap_pre",
+      "away_leader_gap_pre",
+      "home_season_games_pre",
+      "away_season_games_pre",
+      "home_clean_sheet_r5",
+      "home_no_goal_r5",
+      "away_clean_sheet_r5",
+      "away_no_goal_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5184210526315789,
+        "f1_macro": 0.5166503325896116,
+        "balanced_accuracy": 0.5168641114982578,
+        "confusion_matrix": [
+          [
+            110,
+            95
+          ],
+          [
+            88,
+            87
+          ]
+        ],
+        "recall": {
+          "Over": 0.5365853658536586,
+          "Under": 0.49714285714285716
+        },
+        "parameters": {
+          "C": 0.1,
+          "penalty": "l1",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ],
+        "n_iter": [
+          28
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.5552631578947368,
+        "f1_macro": 0.5526577922665943,
+        "balanced_accuracy": 0.5527777777777778,
+        "confusion_matrix": [
+          [
+            120,
+            80
+          ],
+          [
+            89,
+            91
+          ]
+        ],
+        "recall": {
+          "Over": 0.6,
+          "Under": 0.5055555555555555
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ],
+        "n_iter": [
+          32
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5815789473684211,
+        "f1_macro": 0.5289660172603317,
+        "balanced_accuracy": 0.529031670913724,
+        "confusion_matrix": [
+          [
+            174,
+            72
+          ],
+          [
+            87,
+            47
+          ]
+        ],
+        "recall": {
+          "Over": 0.7073170731707317,
+          "Under": 0.35074626865671643
+        },
+        "parameters": {
+          "C": 0.1,
+          "penalty": "l1",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "Over",
+          "Under"
+        ],
+        "n_iter": [
+          19
+        ],
+        "max_iter": 5000,
+        "converged": true
+      }
+    ],
+    "accuracy": 0.5517543859649122,
+    "f1_macro": 0.5327580473721791
+  },
+  {
+    "id": "btts_o11_context",
+    "mode": "btts",
+    "variant": "o11_context",
+    "features": [
+      "home_elo_pre",
+      "away_elo_pre",
+      "home_pts_ult5",
+      "away_pts_ult5",
+      "home_gf_r3",
+      "away_gf_r3",
+      "home_ga_r3",
+      "away_ga_r3",
+      "home_gf_r10",
+      "away_gf_r10",
+      "home_draw_r3",
+      "away_draw_r3",
+      "home_over_r10",
+      "away_over_r10",
+      "home_gf_r5",
+      "away_gf_r5",
+      "home_ga_r5",
+      "away_ga_r5",
+      "home_points_r5",
+      "away_points_r5",
+      "home_opp_elo_r5",
+      "away_opp_elo_r5",
+      "home_gf_ema",
+      "away_gf_ema",
+      "absolute_elo_gap",
+      "absolute_form_gap",
+      "attack_defence_gap",
+      "draw_similarity",
+      "home_rank_pre",
+      "away_rank_pre",
+      "rank_gap_pre",
+      "points_gap_pre",
+      "home_leader_gap_pre",
+      "away_leader_gap_pre",
+      "home_season_games_pre",
+      "away_season_games_pre",
+      "home_clean_sheet_r5",
+      "home_no_goal_r5",
+      "away_clean_sheet_r5",
+      "away_no_goal_r5"
+    ],
+    "folds": [
+      {
+        "year": 2021,
+        "accuracy": 0.5157894736842106,
+        "f1_macro": 0.5147005746966878,
+        "balanced_accuracy": 0.5157894736842106,
+        "confusion_matrix": [
+          [
+            107,
+            83
+          ],
+          [
+            101,
+            89
+          ]
+        ],
+        "recall": {
+          "No": 0.5631578947368421,
+          "Si": 0.46842105263157896
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "No",
+          "Si"
+        ],
+        "n_iter": [
+          32
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.48157894736842105,
+        "f1_macro": 0.47894843078979055,
+        "balanced_accuracy": 0.4843056787932564,
+        "confusion_matrix": [
+          [
+            105,
+            79
+          ],
+          [
+            118,
+            78
+          ]
+        ],
+        "recall": {
+          "No": 0.5706521739130435,
+          "Si": 0.3979591836734694
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "No",
+          "Si"
+        ],
+        "n_iter": [
+          28
+        ],
+        "max_iter": 5000,
+        "converged": true
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.5684210526315789,
+        "f1_macro": 0.5439644069781056,
+        "balanced_accuracy": 0.5439644069781056,
+        "confusion_matrix": [
+          [
+            64,
+            82
+          ],
+          [
+            82,
+            152
+          ]
+        ],
+        "recall": {
+          "No": 0.4383561643835616,
+          "Si": 0.6495726495726496
+        },
+        "parameters": {
+          "C": 0.03,
+          "penalty": "l2",
+          "scaler": "standard",
+          "interaction": false,
+          "max_iter": 5000
+        },
+        "classes": [
+          "No",
+          "Si"
+        ],
+        "n_iter": [
+          28
+        ],
+        "max_iter": 5000,
+        "converged": true
+      }
+    ],
+    "accuracy": 0.5219298245614036,
+    "f1_macro": 0.5125378041548613
+  }
+]

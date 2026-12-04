@@ -1,0 +1,219 @@
+﻿{
+    "status":  "passed",
+    "stage":  "complete",
+    "at":  "2026-11-30T07:02:28.3849819Z",
+    "branch":  "rick",
+    "base_image":  "u5-deterministic-ml:local",
+    "image":  "u5-deterministic-ml:o4d",
+    "docker_pull":  "never",
+    "network":  "none",
+    "fixture_result":  {
+                           "kind":  "historical_metrics",
+                           "phase":  "D1_E4_internal",
+                           "algorithm":  "LogisticRegression",
+                           "features":  [
+                                            "home_pts_ult5",
+                                            "home_gf_ult5",
+                                            "home_ga_ult5",
+                                            "home_gd_ult5",
+                                            "away_pts_ult5",
+                                            "away_gf_ult5",
+                                            "away_ga_ult5",
+                                            "away_gd_ult5",
+                                            "diff_pts_ult5",
+                                            "diff_gd_ult5",
+                                            "home_cum_ppg",
+                                            "away_cum_ppg",
+                                            "diff_cum_ppg",
+                                            "home_home_ppg_ult5",
+                                            "away_away_ppg_ult5",
+                                            "diff_venue_ppg_ult5",
+                                            "home_home_gd_ult5",
+                                            "away_away_gd_ult5",
+                                            "diff_venue_gd_ult5",
+                                            "h2h_home_games_tracked",
+                                            "h2h_home_ppg_ult5",
+                                            "h2h_home_gd_ult5",
+                                            "home_elo_pre",
+                                            "away_elo_pre",
+                                            "elo_diff_pre",
+                                            "home_rest_days",
+                                            "away_rest_days",
+                                            "diff_rest_days",
+                                            "home_shots_r5",
+                                            "away_shots_r5",
+                                            "diff_shots_r5",
+                                            "home_shots_on_target_r5",
+                                            "away_shots_on_target_r5",
+                                            "diff_shots_on_target_r5",
+                                            "home_possession_r5",
+                                            "away_possession_r5",
+                                            "diff_possession_r5",
+                                            "home_yellow_cards_r5",
+                                            "away_yellow_cards_r5",
+                                            "diff_yellow_cards_r5",
+                                            "home_red_cards_r5",
+                                            "away_red_cards_r5",
+                                            "diff_red_cards_r5"
+                                        ],
+                           "seasons":  [
+                                           2019,
+                                           2020,
+                                           2021,
+                                           2022,
+                                           2023
+                                       ],
+                           "input_sha256":  "e3265a1a43491afc0795e69ad79d6dc7eba78177b54d995cec03a69e6858ab8c",
+                           "manifest_sha256":  "9c25de4fdc2d717733af9ef238d3710b25bcd7678cde19cb8f11a68f0a9b2570",
+                           "folds":  [
+                                         {
+                                             "validation_year":  2021,
+                                             "train_rows":  12,
+                                             "validation_rows":  6,
+                                             "accuracy":  1.0,
+                                             "f1_macro":  1.0,
+                                             "f1_weighted":  1.0,
+                                             "log_loss":  0.0939656611975166,
+                                             "coverage":  1.0,
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          2,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          0,
+                                                                          2,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          0,
+                                                                          0,
+                                                                          2
+                                                                      ]
+                                                                  ],
+                                             "per_class":  {
+                                                               "Empate":  {
+                                                                              "precision":  1.0,
+                                                                              "recall":  1.0,
+                                                                              "f1-score":  1.0
+                                                                          },
+                                                               "Local":  {
+                                                                             "precision":  1.0,
+                                                                             "recall":  1.0,
+                                                                             "f1-score":  1.0
+                                                                         },
+                                                               "Visita":  {
+                                                                              "precision":  1.0,
+                                                                              "recall":  1.0,
+                                                                              "f1-score":  1.0
+                                                                          }
+                                                           }
+                                         },
+                                         {
+                                             "validation_year":  2022,
+                                             "train_rows":  18,
+                                             "validation_rows":  6,
+                                             "accuracy":  1.0,
+                                             "f1_macro":  1.0,
+                                             "f1_weighted":  1.0,
+                                             "log_loss":  0.06181961912096969,
+                                             "coverage":  1.0,
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          2,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          0,
+                                                                          2,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          0,
+                                                                          0,
+                                                                          2
+                                                                      ]
+                                                                  ],
+                                             "per_class":  {
+                                                               "Empate":  {
+                                                                              "precision":  1.0,
+                                                                              "recall":  1.0,
+                                                                              "f1-score":  1.0
+                                                                          },
+                                                               "Local":  {
+                                                                             "precision":  1.0,
+                                                                             "recall":  1.0,
+                                                                             "f1-score":  1.0
+                                                                         },
+                                                               "Visita":  {
+                                                                              "precision":  1.0,
+                                                                              "recall":  1.0,
+                                                                              "f1-score":  1.0
+                                                                          }
+                                                           }
+                                         },
+                                         {
+                                             "validation_year":  2023,
+                                             "train_rows":  24,
+                                             "validation_rows":  6,
+                                             "accuracy":  1.0,
+                                             "f1_macro":  1.0,
+                                             "f1_weighted":  1.0,
+                                             "log_loss":  0.05235779372618913,
+                                             "coverage":  1.0,
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          2,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          0,
+                                                                          2,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          0,
+                                                                          0,
+                                                                          2
+                                                                      ]
+                                                                  ],
+                                             "per_class":  {
+                                                               "Empate":  {
+                                                                              "precision":  1.0,
+                                                                              "recall":  1.0,
+                                                                              "f1-score":  1.0
+                                                                          },
+                                                               "Local":  {
+                                                                             "precision":  1.0,
+                                                                             "recall":  1.0,
+                                                                             "f1-score":  1.0
+                                                                         },
+                                                               "Visita":  {
+                                                                              "precision":  1.0,
+                                                                              "recall":  1.0,
+                                                                              "f1-score":  1.0
+                                                                          }
+                                                           }
+                                         }
+                                     ],
+                           "accuracy":  1.0,
+                           "f1_macro":  1.0,
+                           "accuracy_std":  0.0,
+                           "seconds":  0.1695787190037663,
+                           "reserved_seasons_blocked":  true,
+                           "target_match_lineups_used":  false,
+                           "target_match_events_used":  false
+                       },
+    "operational_hashes":  {
+                               "models\\baseline_most_frequent.joblib":  "D1049B77724090B3BD2F05769F5546332C0063425000293D173CD885C5BFCEAD",
+                               "models\\gaussian_nb.joblib":  "62A81B47120F2CE64436CEE08B2FC1A3906F9CE276E0DF29EC13FC6A11E07298",
+                               "models\\logistic_regression_balanced.joblib":  "72306B8D34EB2F565692CA3F0FBF88A51D236AA3F1F4330F56F37545F9FD9E6D",
+                               "models\\knn.joblib":  "B91B77B03C6EEA6DB55E23D516CD527BAA8A2B15A39A13FA415EA1F551FFC767",
+                               "models\\logistic_regression_standard.joblib":  "EBB5F2B7A645976047262A787422CFC8A1F0A82A1534B6C962255CB5D86744F3",
+                               "models\\decision_tree.joblib":  "D3118FF028E67F6B8370CFC91C9684ADBD746D8A03D45224741AA298B513E617"
+                           },
+    "disk_free_bytes":  22821720064
+}

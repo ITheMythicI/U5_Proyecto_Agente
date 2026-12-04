@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-11-30T00:29:35.344084+00:00",
+  "source": "data/raw/matches_2019.json through matches_2026.json",
+  "training_eligibility": "Only status_state=final with both scores present is eligible.",
+  "totals": {
+    "records": 3040,
+    "unique_match_ids": 3040,
+    "duplicate_match_ids": 0,
+    "final": 2780,
+    "scheduled": 260,
+    "other_status_counts": {},
+    "final_missing_score": 0
+  },
+  "per_season": {
+    "2019": {
+      "total": 380,
+      "final": 380,
+      "scheduled": 0,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    },
+    "2020": {
+      "total": 380,
+      "final": 380,
+      "scheduled": 0,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    },
+    "2021": {
+      "total": 380,
+      "final": 380,
+      "scheduled": 0,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    },
+    "2022": {
+      "total": 380,
+      "final": 380,
+      "scheduled": 0,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    },
+    "2023": {
+      "total": 380,
+      "final": 380,
+      "scheduled": 0,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    },
+    "2024": {
+      "total": 380,
+      "final": 380,
+      "scheduled": 0,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    },
+    "2025": {
+      "total": 380,
+      "final": 380,
+      "scheduled": 0,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    },
+    "2026": {
+      "total": 380,
+      "final": 120,
+      "scheduled": 260,
+      "other_statuses": [],
+      "duplicate_ids": 0,
+      "missing_date": 0,
+      "missing_team_id": 0,
+      "final_missing_score": 0
+    }
+  }
+}
